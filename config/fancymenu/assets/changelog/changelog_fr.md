@@ -61,10 +61,11 @@
 
 ## Corrections
 
-- Prix de la Time Capsule en boutique : 3 600 -> 100 000
+- Prix de la Time Capsule en boutique : 3 600 -> 100 000, et plus revendable
 - Message d'apparition des Lucky Blocks affiché en anglais
 - Quêtes Minions : les crafts se font dans la Minion Crafting Table
 - Outils et Compactor de minion : plus de recette en double à l'établi
 - Grosse chute de FPS quand un Ultra Wormhole est chargé
 - Quêtes : « PixelGO » retiré des titres des chapitres Gates, Items et Minions
 - Quêtes Expeditions et Rival Kyusama : icônes de balls manquantes (« ? »)
+- Page Welcome : informations remises à jour

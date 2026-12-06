@@ -61,10 +61,11 @@
 
 ## Fixes
 
-- Time Capsule shop price: 3,600 -> 100,000
+- Time Capsule shop price: 3,600 -> 100,000, and no longer sellable
 - Lucky Block spawn message now in English
 - Minion quests: crafts are done in the Minion Crafting Table
 - Minion tools and Compactor: no more duplicate recipe at the crafting table
 - Big FPS drop while an Ultra Wormhole is loaded
 - Quests: "PixelGO" dropped from the Gates, Items and Minions chapter titles
 - Expeditions and Rival Kyusama quests: missing ball icons ("?")
+- Welcome page: information brought up to date

@@ -67,10 +67,6 @@ const LINE_FIX = {
   'quest.205861383D2207C4.quest_desc': [[
     '&7Weight &f&l4&r&7 of &f&l96&r&7 - about &a&l4%&r&7 of all natural Gates.',
     '&7Weight &f&l500&r&7 of &f&l10000&r&7 - &a&l5%&r&7 of all natural Gates, one in &f&l20&r&7.']],
-  // PokeDollars (Welcome): PixelGO Items do have recipes, and no shop sells them (2026-11-08)
-  'quest.3DCC93742DAB1733.quest_desc': [[
-    '&c&lSome things are only ever sold, never crafted. &7Minion tools, the PixelGO Poke Balls and PixelGO Items have no recipe at all. Money is the only way in.',
-    '&c&lSome things are only ever sold, never crafted. &7Minion tools and the PixelGO Poke Balls have no recipe at all. Money is the only way in.']],
   'quest.58F99C4C400A3D87.quest_desc': [[
     '&7Weight &f&l1&r&7 of &f&l96&r&7 - just over &a&l1%&r&7 of all natural Gates.',
     '&7Weight &f&l300&r&7 of &f&l10000&r&7 - &a&l3%&r&7 of all natural Gates, one in &f&l33&r&7.']],

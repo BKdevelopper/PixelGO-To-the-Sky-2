@@ -30,14 +30,6 @@
                   "items": [
                     {
                       "item": {
-                        "id": "minecraft:elytra",
-                        "count": 1
-                      },
-                      "buyPrice": 3500,
-                      "sellPrice": 1050
-                    },
-                    {
-                      "item": {
                         "id": "minecraft:saddle",
                         "count": 1
                       },

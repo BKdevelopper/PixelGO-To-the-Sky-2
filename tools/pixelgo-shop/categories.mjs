@@ -63,12 +63,13 @@ const CATEGORIES = [
     hi: ['Flowers, saplings, leaves and seeds.', 'Fleurs, pousses, feuilles et graines.'], bye: ['Plant a few.', 'Plantez-en quelques-unes.'] },
   { dir: '13_redstone', en: 'Redstone', fr: 'Redstone', color: '#FF4040', first: 'daylight_detector', count: 85,
     hi: ['Pistons, doors, buttons and all the circuitry.', 'Pistons, portes, boutons et toute la mécanique.'], bye: ['May your circuits never short.', 'Que vos circuits tiennent bon.'] },
-  { dir: '14_tools', en: 'Tools', fr: 'Outils', color: '#A0A0FF', first: 'fishing_rod', count: 32,
-    hi: ['Pickaxes, axes, shovels and hoes.', 'Pioches, haches, pelles et houes.'], bye: ['Work well.', 'Bon travail.'] },
-  { dir: '15_weapons', en: 'Weapons', fr: 'Armes', color: '#FF7F50', first: 'arrow', count: 20,
-    hi: ['Swords, bows, arrows and more.', 'Épées, arcs, flèches et plus.'], bye: ['Fight well.', 'Bon combat.'] },
-  { dir: '16_armor', en: 'Armor', fr: 'Armures', color: '#00AAAA', first: 'armor_stand', count: 61,
-    hi: ['Armor for you and your horse, and trim templates.', 'Armures pour vous et votre cheval, et modèles d\'ornement.'], bye: ['Stay protected.', 'Restez protégé.'] },
+  // 2026-12-06 : catégories Outils et Armes retirées à la demande (skip), et plus aucune armure
+  // dans 16_armor : seuls les modèles d'ornement (et le porte-armure) y restent (`keep`).
+  { dir: '14_tools', en: 'Tools', fr: 'Outils', color: '#A0A0FF', first: 'fishing_rod', count: 32, skip: true },
+  { dir: '15_weapons', en: 'Weapons', fr: 'Armes', color: '#FF7F50', first: 'arrow', count: 20, skip: true },
+  { dir: '16_armor', en: 'Armor Trims', fr: 'Ornements d\'armure', color: '#00AAAA', first: 'armor_stand', count: 61,
+    keep: (id) => id.endsWith('_smithing_template') || id === 'armor_stand',
+    hi: ['Armor trim templates, and a stand to show them off.', 'Modèles d\'ornement d\'armure, et un porte-armure pour les exposer.'], bye: ['Stay stylish.', 'Restez élégant.'] },
   { dir: '17_enchantments', en: 'Enchantments', fr: 'Enchantements', color: '#AA00AA', first: 'enchanted_book_aqua_affinity_1', count: 121, skip: true },
   { dir: '18_ocean', en: 'Ocean', fr: 'Océan', color: '#3FA9F5', first: 'conduit', count: 50,
     hi: ['Coral, prismarine, kelp and sponges.', 'Corail, prismarine, varech et éponges.'], bye: ['Mind the Guardians.', 'Gare aux Gardiens.'] },
@@ -170,7 +171,11 @@ const COLOR_RE = /^(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_
  * (plus de shop Balls : les balls se fabriquent, le loot donne des couvercles, voir pixelgo-loot/lids.mjs),
  * puis les Mystery Bags et les boosters TCG (plus de shop « Sacs mystère et cartes »). */
 const REMOVED = new Set([...['silver_bottle_cap', 'gold_bottle_cap', 'hp_up', 'protein', 'iron', 'calcium', 'zinc', 'carbos'].map(i => 'pixelmon:' + i),
-  'treasurebags:treasure_bag', 'tcg:pack', 'inventorypets:pet_meta']);
+  'treasurebags:treasure_bag', 'tcg:pack', 'inventorypets:pet_meta',
+  'minecraft:elytra']); // élytres retirées du shop Transport le 2026-12-06
+/* Prix d'achat fixés à la main, à la place de celui d'orphans.mjs (la revente ne bouge pas :
+ * elle suit le coût de fabrication). 2026-12-06 : Time Capsule à 100 000. */
+const PRICE = { 'pixelgo_dimension:time_capsule': { buy: 100000 } };
 const placeOf = (o) => {
   if (/^pixelgoitems:/.test(o.id) || REMOVED.has(o.id) || o.id === 'pixelmon:poke_ball') return null;
   const [ns, p] = o.id.split(':');
@@ -235,9 +240,10 @@ const SHOPS = [];
 for (const c of CATEGORIES) {
   if (c.skip) continue;
   const missing = c.ids.filter(id => !exists.has(id));
+  const ids = c.ids.filter(id => exists.has(id) && !REMOVED.has('minecraft:' + id) && (!c.keep || c.keep(id)));
   if (missing.length) skipped.push(`${c.en} (${missing.length}) : ${missing.join(', ')}`);
   SHOPS.push({ ...c, file: shopName(c), cat: [c.en, c.fr], guide: true, missing: missing.length,
-    items: c.ids.filter(id => exists.has(id)).map(id => ({ item: { id: 'minecraft:' + id, count: 1 }, buyPrice: prices[id].unit_buy, sellPrice: prices[id].unit_sell })) });
+    items: ids.map(id => ({ item: { id: 'minecraft:' + id, count: 1 }, buyPrice: prices[id].unit_buy, sellPrice: prices[id].unit_sell })) });
 }
 for (const s of EXTRA) SHOPS.push({ ...s, items: [] });
 const byKey = new Map(SHOPS.map(s => [s.dir + '/' + s.file, s]));
@@ -247,8 +253,9 @@ ORPHANS.forEach((o, i) => {
   const where = placeOf(o);
   if (!where || o.buy == null || !o.exists) { excluded++; return; }
   const s = byKey.get(where);
+  if (!s) { excluded++; return; } // rayon retiré (Outils, Armes)
   const item = { id: o.id, count: 1 }; if (o.components) item.components = o.components;
-  (added.get(s) || added.set(s, []).get(s)).push({ e: { item, buyPrice: o.buy, sellPrice: o.sell }, i });
+  (added.get(s) || added.set(s, []).get(s)).push({ e: { item, buyPrice: PRICE[o.id]?.buy ?? o.buy, sellPrice: PRICE[o.id]?.sell ?? o.sell }, i });
 });
 /* Prix fixés à la main (pas des anciens shops). Revente = 30 % de la valeur du CRAFT, pas du prix
  * de vente : sinon crafter puis revendre rapporterait plus que revendre les ingrédients. */

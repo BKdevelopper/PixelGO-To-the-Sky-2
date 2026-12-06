@@ -1,3 +1,10 @@
+## Contenu retiré
+
+- Boutique : catégorie Outils
+- Boutique : catégorie Armes
+- Boutique : armures (les modèles d'ornement restent)
+- Boutique : élytres
+
 ## Mods ajoutés
 
 - Refined Storage - JEI Integration 1.0.0
@@ -40,3 +47,7 @@
 - Sophisticated Storage 1.6.18 -> 1.6.24
 - SuperMartijn642's Core Lib 1.1.26a -> 1.1.26b
 - Waystones 21.1.46 -> 21.1.48
+
+## Corrections
+
+- Prix de la Time Capsule en boutique : 3 600 -> 100 000

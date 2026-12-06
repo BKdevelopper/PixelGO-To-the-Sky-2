@@ -1,6 +1,7 @@
 ## Contenu ajouté
 
 - Recette : 2 cobblestone en ligne -> 1 deepslate
+- Quête Minion Crafting Table (chapitre PixelGO Minions)
 
 ## Contenu retiré
 
@@ -58,3 +59,5 @@
 
 - Prix de la Time Capsule en boutique : 3 600 -> 100 000
 - Message d'apparition des Lucky Blocks affiché en anglais
+- Quêtes Minions : les crafts se font dans la Minion Crafting Table
+- Outils et Compactor de minion : plus de recette en double à l'établi

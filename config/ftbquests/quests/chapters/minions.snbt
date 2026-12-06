@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["1EB589064173C9A6"]
 			id: "31B7B5AF0687F18B"
 			rewards: [
 				{
@@ -1588,6 +1589,36 @@
 			}]
 			x: 6.75d
 			y: 16.0d
+		}
+		{
+			id: "1EB589064173C9A6"
+			rewards: [
+				{
+					count: 2
+					id: "7F6BFE63DFD14780"
+					item: {
+						count: 1
+						id: "pokeblocks:dime"
+					}
+					type: "item"
+				}
+				{
+					id: "39CBA92BAA4715B5"
+					item: {
+						count: 1
+						id: "pokeblocks:nickel"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "6B31956B7975F3E8"
+				item: { count: 1, id: "pixelgo_minions:minion_crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 }

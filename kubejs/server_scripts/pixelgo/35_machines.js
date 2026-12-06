@@ -8,7 +8,7 @@
  *     Les machines les plus utilisées de Mekanism, Ender IO et Cyclic voient un
  *     de leurs ingrédients remplacé par sa version « enchantée » du mod
  *     PixelGO Minions. Un item enchanté = 5 piles de 32 du matériau de base,
- *     soit 160 unités (recette `pixelgo_minions:enchanted`, 5 cases pleines).
+ *     soit 160 unités (Minion Crafting Table du mod depuis la 7.0.0).
  *     Autrement dit : plus de machine sans une ferme à minions qui tourne.
  *
  *  2. LES MACHINES ALIMENTENT LE POKÉMON

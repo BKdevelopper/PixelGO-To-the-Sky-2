@@ -1,6 +1,7 @@
 ## Added content
 
 - Recipe: 2 cobblestone in a row -> 1 deepslate
+- Minion Crafting Table quest (PixelGO Minions chapter)
 
 ## Removed content
 
@@ -58,3 +59,5 @@
 
 - Time Capsule shop price: 3,600 -> 100,000
 - Lucky Block spawn message now in English
+- Minion quests: crafts are done in the Minion Crafting Table
+- Minion tools and Compactor: no more duplicate recipe at the crafting table

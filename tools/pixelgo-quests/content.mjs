@@ -136,6 +136,8 @@ const MINION_TOOL_QUESTS = MINION_TOOLS.map((t) => ({
   task: { id: hid('minion-tool-task:' + t.tool), type: 'item', item: `pixelgo_minions:${t.tool}` },
 }));
 export const SCULPTOR_AXE_DEP = hid('minion-tool:advanced_gardening_axe');
+const MINION_TABLE = hid('minion-table');
+const AT_MINION_TABLE = '&7Crafted in the &a&lMinion Crafting Table&r&7 - &bJEI&7 has the recipe.';
 
 /* ------------------------------------------------------------- Gates to clear
  * 2026-11-09. One "clear a Gate of this rank" quest beside each rank card of
@@ -314,6 +316,16 @@ QUESTS['minions.snbt'] = [
     task: { id: '2C5D8E1F7A30B201', type: 'item', item: 'kubejs:infinite_steak' },
   },
   ...MINION_TOOL_QUESTS,
+  /* 2026-12-06, pixelgo_minions 7.0.0: every recipe of the mod (tier I minions,
+   * enchanted items, tools, upgrades) moved to its own Minion Crafting Table.
+   * The quest sits above Your First Minion (31B7B5AF0687F18B), which was given
+   * this dependency by hand in minions.snbt. */
+  {
+    id: MINION_TABLE,
+    x: 0.0, y: 0.0, size: 1.5,
+    rewards: [{ id: hid('minion-table-money'), money: 100 }],
+    task: { id: hid('minion-table-task'), type: 'item', item: 'pixelgo_minions:minion_crafting_table' },
+  },
 ];
 
 /* ------------------------------------------------------- Pokédolls — 82 quests
@@ -677,6 +689,7 @@ export const LANG = {
         '&7&l- &7Right click it to open its storage and &aCollect&7 what it made',
         '&7&l- &7It keeps working while you are offline, up to &f&l24&r&7 hours',
         '',
+        AT_MINION_TABLE,
         '&a&lEvery tier after this one is bought in the minion itself. &7Check JEI for the cost of each tier.',
       ) : L(
         `&7The same &a&l${t.name} Minion&r&7, one tier up.`,
@@ -743,13 +756,31 @@ export const LANG = {
       '&7&l- &7Only a &aspecialised tool&7 can roll the rare crop drops',
       '&7&l- &7It levels up as you use it',
       '',
-      '&7The recipe is in JEI.',
+      AT_MINION_TABLE,
     ) : L(
       `&7One tier above the &a&l${t.tool.startsWith('basic') ? 'Rookie Farming Axe' : 'Basic Gardening Axe'}&r&7: more &a&lFarming Fortune&r&7 than the axe before it.`,
       '',
-      '&7The recipe is in JEI.',
+      AT_MINION_TABLE,
     )],
   ])),
+
+  /* ===================================== PIXELGO MINIONS — Minion Crafting Table */
+
+  [`quest.${MINION_TABLE}.title`]: '&a&lMinion Crafting Table',
+  [`quest.${MINION_TABLE}.quest_subtitle`]: '&7Every minion craft happens here',
+  [`quest.${MINION_TABLE}.quest_desc`]: L(
+    '&7Everything from &a&lPixelGO Minions&r&7 is crafted in this table, not at the regular crafting table:',
+    '&7&l- &7the &a&lminions&r&7 themselves (tier I)',
+    '&7&l- &7the &a&lenchanted&r&7 items',
+    '&7&l- &7the farming tools',
+    '&7&l- &7the minion upgrades and Personal Compactors',
+    '',
+    '&e&lHOW IT WORKS',
+    '&7&l- &7Lay the recipe out like at a crafting table, but each slot asks for an &famount&7, not a single item',
+    '&7&l- &7It shows how many crafts your materials allow',
+    '',
+    '&7Every recipe is in &bJEI&7, under the &a&lMinion Crafting Table&r&7 category.',
+  ),
 
   /* ====================================================== GATES — new ranks */
 

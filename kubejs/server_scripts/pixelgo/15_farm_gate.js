@@ -13,8 +13,8 @@
  *  UN MUR, PUIS UN COÛT COURANT
  *  ----------------------------
  *  Les péages s'appuient sur les items « enchantés » de PixelGO Minions
- *  (recette `pixelgo_minions:enchanted` : 5 cases de 32 dans un établi
- *  ordinaire, soit 160 unités de la matière première). AUCUN marchand ne les
+ *  (160 de la matière première dans la Minion Crafting Table du mod depuis
+ *  la 7.0.0). AUCUN marchand ne les
  *  vend : ils ne peuvent venir que de la récolte du joueur. Deux tags les
  *  regroupent (voir 40_tags.js) :
  *

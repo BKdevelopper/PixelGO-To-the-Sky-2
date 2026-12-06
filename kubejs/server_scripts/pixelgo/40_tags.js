@@ -56,8 +56,8 @@ ServerEvents.tags('item', event => {
    *  SCEAUX DE FERME — les deux paliers de péage de la trame principale.
    * -------------------------------------------------------------------------
    *  Un item « enchanté » de PixelGO Minions vaut 160 unités de sa matière
-   *  première (recette `pixelgo_minions:enchanted`, 5 cases de 32 dans un
-   *  établi ordinaire). Aucun marchand ne les VEND : ils ne sortent que du
+   *  première (160 dans la Minion Crafting Table du mod depuis la 7.0.0).
+   *  Aucun marchand ne les VEND : ils ne sortent que du
    *  farm du joueur. Ils servent donc de preuve de récolte.
    *
    *  pixelgo:farm_seal     — 160 unités d'une culture brute.

@@ -142,7 +142,7 @@ const EXTRA = [ // dir, file, catégorie (en, fr), couleur, marchand, ordre ('ke
   { dir: '33_minions', file: 'minion_gear', cat: ['Minions', 'Minions'], color: '#00AA00',
     ...T('Minion Gear', 'Équipement de minion', ['Compactors, smelters and rare materials.', 'Compacteurs, fours et matériaux rares.'], ['Come back with a full bag.', 'Revenez les poches pleines.']) },
   { dir: '33_minions', file: 'minion_tools', cat: ['Minions', 'Minions'], color: '#00AA00',
-    ...T('Minion Tools', 'Outils de minion', ['Farming tools are no longer crafted. Pick one here.', 'Les outils agricoles ne se fabriquent plus. Choisissez ici.'], ['Good harvests.', 'Bonnes récoltes.']) },
+    ...T('Minion Tools', 'Outils de minion', ['Farming tools, ready to use. Pick one here.', 'Des outils agricoles prêts à l\'emploi. Choisissez ici.'], ['Good harvests.', 'Bonnes récoltes.']) },
   { dir: '34_endgame', file: 'endgame', cat: ['Endgame', 'Fin de partie'], color: '#AA00AA',
     ...T('Endgame', 'Fin de partie', ['For those who have built everything else.', 'Pour ceux qui ont déjà tout construit.'], ['There is always a next goal.', 'Il y a toujours un objectif suivant.']) },
   { dir: '35_decoration', file: 'handcrafted_wood', cat: ['Decoration', 'Décoration'], color: '#D2A679',

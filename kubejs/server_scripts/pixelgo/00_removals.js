@@ -48,17 +48,16 @@ ServerEvents.recipes(event => {
   /* -------------------------------------------------------------------------
    *  PIXELGO MINIONS — outils
    * -------------------------------------------------------------------------
-   *  2026-11-09 : les 19 outils de récolte se craftent de nouveau (recettes
-   *  du mod, copiées dans kubejs/data/pixelgo_minions/recipe/). Le marchand
+   *  2026-11-09 : les 19 outils de récolte se craftent de nouveau. Le marchand
    *  « Minions · Minion Tools » les vend toujours, au prix de leurs
    *  ingrédients.
-   * ---------------------------------------------------------------------- */
-
-  /* --- PIXELGO MINIONS — minions --------------------------------------------
-   *  `pixelgo_minions:minion_upgrade` est GARDÉE (2026-11-01) : depuis la 4.0.0
-   *  elle ne fabrique plus que le palier I (outil en bois au centre + 8 cases
-   *  de ressource brute), les paliers suivants s'achètent dans le minion lui-
-   *  même. Les quêtes « Minion Workshop » qui la remplaçaient sont retirées.
+   *  2026-12-06 : depuis la 7.0.0, TOUS les crafts du mod (minions palier I,
+   *  objets enchantés, outils, améliorations) se font dans sa Minion Crafting
+   *  Table (types `pixelgo_minions:minion_shaped` / `minion_shapeless`). Les
+   *  anciennes copies de kubejs/data/pixelgo_minions/recipe/ (établi vanilla
+   *  et types disparus minion_upgrade / enchanted / upgrade_item /
+   *  personal_compactor) sont supprimées. Les paliers II+ s'achètent toujours
+   *  dans le minion lui-même.
    * ---------------------------------------------------------------------- */
 
   /* -------------------------------------------------------------------------

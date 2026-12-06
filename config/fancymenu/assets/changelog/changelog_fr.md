@@ -71,3 +71,4 @@
 - Quêtes : « PixelGO » retiré des titres des chapitres Gates, Items et Minions
 - Quêtes Expeditions et Rival Kyusama : icônes de balls manquantes (« ? »)
 - Page Welcome : informations remises à jour
+- Coffres Lootr : en cassant un coffre, son contenu tombe au sol

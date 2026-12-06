@@ -71,3 +71,4 @@
 - Quests: "PixelGO" dropped from the Gates, Items and Minions chapter titles
 - Expeditions and Rival Kyusama quests: missing ball icons ("?")
 - Welcome page: information brought up to date
+- Lootr chests: breaking one now drops its contents

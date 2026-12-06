@@ -1,4 +1,4 @@
-# PixelGO - To the Sky 2 — v3.2 : liste des contenus (235)
+# PixelGO - To the Sky 2 — v3.2 : liste des contenus (234)
 
 | Nom | Dossier | Fichier |
 |---|---|---|
@@ -104,7 +104,6 @@
 | [Inventory Sorter](https://www.curseforge.com/minecraft/mc-mods/inventory-sorter) | mods | `inventorysorter-1.21.1-24.0.24.jar` |
 | [InvMove](https://www.curseforge.com/minecraft/mc-mods/invmove) | mods | `InvMove-0.9.3+1.21.1-NeoForge.jar` |
 | [InvMoveCompats](https://www.curseforge.com/minecraft/mc-mods/invmovecompats) | mods | `InvMoveCompats-0.5.0+1.21.8-NeoForge.jar` |
-| [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) | mods | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
 | [Iron Furnaces](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces) | mods | `ironfurnaces-neoforge-1.21.1-4.3.2.jar` |
 | [Item Collectors](https://www.curseforge.com/minecraft/mc-mods/item-collectors) | mods | `itemcollectors-1.1.10-neoforge-mc1.21.jar` |
 | [Jade Addons (Neo/Forge)](https://www.curseforge.com/minecraft/mc-mods/jade-addons) | mods | `JadeAddons-1.21.1-NeoForge-6.1.2.jar` |

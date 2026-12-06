@@ -16,6 +16,10 @@
 
 - Refined Storage - JEI Integration 1.0.0
 
+## Mods retirés
+
+- Iris Shaders 1.8.14-beta.1
+
 ## Mods mis à jour
 
 - Balm 21.0.67 -> 21.0.68
@@ -61,3 +65,4 @@
 - Message d'apparition des Lucky Blocks affiché en anglais
 - Quêtes Minions : les crafts se font dans la Minion Crafting Table
 - Outils et Compactor de minion : plus de recette en double à l'établi
+- Grosse chute de FPS quand un Ultra Wormhole est chargé

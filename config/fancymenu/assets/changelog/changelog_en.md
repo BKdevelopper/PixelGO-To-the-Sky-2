@@ -9,6 +9,7 @@
 - Shop: armor (trim templates stay)
 - Shop: elytra
 - Cobblestone Minion II to IV quests (The beginning)
+- Champion and Rival teams in the Pokémon League quests
 
 ## Added mods
 

@@ -9,6 +9,7 @@
 - Boutique : armures (les modèles d'ornement restent)
 - Boutique : élytres
 - Quêtes Cobblestone Minion II à IV (The beginning)
+- Équipes des Champions et du Rival dans les quêtes Pokémon League
 
 ## Mods ajoutés
 

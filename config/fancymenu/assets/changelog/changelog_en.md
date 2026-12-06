@@ -67,3 +67,4 @@
 - Minion tools and Compactor: no more duplicate recipe at the crafting table
 - Big FPS drop while an Ultra Wormhole is loaded
 - Quests: "PixelGO" dropped from the Gates, Items and Minions chapter titles
+- Expeditions and Rival Kyusama quests: missing ball icons ("?")

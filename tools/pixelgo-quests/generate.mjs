@@ -127,7 +127,12 @@ const questBlock = (q) => {
   if (q.dependencies) out.push(`\t\t\tdependencies: [${q.dependencies.map((d) => `"${d}"`).join(', ')}]`);
   if (q.disableToast) out.push('\t\t\tdisable_toast: true');
   if (q.hideDependencyLines) out.push('\t\t\thide_dependency_lines: true');
-  if (q.icon) out.push('\t\t\ticon: {', `\t\t\t\tid: "${q.icon}"`, '\t\t\t}');
+  if (q.icon) {
+    // a plain id, or { id, components } for items told apart by a component (Pixelmon balls)
+    const ic = typeof q.icon === 'string' ? { id: q.icon } : q.icon;
+    const comps = ic.components ? ['\t\t\t\tcomponents: {', ...Object.entries(ic.components).map(([k, v]) => `\t\t\t\t\t"${k}": "${v}"`), '\t\t\t\t}'] : [];
+    out.push('\t\t\ticon: {', ...comps, `\t\t\t\tid: "${ic.id}"`, '\t\t\t}');
+  }
   out.push(`\t\t\tid: "${q.id}"`);
   if (q.optional) out.push('\t\t\toptional: true');
   out.push('\t\t\trewards: [', ...q.rewards.map(rewardBlock).flat(), '\t\t\t]');

@@ -1018,9 +1018,9 @@
 			dependencies: ["5BA5A4F5BFA6DB3A"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:master_ball"
+					"pixelmon:poke_ball": "master_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "4F97F8E03BEE6C1A"
 			rewards: [
@@ -1075,9 +1075,9 @@
 			dependencies: ["4F97F8E03BEE6C1A"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:master_ball"
+					"pixelmon:poke_ball": "master_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "008952FC09773BC7"
 			rewards: [

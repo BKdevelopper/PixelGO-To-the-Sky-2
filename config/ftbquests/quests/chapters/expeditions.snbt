@@ -169,9 +169,9 @@
 			dependencies: ["1AC5B3A4889A600B"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:great_ball"
+					"pixelmon:poke_ball": "great_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "649C31F8F61E3C19"
 			rewards: [
@@ -217,9 +217,9 @@
 			dependencies: ["649C31F8F61E3C19"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:ultra_ball"
+					"pixelmon:poke_ball": "ultra_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "2230D3A276FC4589"
 			rewards: [
@@ -273,9 +273,9 @@
 			dependencies: ["2230D3A276FC4589"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:beast_ball"
+					"pixelmon:poke_ball": "beast_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "0013F6A93BD4F277"
 			rewards: [
@@ -328,9 +328,9 @@
 			dependencies: ["0013F6A93BD4F277"]
 			icon: {
 				components: {
-					"ftbquests:missing_item": "pixelmon:master_ball"
+					"pixelmon:poke_ball": "master_ball"
 				}
-				id: "ftbquests:missing_item"
+				id: "pixelmon:poke_ball"
 			}
 			id: "29604FAF7E0E3543"
 			rewards: [

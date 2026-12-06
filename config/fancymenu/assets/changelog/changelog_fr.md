@@ -67,3 +67,4 @@
 - Outils et Compactor de minion : plus de recette en double à l'établi
 - Grosse chute de FPS quand un Ultra Wormhole est chargé
 - Quêtes : « PixelGO » retiré des titres des chapitres Gates, Items et Minions
+- Quêtes Expeditions et Rival Kyusama : icônes de balls manquantes (« ? »)

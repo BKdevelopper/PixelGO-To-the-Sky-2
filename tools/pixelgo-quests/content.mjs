@@ -29,6 +29,12 @@ const hid = (name) => {
   return (parseInt(h[0], 16) & 7).toString(16) + h.slice(1, 16);
 };
 
+/** Icon of a Pixelmon ball. Only the Poké Ball has its own item id: every other
+ *  ball is `pixelmon:poke_ball` with a `pixelmon:poke_ball` component (an id like
+ *  `pixelmon:great_ball` does not exist and shows as a "?"). */
+const BALL_ICON = (ball) => (ball === 'poke_ball' ? 'pixelmon:poke_ball'
+  : { id: 'pixelmon:poke_ball', components: { 'pixelmon:poke_ball': ball } });
+
 /* ---------------------------------------------- cobblestone generator tiers
  * 2026-11-09. The book only had the wooden one (056A651565DC1C95). Each tier is
  * a chain below it, at x = -1. Speed and buffer come from
@@ -1828,7 +1834,7 @@ QUESTS['expeditions.snbt'] = [
   },
   ...EX_BALLS.map((b) => ({
     id: b.id, dependencies: [b.i === 0 ? EX.first : EX_BALLS[b.i - 1].id],
-    icon: `pixelmon:${b.key}`,
+    icon: BALL_ICON(b.key),
     x: -4.0 + 2 * b.i, y: 6.5, ...(b.key === 'master_ball' ? { size: 1.5, shape: 'gear' } : {}),
     rewards: [
       { id: hid('exp-ball-money:' + b.key), money: b.money },
@@ -2000,9 +2006,9 @@ const RV_TRADES = [
     text: ['&7Collect &f&l5&r&7 different Pokémon patterns.'] },
   { key: 'skin_master', adv: 'trade/skin_master', name: 'Gallery Curator', sub: 'Fifteen different patterns', x: 7.0, y: 10.5, dep: 'skin_collector', money: 4000, bag: 'pixelgo:tier3', icon: 'pixelmon:pink_apricorn',
     text: ['&7Collect &f&l15&r&7 different Pokémon patterns.'] },
-  { key: 'legendary', adv: 'trade/legendary', name: 'Legend Broker', sub: 'Trade one legendary for another', x: 9.0, y: 6.5, dep: 'first', money: 2500, bag: 'pixelgo:tier3', icon: 'pixelmon:master_ball',
+  { key: 'legendary', adv: 'trade/legendary', name: 'Legend Broker', sub: 'Trade one legendary for another', x: 9.0, y: 6.5, dep: 'first', money: 2500, bag: 'pixelgo:tier3', icon: BALL_ICON('master_ball'),
     text: ['&7Hand the &6&lLegend Broker&r&7 a legendary Pokémon and get its counterpart: Regieleki for Regidrago, Heatran for Cresselia, Solgaleo for Lunala...', '', '&7He only deals legendary for legendary. JEI lists every pair under &fRival Trades&7.'] },
-  { key: 'legendary_master', adv: 'trade/legendary_master', name: 'Keeper of Legends', sub: 'Five legendary trades', x: 9.0, y: 8.5, dep: 'legendary', money: 7500, bag: 'pixelgo:tier4', loot: 1, icon: 'pixelmon:master_ball',
+  { key: 'legendary_master', adv: 'trade/legendary_master', name: 'Keeper of Legends', sub: 'Five legendary trades', x: 9.0, y: 8.5, dep: 'legendary', money: 7500, bag: 'pixelgo:tier4', loot: 1, icon: BALL_ICON('master_ball'),
     text: ['&7Complete &f&l5&r&7 legendary trades with the Legend Broker.'] },
 ].map((t) => ({ ...t, id: hid('rival-trade:' + t.key) }));
 

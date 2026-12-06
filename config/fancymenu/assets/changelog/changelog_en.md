@@ -18,6 +18,7 @@
 ## Added mods
 
 - Refined Storage - JEI Integration 1.0.0
+- LootrXcobblemon (resource pack)
 
 ## Removed mods
 
@@ -48,7 +49,8 @@
 - Particle Rain 4.0.3 -> 4.0.4
 - Particular Reforged 1.6.1 -> 1.6.2
 - PixelGO - JourneyMap x Pixelmon 1.0.1 -> 2.0.0
-- PixelGO - Minions 6.0.0 -> 7.0.0
+- PixelGO - Minions 6.0.0 -> 7.2.0
+- PixelGO - Pixelmongo 2.0.0 -> 3.0.0
 - PixelGO - Radar Pixelmon 1.0 -> 2.0
 - Pixelmon 9.4.2 -> 9.4.3
 - Reese's Sodium Options 2.2.4 -> 2.2.6

@@ -1,4 +1,4 @@
-# PixelGO - To the Sky 2 — v3.2 : liste des contenus (234)
+# PixelGO - To the Sky 2 — v3.2 : liste des contenus (235)
 
 | Nom | Dossier | Fichier |
 |---|---|---|
@@ -119,6 +119,7 @@
 | [Lithium (Fabric/NeoForge)](https://www.curseforge.com/minecraft/mc-mods/lithium) | mods | `lithium-neoforge-0.15.4+mc1.21.1.jar` |
 | [Lithostitched](https://www.curseforge.com/minecraft/mc-mods/lithostitched) | mods | `lithostitched-1.8.1-neoforge-21.1.jar` |
 | [Lootr (Forge & NeoForge)](https://www.curseforge.com/minecraft/mc-mods/lootr) | mods | `lootr-neoforge-1.21.1-1.11.38.127.jar` |
+| [LootrXcobblemon](https://www.curseforge.com/minecraft/texture-packs/lootrxcobblemon) | resourcepacks | `LootrXcobblemon.zip` |
 | [McJtyLib](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) | mods | `mcjtylib-1.21-9.0.23.jar` |
 | [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism) | mods | `Mekanism-1.21.1-10.7.19.85.jar` |
 | [Mekanism Generators](https://www.curseforge.com/minecraft/mc-mods/mekanism-generators) | mods | `MekanismGenerators-1.21.1-10.7.19.85.jar` |
@@ -159,9 +160,9 @@
 | [PixelGO - FTB Quest Pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelgo-quest-pixelmon) | mods | `pixelgoquests-2.0.0.jar` |
 | [PixelGO - Information - Jade (for Pixelmon)](https://www.curseforge.com/minecraft/mc-mods/pixelgo-information-jade-for-pixelmon) | mods | `pixelinformationjade-3.0.0.jar` |
 | [PixelGO - Items (for Pixelmon)](https://www.curseforge.com/minecraft/mc-mods/pixelgo-items) | mods | `pixelgoitems-4.0.jar` |
-| [PixelGO - Minions (like Hypixel)](https://www.curseforge.com/minecraft/mc-mods/pixelgo-minions-like-hypixel) | mods | `pixelgo_minions-7.0.0.jar` |
+| [PixelGO - Minions (like Hypixel)](https://www.curseforge.com/minecraft/mc-mods/pixelgo-minions-like-hypixel) | mods | `pixelgo_minions-7.2.0.jar` |
 | [PixelGO - NPC (For Pixelmon)](https://www.curseforge.com/minecraft/mc-mods/pixelgo-npc-for-pixelmon) | mods | `pixelgo_npc-1.1.0.jar` |
-| [PixelGO - Pixelmongo](https://www.curseforge.com/minecraft/mc-mods/pixelgo-pixelmongo) | mods | `pixelmongo-2.0.0.jar` |
+| [PixelGO - Pixelmongo](https://www.curseforge.com/minecraft/mc-mods/pixelgo-pixelmongo) | mods | `pixelmongo-3.0.0.jar` |
 | [PixelGO - Radar Pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelgo-radar-pixelmon) | mods | `pixelgo_radar-2.0.jar` |
 | [PixelGO - Remove Fog Pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelgo-remove-fog-pixelmon) | mods | `pixelgo_disable_fog-1.0.0.jar` |
 | [PixelGO - Sell Your Inventory Pixelmon](https://www.curseforge.com/minecraft/mc-mods/pixelgo-sell-your-inventory-pixelmon) | mods | `pixelgosell-2.0.0.jar` |

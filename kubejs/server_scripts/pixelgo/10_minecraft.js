@@ -16,6 +16,9 @@
 
 ServerEvents.recipes(event => {
   event.shaped('kubejs:light_gray_ticket', ['111', '121', '111'], { 1: 'pixelgo_minions:enchanted_sugar_cane', 2: 'minecraft:paper' })
+
+  // 2026-12-06 : 2 cobblestone côte à côte = 1 deepslate (pas d'ardoise sur une île).
+  event.shaped('minecraft:deepslate', ['CC'], { C: 'minecraft:cobblestone' }).id('kubejs:deepslate_from_cobblestone')
   /* -------------------------------------------------------------------------
    *  Armure de mailles — via le lingot de fer noir (Extended Crafting).
    * ---------------------------------------------------------------------- */

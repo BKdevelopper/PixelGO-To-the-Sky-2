@@ -1,3 +1,7 @@
+## Added content
+
+- Recipe: 2 cobblestone in a row -> 1 deepslate
+
 ## Removed content
 
 - Shop: Tools category

@@ -1,3 +1,7 @@
+## Contenu ajouté
+
+- Recette : 2 cobblestone en ligne -> 1 deepslate
+
 ## Contenu retiré
 
 - Boutique : catégorie Outils

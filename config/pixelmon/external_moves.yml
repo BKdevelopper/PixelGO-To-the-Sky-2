@@ -14,3 +14,9 @@ allow-external-moves: true
 allow-destructive-external-moves: true
 # Higher values for better chances of obtaining item with Forage.
 forage-chance: 0.949999988079071
+# Allows players to use weather-changing Move Skills on multiplayer servers.
+allow-multiplayer-weather: false
+# How many minutes before a single Pokémon can reuse the same weather-changing Move Skill.
+weather-cooldown-minutes: 5
+# Whether the rainy weather created by using the Rain Move Skill should create Thunder weather when used by Kyogre.
+kyogre-makes-thunder: true

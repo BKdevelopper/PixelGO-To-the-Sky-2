@@ -132,3 +132,16 @@ global-render-type: smooth
 # This is by default set to generation 9 only as there are a lot of TMs and it is not practical to display all of them.
 pokedex-t-m-generations:
 - 9
+# Lights Pokémon in a softer, stylised way closer to the recent Pokémon games: a sky-tinted ambient light,
+# a soft edge between light and shadow, and a rim of light around the silhouette. Turn this off for the
+# classic Minecraft lighting. Pokémon with surface materials keep them either way.
+stylised-lighting: true
+# If set to false, battle animations will not shake the view. Screen shake can be
+# uncomfortable for players sensitive to motion, so this is provided as an opt out
+# that leaves the rest of the animation intact.
+battle-animation-screen-shake: true
+# How much animation PokéStops show. This setting is client-side.
+#    - FULL: spinning discs, sparkles, a hum near ready PokéStops and rewards that fly to your hotbar
+#    - REDUCED: slower discs, fewer sparkles, no hum, and reward cards without flying items
+#    - NONE: still discs and reward cards only
+pokestop-effects: FULL

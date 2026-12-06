@@ -12,6 +12,7 @@
 	pokemon_tera_type = "any"
 	pokemon_palette = "any"
 	pokemon_form = "any"
+	show_tera_raid = true
 
 [places]
 	show_pokestop_common = true
@@ -21,3 +22,5 @@
 	show_chest_ultra = false
 	show_chest_master = false
 	show_chest_beast = false
+	show_zygarde_cell = true
+	show_zygarde_core = true

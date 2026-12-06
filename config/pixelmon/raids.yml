@@ -57,3 +57,10 @@ raid-blacklist:
 - MissingNo
 # Whether or not dens can be broken with repeat pickaxe hits.
 raid-dens-breakable: true
+# Number of guaranteed perfect (31) IVs per raid star level, from 0 to 6.
+raid-perfect-i-vs:
+- 1
+- 2
+- 3
+- 4
+- 4

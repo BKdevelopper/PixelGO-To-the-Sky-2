@@ -12,4 +12,5 @@ nullscape:strip
 nullscape:strip2
 nullscape:strip3
 nullscape:strip4
+pixelmon:drowned_world_caves
 terralith:deep_ravine

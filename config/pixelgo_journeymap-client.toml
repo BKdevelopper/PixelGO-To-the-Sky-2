@@ -22,6 +22,8 @@
 	raidBossSprite = false
 	#Write a short label (raid boss name, 'PokéStop', ...) under the markers.
 	showLabels = false
+	#Show Zygarde Cells and Zygarde Cores on the map.
+	showZygarde = true
 
 [sizes]
 	#Size of raid markers on the map, in pixels.
@@ -40,3 +42,11 @@
 	# Default: 48
 	# Range: 8 ~ 128
 	wormholeSize = 48
+	#Size of Zygarde Cell / Core markers on the map, in pixels (multiples of 16 look sharpest).
+	# Default: 24
+	# Range: 8 ~ 96
+	zygardeSize = 24
+
+[shiny]
+	#Highlight shiny Pokémon on the map: golden star, golden name and outline.
+	highlightShiny = true

@@ -1,7 +1,8 @@
 minecraft:overworld
-minecraft:the_nether
 minecraft:the_end
-pixelmon:debug
-overworldmirror:overworld
-pixelmon:ultra_space
+minecraft:the_nether
 pixelgo_dungeon:dungeon
+pixelmon:ultra_space
+pixelmon:drowned_world
+overworldmirror:overworld
+pixelmon:debug

@@ -393,6 +393,10 @@ pixelmon:crater_pipes
 pixelmon:deep_sea_kelp
 pixelmon:deep_sea_spike
 pixelmon:desert_spike
+pixelmon:drowned_world_disk_magma_block
+pixelmon:drowned_world_island
+pixelmon:drowned_world_kelp
+pixelmon:drowned_world_seagrass
 pixelmon:fallen_leaves
 pixelmon:gracidea
 pixelmon:max_mushrooms
@@ -427,6 +431,7 @@ pixelmon:ores/thunder_stone
 pixelmon:ores/water_stone
 pixelmon:patch_ultra_cactus
 pixelmon:poke_chest
+pixelmon:town_roads
 pixelmon:trees/apricorn/all_apricorn_trees
 pixelmon:trees/apricorn/black_apricorn_tree
 pixelmon:trees/apricorn/blue_apricorn_tree

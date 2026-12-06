@@ -147,3 +147,6 @@ tera-energy-required-dimensions:
 - minecraft:the_nether
 - minecraft:the_end
 - pixelmon:ultra_space
+# Whether players can spectate battles they are not taking part in,
+# through the spectate key, /pokespectate or /pokebattle spectate.
+allow-spectating: true

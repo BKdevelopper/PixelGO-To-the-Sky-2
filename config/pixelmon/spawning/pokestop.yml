@@ -6,3 +6,19 @@
 enabled: true
 # How often players can loot single PokéStop. This value is in hours.
 loot-time: 24
+# How PokéStop rewards reach the player:
+#   - INVENTORY - straight into the inventory, with anything that does not fit dropped at their feet
+#   - SCREEN - through the item screen, where each item is clicked to take it
+reward-delivery: INVENTORY
+# Extra loot rolls a player gets the first time they spin a PokéStop they have not discovered before.
+discovery-bonus-rolls: 1
+# Every this many days of a daily spin streak, the player's first spin of the day also rolls the rare
+# PokéStop loot table once. Set to 0 to turn the streak bonus off.
+streak-bonus-every: 7
+# How long a weak lure installed on a PokéStop lasts, in game ticks (20 ticks = 1 second).
+weak-lure-duration-ticks: 36000
+# How long a strong lure installed on a PokéStop lasts, in game ticks (20 ticks = 1 second).
+strong-lure-duration-ticks: 72000
+# Players within this many blocks of a PokéStop with a lure installed get that lure's effect on wild
+# spawns, as if they carried it. If they carry a stronger lure, their own is used instead.
+lure-radius: 48

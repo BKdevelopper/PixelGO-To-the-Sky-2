@@ -12,3 +12,5 @@ syncWormholes = true
 # Default: 40
 # Range: 10 ~ 1200
 refreshTicks = 40
+#Send the position of Zygarde Cells and Cores to players that have PixelGO installed.
+syncZygarde = true

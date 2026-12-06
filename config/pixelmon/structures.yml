@@ -11,3 +11,56 @@ always-spawn-in-village: true
 #   - OncePerDay - a shrine may only be used once per 24 hours
 #   - Unlimited - a shrine may be used indefinitely
 shrine-encounter-mode: OncePerPlayer
+# Roads between villages and gym towns, and what is built along them
+town-roads:
+    # Whether new worlds generate dirt roads between villages and gym towns. Each world keeps its own
+    # setting, chosen on the World tab of the Create New World screen or changed with
+    # /gamerule pixelmonTownRoads; this is its default, and what worlds created before the setting existed
+    # use. Read when the game starts
+    generate: false
+    # Whether town roads bend to run past waypoint structures that generate near them, so travellers find
+    # the waypoint on their way. Applies to newly generated chunks
+    waypoint-detours: true
+    # Longest side path, in blocks, from a town road to a Pixelmon landmark near it, such as a shrine,
+    # temple, tower or waypoint. Each path starts at a signposted fork. 0 disables them
+    landmark-path-length: 96
+    # Whether town roads that would cross more than 64 blocks of open water get a dock at each shore with a
+    # ferry captain who carries players across, instead of being dropped. Applies to newly generated chunks
+    ferries: true
+    # Roughly how many blocks of town road there are per roadside Pokémon Center or Poké Mart. Centers on
+    # any two roads also stand at least this many blocks apart in a straight line. 0 disables them
+    building-spacing: 600
+    # Roughly how many blocks of town road there are per PokéStop on a small pad beside it. 0 disables them
+    poke-stop-spacing: 250
+    # Roughly how many blocks of town road there are per waypoint camp beside it: a rest stop with a
+    # PokéStop, benches and a campfire. 0 disables them
+    waypoint-spacing: 800
+    # Roughly how many blocks of town road there are per wild Trainer standing beside it. 0 disables them
+    trainer-spacing: 170
+    # Blocks between roadside encounter grass patches in new chunks; 0 disables them
+    grass-spacing: 64
+    # Roughly how many blocks of town road there are per Headbutt tree beside it. 0 disables them
+    headbutt-tree-spacing: 64
+    # Roughly how many blocks of town road there are per ripe berry tree beside it. 0 disables them
+    berry-tree-spacing: 180
+    # Roughly how many blocks of town road there are per hidden PokéChest on its shoulder. 0 disables them
+    hidden-item-spacing: 150
+    # Roughly how many blocks of town road there are per side path to a clearing walled off by a tree for
+    # Cut or a boulder for Rock Smash, with a PokéChest inside. 0 disables them
+    spur-spacing: 320
+    # Whether legendary Pokémon roam the town roads: one road per species, moving each day, met in route
+    # grass once a day until caught. Off also silences the rumour, the town news, the rustling grass and the
+    # map markers. Also requires legendary spawning enabled
+    roamers: true
+    # Whether gates on the roads into gym towns get a gatekeeper who turns back players without enough
+    # badges. Players can still go around the gate, so this only suggests an order to take the gyms in
+    gatekeepers: true
+    # Whether Poké Mart clerks in towns on the road network hand out parcels to deliver to a neighbouring
+    # town. Sneak and talk to a clerk to ask for one
+    deliveries: true
+    # Whether weather and time of day bring events to town roads: Ranger patrols in the rain, grunts
+    # blocking bridges at night, and lost Pokémon that need taking home
+    road-events: true
+    # Whether players can fly to towns they have reached by road, from the Town Map, using a party Pokémon
+    # that knows Fly
+    fly-to-visited-towns: true

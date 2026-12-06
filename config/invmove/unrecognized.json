@@ -77,7 +77,13 @@
     "com.kyusama.upgradepokemon.client.UpgradeScreen": true,
     "net.blay09.mods.waystones.client.gui.screen.WaystoneEditScreen": true,
     "net.blay09.mods.waystones.client.gui.screen.WaystoneModifierScreen": true,
-    "com.lothrazar.cyclic.block.generatorfluid.ScreenGeneratorFluid": true
+    "com.lothrazar.cyclic.block.generatorfluid.ScreenGeneratorFluid": true,
+    "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Slot1": true,
+    "ironfurnaces.gui.furnaces.BlockNetheriteFurnaceScreen": true,
+    "com.enderio.enderio.client.content.conduits.gui.ConduitScreen": true,
+    "com.enderio.core.client.gui.widgets.BaseEnumPickerWidget$SelectionScreen": true,
+    "com.enderio.enderio.client.content.filters.item.EnderItemFilterScreen": true,
+    "com.supermartijn642.trashcans.screen.TrashCanWidgetContainerScreen": true
   },
   "hideBackground": {
     "xiaojin.gachaaddiction.client.gui.screen.SlotMachineScreen": true,

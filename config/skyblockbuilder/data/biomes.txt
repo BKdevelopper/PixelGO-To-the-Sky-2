@@ -73,6 +73,9 @@ minecraft:wooded_badlands
 nullscape:crystal_peaks
 nullscape:shadowlands
 nullscape:void_barrens
+pixelmon:drowned_crimson
+pixelmon:drowned_dark
+pixelmon:drowned_warm
 pixelmon:ultra_crater
 pixelmon:ultra_deep_sea
 pixelmon:ultra_desert

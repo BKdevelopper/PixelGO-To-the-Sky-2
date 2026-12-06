@@ -4,6 +4,7 @@
 - Minion Crafting Table quest (Minions chapter)
 - Mystery Bags: minions (tier I), minion tools and upgrades
 - Mystery Bags: EXP candies, Rare Candy, PP Up / Max, Ability Capsule / Patch
+- Mystery Egg: 1% chance of a legendary
 
 ## Removed content
 

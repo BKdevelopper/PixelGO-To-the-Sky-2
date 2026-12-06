@@ -4,6 +4,7 @@
 - Quête Minion Crafting Table (chapitre Minions)
 - Mystery Bags : minions (palier I), outils et améliorations de minion
 - Mystery Bags : bonbons EXP, Rare Candy, PP Up / Max, Ability Capsule / Patch
+- Mystery Egg : 1 % de chance d'obtenir un légendaire
 
 ## Contenu retiré
 

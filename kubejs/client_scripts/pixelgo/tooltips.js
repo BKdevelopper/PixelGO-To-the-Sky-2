@@ -23,7 +23,7 @@ ItemEvents.modifyTooltips(event => {
   // NB : ces infobulles étaient posées par `.tooltip(...)` dans
   // startup_scripts/main.js, méthode qui n'existe plus sur ItemBuilder en
   // KubeJS 2101. Elles sont donc regroupées ici.
-  event.add('kubejs:random_egg', '§7Hatches into a random Pokémon egg')
+  event.add('kubejs:random_egg', '§7Hatches into a random Pokémon egg (1% legendary)')
   event.add('kubejs:ssr_ticket', '§7Summons a legendary — §b4%§7 shiny chance')
   event.add('kubejs:mega_key', '§7Summons a random Mega Pokémon')
   // Les boîtes mystères sont passées sous Treasure Bags : le mod pose déjà

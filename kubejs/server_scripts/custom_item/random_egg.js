@@ -1,5 +1,7 @@
 /* =============================================================================
- *  Œuf Mystère — donne un œuf de Pokémon aléatoire (jamais légendaire).
+ *  Œuf Mystère — donne un œuf de Pokémon aléatoire, 1 % de chance d'un légendaire
+ *  (spec `legendarychance:1` du mod PixelGO - Specs : il tire l'espèce légendaire ou non
+ *  après `random`, donc pas de `legendary:false` qui la retirerait).
  * =============================================================================
  *  Correctif Phase 2 / module 1 :
  *   · BUG-03 — le script comparait `player.mainHandItem === 'kubejs:random_egg'`,
@@ -18,7 +20,7 @@ ItemEvents.rightClicked('kubejs:random_egg', event => {
   event.item.count--
 
   player.server.runCommandSilent(
-    `execute at ${player.username} as ${player.username} run pokegive ${player.username} random legendary:false egg`)
+    `execute at ${player.username} as ${player.username} run pokegive ${player.username} random egg legendarychance:1`)
 
   PG.son(player, 'drop_reveal', 1.0, 1.0)
   PG.dire(player,

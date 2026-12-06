@@ -2948,17 +2948,6 @@
 		"&7Beating them also pays &6&l1200&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.3586D233A578FBBC.quest_subtitle: "&5Umbral Spire &8- &7Floor 6"
-	quest.35E1564DC9621C54.quest_desc: [
-		"&7The same &a&lCobblestone Minion&r&7, one tier up."
-		""
-		"&e&lUPGRADING"
-		"&7Right click the placed minion and press &aUpgrade&7. The cost of every tier is in JEI."
-		"&7To hand it in, press &aPickup&7: the minion comes back as an item &f&lat its tier&r&7."
-		""
-		"&7This is where the starter line stops. The &5&lPixelGO Minions&r&7 chapter takes it from here."
-	]
-	quest.35E1564DC9621C54.quest_subtitle: "&7Tier IV: faster, and it holds more"
-	quest.35E1564DC9621C54.title: "&7&lCobblestone Minion IV"
 	quest.360D5DE82359532A.quest_desc: [
 		"&7The same &6&lAeternalis Fuel Block&r&7 as on the main line. Here it is the step to the next ticket tier."
 		""
@@ -3403,15 +3392,6 @@
 	quest.3D9FFDC8AECA5C38.quest_subtitle: "&7+1 Speed IV"
 	quest.3D9FFDC8AECA5C38.title: "&a&lAdd IV SPD"
 	quest.3DA28FA71D456870.quest_desc: ["{quest.fossils.description.5}"]
-	quest.3DA9CB6024DF0C9D.quest_desc: [
-		"&7The same &a&lCobblestone Minion&r&7, one tier up."
-		""
-		"&e&lUPGRADING"
-		"&7Right click the placed minion and press &aUpgrade&7. The cost of every tier is in JEI."
-		"&7To hand it in, press &aPickup&7: the minion comes back as an item &f&lat its tier&r&7."
-	]
-	quest.3DA9CB6024DF0C9D.quest_subtitle: "&7Tier III: faster, and it holds more"
-	quest.3DA9CB6024DF0C9D.title: "&7&lCobblestone Minion III"
 	quest.3DC42BB024A1F00C.quest_desc: [
 		"&9&lRedstone Conduits&r &7carry up to &a16 coloured channels&7 in a single line."
 		""
@@ -5931,15 +5911,6 @@
 	quest.7385E22B0B87C8D8.title: "{quest.minions.title.26}"
 	quest.73BACED2EEF1D717.quest_desc: ["{quest.alola.description.13}"]
 	quest.73BACED2EEF1D717.title: "{quest.alola.title.2}"
-	quest.73D9A34D94483F8B.quest_desc: [
-		"&7The same &a&lCobblestone Minion&r&7, one tier up."
-		""
-		"&e&lUPGRADING"
-		"&7Right click the placed minion and press &aUpgrade&7. The cost of every tier is in JEI."
-		"&7To hand it in, press &aPickup&7: the minion comes back as an item &f&lat its tier&r&7."
-	]
-	quest.73D9A34D94483F8B.quest_subtitle: "&7Tier II: faster, and it holds more"
-	quest.73D9A34D94483F8B.title: "&7&lCobblestone Minion II"
 	quest.73F29298D1519153.quest_desc: [
 		"&7Four &8Blackstone Pebbles&7 make a &8&lBlackstone&r &7block."
 		""

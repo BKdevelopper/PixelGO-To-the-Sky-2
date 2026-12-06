@@ -67,11 +67,12 @@ const MINION_TIER_REWARDS = [
   { money: 800, bag: 'pixelgo:tier2' },
   { money: 1200, bag: 'pixelgo:tier2' },
 ];
+// 2026-12-06 : Cobblestone Minion II-IV supprimées en jeu par l'auteur, la ligne s'arrête au palier I (tiers: 1).
 const MINION_LINES = [
-  { minion: 'cobblestone', name: 'Cobblestone', ink: '&7&l', dep: '056A651565DC1C95', x: -2.5, y: 8.5, makes: 'cobblestone' },
+  { minion: 'cobblestone', name: 'Cobblestone', ink: '&7&l', dep: '056A651565DC1C95', x: -2.5, y: 8.5, makes: 'cobblestone', tiers: 1 },
   { minion: 'wheat', name: 'Wheat', ink: '&e&l', dep: '0897F67C04837138', x: 12.0, y: 3.0, makes: 'wheat and seeds' },
 ];
-const MINION_TIERS = MINION_LINES.flatMap((m) => ROMAN.map((roman, i) => ({
+const MINION_TIERS = MINION_LINES.flatMap((m) => ROMAN.slice(0, m.tiers || ROMAN.length).map((roman, i) => ({
   ...m, tier: i + 1, roman, ...MINION_TIER_REWARDS[i], id: hid(`minion-tier:${m.minion}:${i + 1}`),
 })));
 const MINION_QUESTS = MINION_TIERS.map((t) => ({

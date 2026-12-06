@@ -8,6 +8,7 @@
 - Boutique : catégorie Armes
 - Boutique : armures (les modèles d'ornement restent)
 - Boutique : élytres
+- Quêtes Cobblestone Minion II à IV (The beginning)
 
 ## Mods ajoutés
 

@@ -8,6 +8,7 @@
 - Shop: Weapons category
 - Shop: armor (trim templates stay)
 - Shop: elytra
+- Cobblestone Minion II to IV quests (The beginning)
 
 ## Added mods
 

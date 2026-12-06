@@ -66,3 +66,4 @@
 - Quêtes Minions : les crafts se font dans la Minion Crafting Table
 - Outils et Compactor de minion : plus de recette en double à l'établi
 - Grosse chute de FPS quand un Ultra Wormhole est chargé
+- Quêtes : « PixelGO » retiré des titres des chapitres Gates, Items et Minions

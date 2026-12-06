@@ -66,3 +66,4 @@
 - Minion quests: crafts are done in the Minion Crafting Table
 - Minion tools and Compactor: no more duplicate recipe at the crafting table
 - Big FPS drop while an Ultra Wormhole is loaded
+- Quests: "PixelGO" dropped from the Gates, Items and Minions chapter titles

@@ -599,7 +599,7 @@ export const LANG = {
     '',
     '&4&lClear a Demon Gate and you have finished this modpack. &7There is nothing above it.',
     '',
-    '&7It has its own chapter: &5&lPixelGO Gates&r&7. Read it before you walk into a red one.',
+    '&7It has its own chapter: &5&lGates&r&7. Read it before you walk into a red one.',
   ),
 
   /* =========================== WELCOME — Your Trainer, K is shared now */
@@ -697,7 +697,7 @@ export const LANG = {
         '&e&lUPGRADING',
         '&7Right click the placed minion and press &aUpgrade&7. The cost of every tier is in JEI.',
         `&7To hand it in, press &aPickup&7: the minion comes back as an item &f&lat its tier&r&7.`,
-        ...(last ? ['', `&7This is where the starter line stops. The &5&lPixelGO Minions&r&7 chapter takes it from here.`] : []),
+        ...(last ? ['', `&7This is where the starter line stops. The &5&lMinions&r&7 chapter takes it from here.`] : []),
       )],
     ];
   })),
@@ -1405,7 +1405,7 @@ CHAPTERS['pixelgo_items.snbt'] = {
     ),
     // stale cards elsewhere in the book: they still sent players to shops, chests and bags
     'quest.361F2484977B7C2F.quest_desc': L(
-      '&7&a&lPixelGO Items&r&7 raise a single IV by one point, up to &f&l31&r&7. They come out of the &a&lMetallurgic Infuser&r&7 (Mekanism) and from the &e&lbadges&r&7 of the Battle Towers - see the &6&lPixelGO Items&r&7 chapter.',
+      '&7&a&lPixelGO Items&r&7 raise a single IV by one point, up to &f&l31&r&7. They come out of the &a&lMetallurgic Infuser&r&7 (Mekanism) and from the &e&lbadges&r&7 of the Battle Towers - see the &6&lItems&r&7 chapter.',
     ),
     'quest.60542DE7B1C71E7A.quest_desc': L(
       '&7The rarest of them all: it is crafted (see &bJEI&7) or earned - the &e&lPokédex&r&7 at 100% and the &8&lSoul Sand Trophy&r&7 each give one. No chest or bag holds it any more.',

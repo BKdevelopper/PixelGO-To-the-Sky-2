@@ -55,3 +55,4 @@
 ## Fixes
 
 - Time Capsule shop price: 3,600 -> 100,000
+- Lucky Block spawn message now in English

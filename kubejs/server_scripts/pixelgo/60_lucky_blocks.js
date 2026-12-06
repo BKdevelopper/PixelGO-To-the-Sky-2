@@ -417,7 +417,7 @@ function lbAlerter(serveur, joueur, tier, pos) {
   joueur.setStatusMessage(
     Component.string(tier.couleur + '✦ ')
       .append(Component.translate('block.' + LB_MODID + '.' + tier.nom))
-      .append(Component.string(tier.couleur + ' est apparu a proximite !'))
+      .append(Component.string(tier.couleur + ' spawned nearby!'))
   )
 
   try {
@@ -440,7 +440,7 @@ function lbTenter(serveur, joueur) {
   if (Math.random() >= reglages.chance) return
 
   if (LB_ETAT.poses.length >= LB_MAX_SUIVIS) {
-    if (LB_DEBUG) console.info('[LuckyBlocks] Plafond de ' + LB_MAX_SUIVIS + ' blocs suivis atteint.')
+    if (LB_DEBUG) console.info('[LuckyBlocks] Cap of ' + LB_MAX_SUIVIS + ' tracked blocks reached.')
     return
   }
 
@@ -452,7 +452,7 @@ function lbTenter(serveur, joueur) {
 
   if (!pos) {
     if (LB_DEBUG) {
-      console.info('[LuckyBlocks] Aucun emplacement valide autour de ' + joueur.username +
+      console.info('[LuckyBlocks] No valid spot around ' + joueur.username +
         ' (' + dim + ', y=' + Math.floor(joueur.y) + ').')
     }
     return
@@ -474,8 +474,8 @@ function lbTenter(serveur, joueur) {
   })
 
   if (LB_DEBUG) {
-    console.info('[LuckyBlocks] ' + tier.nom + ' pose en ' + dim + ' ' +
-      pos.x + ' ' + pos.y + ' ' + pos.z + ' (pour ' + joueur.username + ').')
+    console.info('[LuckyBlocks] ' + tier.nom + ' placed in ' + dim + ' ' +
+      pos.x + ' ' + pos.y + ' ' + pos.z + ' (for ' + joueur.username + ').')
   }
 
   lbAlerter(serveur, joueur, tier, pos)
@@ -500,7 +500,7 @@ ServerEvents.tick(event => {
     try {
       lbTenter(event.server, joueur)
     } catch (err) {
-      console.error('[PixelGO/LuckyBlocks] Echec de l\'apparition pour ' + joueur.username + ' : ' + err)
+      console.error('[PixelGO/LuckyBlocks] Spawn failed for ' + joueur.username + ': ' + err)
     }
   })
 })

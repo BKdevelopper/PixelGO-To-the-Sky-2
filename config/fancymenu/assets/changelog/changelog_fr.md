@@ -55,3 +55,4 @@
 ## Corrections
 
 - Prix de la Time Capsule en boutique : 3 600 -> 100 000
+- Message d'apparition des Lucky Blocks affiché en anglais

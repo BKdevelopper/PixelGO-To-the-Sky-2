@@ -1,7 +1,9 @@
 ## Contenu ajouté
 
 - Recette : 2 cobblestone en ligne -> 1 deepslate
-- Quête Minion Crafting Table (chapitre PixelGO Minions)
+- Quête Minion Crafting Table (chapitre Minions)
+- Mystery Bags : minions (palier I), outils et améliorations de minion
+- Mystery Bags : bonbons EXP, Rare Candy, PP Up / Max, Ability Capsule / Patch
 
 ## Contenu retiré
 

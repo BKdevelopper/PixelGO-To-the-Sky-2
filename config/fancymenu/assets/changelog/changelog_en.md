@@ -1,7 +1,9 @@
 ## Added content
 
 - Recipe: 2 cobblestone in a row -> 1 deepslate
-- Minion Crafting Table quest (PixelGO Minions chapter)
+- Minion Crafting Table quest (Minions chapter)
+- Mystery Bags: minions (tier I), minion tools and upgrades
+- Mystery Bags: EXP candies, Rare Candy, PP Up / Max, Ability Capsule / Patch
 
 ## Removed content
 

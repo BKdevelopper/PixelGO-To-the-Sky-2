@@ -169,6 +169,76 @@
           "type": "minecraft:item",
           "weight": 40,
           "name": "excompressum:auto_heavy_sieve"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:gold_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:lapis_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:diamond_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:emerald_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:super_compactor_3000"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:solar_panel"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:personal_compactor_4000"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:advanced_gardening_hoe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:melon_dicer"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:pumpkin_dicer"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelmon:l_exp_candy",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelmon:ability_capsule"
         }
       ]
     }

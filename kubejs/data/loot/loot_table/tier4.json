@@ -227,6 +227,66 @@
           "type": "minecraft:item",
           "weight": 50,
           "name": "excompressum:auto_compressed_hammer"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:netherite_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:mithril_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelgo_minions:obsidian_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:personal_compactor_6000"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:personal_compactor_7000"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:greatest_tilling_hoe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:sculptor_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelmon:xl_exp_candy",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 25,
+          "name": "pixelmon:ability_patch"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelmon:pp_max"
         }
       ]
     }

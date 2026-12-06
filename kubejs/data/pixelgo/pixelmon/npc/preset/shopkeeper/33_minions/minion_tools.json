@@ -34,7 +34,7 @@
                         "count": 1
                       },
                       "buyPrice": 95,
-                      "sellPrice": 28.5
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -42,7 +42,7 @@
                         "count": 1
                       },
                       "buyPrice": 176,
-                      "sellPrice": 52.8
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -106,7 +106,7 @@
                         "count": 1
                       },
                       "buyPrice": 7775,
-                      "sellPrice": 2332.5
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -114,7 +114,7 @@
                         "count": 1
                       },
                       "buyPrice": 8522,
-                      "sellPrice": 2556.6
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -122,7 +122,7 @@
                         "count": 1
                       },
                       "buyPrice": 23216,
-                      "sellPrice": 6964.8
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -138,7 +138,7 @@
                         "count": 1
                       },
                       "buyPrice": 23882,
-                      "sellPrice": 7164.6
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -154,7 +154,7 @@
                         "count": 1
                       },
                       "buyPrice": 228016,
-                      "sellPrice": 68404.8
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -170,7 +170,7 @@
                         "count": 1
                       },
                       "buyPrice": 1943216,
-                      "sellPrice": 582964.8
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -178,7 +178,7 @@
                         "count": 1
                       },
                       "buyPrice": 3463775,
-                      "sellPrice": 1039132.5
+                      "sellPrice": 0
                     }
                   ],
                   "sellable": true,

@@ -234,7 +234,7 @@
                         "count": 1
                       },
                       "buyPrice": 540,
-                      "sellPrice": 162
+                      "sellPrice": 0
                     },
                     {
                       "item": {
@@ -242,7 +242,7 @@
                         "count": 1
                       },
                       "buyPrice": 3600,
-                      "sellPrice": 1080
+                      "sellPrice": 0
                     }
                   ],
                   "sellable": true,

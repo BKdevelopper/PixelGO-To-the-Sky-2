@@ -84,7 +84,17 @@ const BAGS_DEF = {
     I('mekanismgenerators:heat_generator', 40),
     I('cyclic:generator_food', 40),
     I('exdeorum:mechanical_sieve', 30),
-    I('exdeorum:mechanical_hammer', 30)
+    I('exdeorum:mechanical_hammer', 30),
+    // ajouts du 2026-12-06 (demande : plus de variété) : minions palier I, outils et améliorations
+    // PixelGO Minions, bonbons et objets Pixelmon. Pas d'objets enchantés : ils doivent rester revendables.
+    I('pixelgo_minions:cobblestone_minion_1', 40),
+    I('pixelgo_minions:wheat_minion_1', 40),
+    I('pixelgo_minions:oak_minion_1', 30),
+    I('pixelgo_minions:sugar_cane_minion_1', 30),
+    I('pixelgo_minions:rookie_hoe', 30),
+    I('pixelgo_minions:rookie_farming_axe', 30),
+    I('pixelmon:s_exp_candy', 50, [2, 4]),
+    I('pixelmon:rare_candy', 30, [1, 2])
   ],
   tier2: [
     I('pixelgoitems:trading_sim', 50),                       // pokehaancraftadd:trading_sim
@@ -120,7 +130,19 @@ const BAGS_DEF = {
     I('mekanismgenerators:bio_generator', 40),
     I('cyclic:generator_fuel', 40),
     I('excompressum:auto_sieve', 30),
-    I('excompressum:auto_hammer', 30)
+    I('excompressum:auto_hammer', 30),
+    // ajouts du 2026-12-06 (demande : plus de variété) : minions palier I, outils et améliorations
+    // PixelGO Minions, bonbons et objets Pixelmon. Pas d'objets enchantés : ils doivent rester revendables.
+    I('pixelgo_minions:carrot_minion_1', 30),
+    I('pixelgo_minions:potato_minion_1', 30),
+    I('pixelgo_minions:iron_minion_1', 30),
+    I('pixelgo_minions:coal_minion_1', 30),
+    I('pixelgo_minions:compactor', 40),
+    I('pixelgo_minions:auto_smelter', 40),
+    I('pixelgo_minions:basic_gardening_hoe', 30),
+    I('pixelgo_minions:basic_gardening_axe', 30),
+    I('pixelmon:m_exp_candy', 50, [2, 4]),
+    I('pixelmon:pp_up', 30)
   ],
   tier3: [
     I('enderstorage:ender_tank', 50),
@@ -154,7 +176,21 @@ const BAGS_DEF = {
     // ajouts du 2026-11-13 : génération d'énergie + tamis automatique
     I('mekanismgenerators:gas_burning_generator', 40),
     I('cyclic:generator_item', 40),
-    I('excompressum:auto_heavy_sieve', 40)
+    I('excompressum:auto_heavy_sieve', 40),
+    // ajouts du 2026-12-06 (demande : plus de variété) : minions palier I, outils et améliorations
+    // PixelGO Minions, bonbons et objets Pixelmon. Pas d'objets enchantés : ils doivent rester revendables.
+    I('pixelgo_minions:gold_minion_1', 30),
+    I('pixelgo_minions:lapis_minion_1', 30),
+    I('pixelgo_minions:diamond_minion_1', 25),
+    I('pixelgo_minions:emerald_minion_1', 25),
+    I('pixelgo_minions:super_compactor_3000', 40),
+    I('pixelgo_minions:solar_panel', 40),
+    I('pixelgo_minions:personal_compactor_4000', 40),
+    I('pixelgo_minions:advanced_gardening_hoe', 30),
+    I('pixelgo_minions:melon_dicer', 25),
+    I('pixelgo_minions:pumpkin_dicer', 25),
+    I('pixelmon:l_exp_candy', 40, [1, 3]),
+    I('pixelmon:ability_capsule', 30)
   ],
   tier4: [
     I('mekanism:ultimate_energy_cube', 50),
@@ -180,7 +216,19 @@ const BAGS_DEF = {
     // ajouts du 2026-11-13 : génération d'énergie + tamis / marteau automatiques
     I('cyclic:generator_fluid', 50),
     I('excompressum:auto_heavy_sieve', 50),
-    I('excompressum:auto_compressed_hammer', 50)
+    I('excompressum:auto_compressed_hammer', 50),
+    // ajouts du 2026-12-06 (demande : plus de variété) : minions palier I, outils et améliorations
+    // PixelGO Minions, bonbons et objets Pixelmon. Pas d'objets enchantés : ils doivent rester revendables.
+    I('pixelgo_minions:netherite_minion_1', 25),
+    I('pixelgo_minions:mithril_minion_1', 25),
+    I('pixelgo_minions:obsidian_minion_1', 25),
+    I('pixelgo_minions:personal_compactor_6000', 40),
+    I('pixelgo_minions:personal_compactor_7000', 30),
+    I('pixelgo_minions:greatest_tilling_hoe', 30),
+    I('pixelgo_minions:sculptor_axe', 30),
+    I('pixelmon:xl_exp_candy', 40, [1, 2]),
+    I('pixelmon:ability_patch', 25),
+    I('pixelmon:pp_max', 30)
   ]
 };
 /* Nombre de tirages par ouverture (2026-11-08) : 5 à 10 stacks, plus de pool « vanilla_chests ».

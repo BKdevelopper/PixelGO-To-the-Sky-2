@@ -231,6 +231,66 @@
           "type": "minecraft:item",
           "weight": 30,
           "name": "exdeorum:mechanical_hammer"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:cobblestone_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "pixelgo_minions:wheat_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:oak_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:sugar_cane_minion_1"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:rookie_hoe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelgo_minions:rookie_farming_axe"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 50,
+          "name": "pixelmon:s_exp_candy",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "name": "pixelmon:rare_candy",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     }

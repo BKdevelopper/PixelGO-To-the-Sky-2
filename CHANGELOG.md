@@ -1,5 +1,9 @@
 # Changelog — PixelGO - To the Sky 2
 
+## v3.3 — 2026-12-06
+
+- 
+
 ## v3.2 — 2026-11-14
 
 - Configs générées par les mises à jour de mods (Pixelmon 9.4.3, ModernFix, FancyMenu, JourneyMap x Pixelmon, Radar, Waystones, Sophisticated Storage…).

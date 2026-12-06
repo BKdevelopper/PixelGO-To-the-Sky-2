@@ -35,6 +35,8 @@
 /config/emcbridge/*report*.json
 /config/emcbridge/mapping-failures.json
 /config/fancymenu/user_variables.db
+/config/spark/activity.json
+/fancymenu_data/dragger_metas.json
 
 # Local / temporaire
 /.claude/settings.local.json

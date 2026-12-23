@@ -1,1 +1,3 @@
-*Pas encore de nouveautés pour cette version.*
+## Contenu ajouté
+
+- Notifications de progrès et de quêtes noires et violettes

@@ -1,5 +1,5 @@
 {
-  "textureId": "fancytoasts:textures/toast/vanilla.png",
+  "textureId": "fancytoasts:config/textures/pixelgo.png",
   "animationId": "fancytoasts:animations/toast/standard",
   "soundIds": {
     "TASK": "minecraft:block.note_block.chime",

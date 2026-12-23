@@ -2,7 +2,7 @@
 
 ## v3.3 — 2026-12-06
 
-- 
+- Fancy Toasts : texture noir et violet « PixelGO » (`config/fancytoasts/textures/pixelgo.png` + `.json`), dessinée par `tools/pixelgo-toasts/texture.py` et activée dans `config/fancytoasts/toast.json` (`fancytoasts:config/textures/pixelgo.png`).
 
 ## v3.2 — 2026-11-14
 

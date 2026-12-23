@@ -1,1 +1,3 @@
-*Nothing new in this version yet.*
+## Added content
+
+- Black and purple advancement and quest notifications

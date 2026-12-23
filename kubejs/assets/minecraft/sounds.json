@@ -14,6 +14,11 @@
     ],
   "replace": true
   },  
+  "pixelgo.goal_complete": {
+    "sounds": [
+      "custom/goal_complete"
+    ]
+  },  
   "pixelgo.pikachu": {
     "sounds": [
       "custom/pikachu"

@@ -3,13 +3,13 @@
   "animationId": "fancytoasts:animations/toast/standard",
   "soundIds": {
     "TASK": "minecraft:block.note_block.chime",
-    "GOAL": "minecraft:entity.firework_rocket.twinkle_far",
+    "GOAL": "minecraft:pixelgo.goal_complete",
     "CHALLENGE": "minecraft:ui.toast.challenge_complete"
   },
   "questSoundIds": {
     "TASK": "minecraft:block.note_block.bell",
-    "QUEST": "minecraft:block.note_block.chime",
-    "CHAPTER": "minecraft:entity.firework_rocket.twinkle_far",
+    "QUEST": "minecraft:pixelgo.goal_complete",
+    "CHAPTER": "minecraft:pixelgo.goal_complete",
     "BOOK": "minecraft:ui.toast.challenge_complete"
   },
   "version": 1

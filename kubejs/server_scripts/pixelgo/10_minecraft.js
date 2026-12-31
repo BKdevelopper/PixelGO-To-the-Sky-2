@@ -168,6 +168,14 @@ ServerEvents.recipes(event => {
     2: 'minecraft:redstone'
   })
 
+  // La Flux Dust n'a que la compression sur bedrock (`enableFluxRecipe`,
+  // désactivée dans fluxnetworks-server.toml). Sans elle, ni Flux Block, ni
+  // Flux Plug, ni Controller, ni Storage.
+  event.shaped('8x fluxnetworks:flux_dust', ['RRR', 'ROR', 'RRR'], {
+    R: '#c:dusts/redstone',
+    O: 'minecraft:obsidian'
+  }).id('kubejs:flux_dust')
+
   // Industrial Foregoing retiré du pack : le bloc décoratif repart du slime
   // vanilla teint en rose plutôt que du lingot de slime rose d'IF.
   event.shaped('kubejs:pink_slime_block', ['SSS', 'SDS', 'SSS'], {

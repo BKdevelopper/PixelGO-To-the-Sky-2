@@ -37,10 +37,14 @@ function pomOriginesObsoletes (player) {
   const origines = player.getData(attachement).getOrigins()
   const obsoletes = []
   const it = origines.entrySet().iterator()
+  /* PIÈGE RHINO : un `const` dans une boucle garde la valeur du premier tour. */
+  let e = null
+  let calque = ''
+  let origine = ''
   while (it.hasNext()) {
-    const e = it.next()
-    const calque = String(e.getKey())
-    const origine = String(e.getValue())
+    e = it.next()
+    calque = String(e.getKey())
+    origine = String(e.getValue())
     if (calque !== 'neoorigins:origin' || origine.split(':')[0] !== POM_NAMESPACE) {
       obsoletes.push(calque + '=' + origine)
     }
@@ -53,11 +57,13 @@ PlayerEvents.loggedIn(event => {
   if (player.fake) return
   const nom = player.username
   event.server.scheduleInTicks(POM_DELAI_TICKS, () => {
+    /* PIÈGE RHINO : déclarations HORS du `try` (« redeclaration of var »). */
+    let joueur = null
+    let obsoletes = []
     try {
-      let joueur = null
       event.server.players.forEach(p => { if (p.username === nom) joueur = p })
       if (!joueur) return
-      const obsoletes = pomOriginesObsoletes(joueur)
+      obsoletes = pomOriginesObsoletes(joueur)
       if (obsoletes.length === 0) return
       console.info('[PixelGO/Origines] ' + nom + ' : ancienne origine (' + obsoletes.join(', ') +
         '), réinitialisation')

@@ -40,6 +40,9 @@ const SXV_PERIODE_TICKS = 20
 /** Clé de la référence dans les données persistantes du joueur. */
 const SXV_CLE = 'pixelgo_skill_xp_vanilla_ref'
 
+/** Marque « rattrapage de l'arbre d'origine déjà fait », même stockage. */
+const SXV_CLE_RATTRAPAGE = 'pixelgo_skill_xp_origine_rattrapage'
+
 let SXV_TICK = 0
 let SXV_ALERTE_COMMANDE = false
 
@@ -75,6 +78,14 @@ function sxvSynchroniser (player) {
 
   const ref = sxvLireRef(player)
   if (ref === null) return
+
+  /* Avant le gain du passage, et sur l'ancienne référence : rien n'est
+   * crédité deux fois. */
+  try {
+    sxvRattraperOrigine(player, Math.min(ref, total))
+  } catch (err) {
+    console.error('[PixelGO/SkillXP] Rattrapage de l\'arbre d\'origine impossible : ' + err)
+  }
 
   /* Première vue, ou total en baisse (mort, /xp set) : simple recalage. */
   if (ref < 0 || total <= ref) {
@@ -125,16 +136,43 @@ function sxvApi () {
   return SXV_API
 }
 
-function sxvCrediterOrigine (player, gain) {
+/** Expériences (API Puffish) des arbres d'origine débloqués du joueur.
+ *
+ *  PIÈGE RHINO : jamais de `const` dans le corps d'une boucle. Il garde la
+ *  valeur du premier tour, sans erreur : la boucle relisait `pixelgo` à chaque
+ *  tour et les arbres d'origine restaient à 0 (corrigé le 2026-12-31). */
+function sxvExperiencesOrigine (player) {
+  const trouvees = []
   const api = sxvApi()
-  if (!api) return
+  if (!api) return trouvees
   const categories = api.streamUnlockedCategories(player).toList()
+  let categorie = null
+  let experience = null
   for (let i = 0; i < categories.size(); i++) {
-    const categorie = categories.get(i)
+    categorie = categories.get(i)
     if (!String(categorie.getId().getPath()).startsWith(SXV_PREFIXE_ORIGINE)) continue
-    const experience = categorie.getExperience()
-    if (experience.isPresent()) experience.get().addTotal(player, gain)
+    experience = categorie.getExperience()
+    if (experience.isPresent()) trouvees.push(experience.get())
   }
+  return trouvees
+}
+
+function sxvCrediterOrigine (player, gain) {
+  sxvExperiencesOrigine(player).forEach(experience => experience.addTotal(player, gain))
+}
+
+/** Une seule fois par joueur : l'arbre d'origine débloqué, s'il est encore à
+ *  0, reçoit l'XP vanilla déjà au compteur (perdue à cause du bug ci-dessus).
+ *  Sans arbre débloqué, on attend que le joueur choisisse une origine. */
+function sxvRattraperOrigine (player, total) {
+  if (!(total >= 0) || player.persistentData.contains(SXV_CLE_RATTRAPAGE)) return
+  const experiences = sxvExperiencesOrigine(player)
+  if (experiences.length === 0) return
+  player.persistentData.putBoolean(SXV_CLE_RATTRAPAGE, true)
+  if (total === 0) return
+  experiences.forEach(experience => {
+    if (Number(experience.getTotal(player)) === 0) experience.addTotal(player, total)
+  })
 }
 
 /* --- Boucle serveur ------------------------------------------------------ */

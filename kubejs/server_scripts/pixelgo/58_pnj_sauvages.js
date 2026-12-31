@@ -155,11 +155,16 @@ function psAge (e) {
 
 function psProteges (combattants, e) {
   const r2 = PS_RAYON_COMBAT * PS_RAYON_COMBAT
+  /* PIÈGE RHINO : un `const` dans une boucle garde la valeur du premier tour. */
+  let c = null
+  let dx = 0
+  let dy = 0
+  let dz = 0
   for (let i = 0; i < combattants.length; i++) {
-    const c = combattants[i]
-    const dx = e.x - c.x
-    const dy = e.y - c.y
-    const dz = e.z - c.z
+    c = combattants[i]
+    dx = e.x - c.x
+    dy = e.y - c.y
+    dz = e.z - c.z
     if (dx * dx + dy * dy + dz * dz <= r2) return true
   }
   return false

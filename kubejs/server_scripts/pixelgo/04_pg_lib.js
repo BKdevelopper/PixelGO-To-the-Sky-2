@@ -118,8 +118,10 @@ const PG = {
    * au chargement. On passe par `arguments`, qui fonctionne partout. */
   dire (player) {
     let msg = Text.of('')
+    /* PIÈGE RHINO : un `const` dans une boucle garde la valeur du premier tour. */
+    let c = null
     for (let i = 1; i < arguments.length; i++) {
-      const c = arguments[i]
+      c = arguments[i]
       msg = msg.append(typeof c === 'string' ? Text.of(c) : c)
     }
     player.tell(msg)

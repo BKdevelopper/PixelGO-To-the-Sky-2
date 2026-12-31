@@ -3,6 +3,7 @@
 - Notifications de progrès et de quêtes noires et violettes
 - Nouveau son de quête, de chapitre et d'objectif terminés
 - Recette de la Flux Dust (Flux Networks)
+- Les 78 baies Pixelmon poussent dans les Botany Pots et les Power Pots
 
 ## Corrections
 

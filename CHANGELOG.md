@@ -6,6 +6,7 @@
 - Fancy Toasts : son `goal_complete.ogg` (`minecraft:pixelgo.goal_complete`, déclaré dans `kubejs/assets/minecraft/sounds.json`) pour les progrès Goal, les quêtes et les chapitres ; tâches, défis et livre terminé inchangés.
 - Arbres d'origine bloqués à 0 XP (`59_skill_xp_vanilla.js`) : un `const` dans une boucle garde, sous Rhino, la valeur du premier tour, donc seul `pixelgo` était relu et `origin_*` jamais crédité. Rattrapage unique par joueur (`pixelgo_skill_xp_origine_rattrapage`) : l'arbre débloqué, s'il est à 0, reçoit l'XP vanilla au compteur. Même piège corrigé dans `61_origines_pixelmon.js` (migration des anciennes origines), `58_pnj_sauvages.js` (seul le premier combattant était protégé) et `04_pg_lib.js` (`PG.dire` répétait le premier morceau).
 - Flux Networks : recette `kubejs:flux_dust` (8 redstone autour d'1 obsidienne -> 8 Flux Dust, `10_minecraft.js`). La poudre était introuvable (`enableFluxRecipe = false`), donc Flux Block, Plug, Controller, Configurator et Storage étaient infabricables.
+- Botany Pots / Power Pots : 78 recettes `kubejs:botanypots/<baie>_berry` (`35_machines.js`), mêmes valeurs que les noigrumes (terre, 2400 ticks, 1 baie), pour automatiser la Berry Singularity (2 500 baies).
 
 ## v3.2 — 2026-11-14
 

@@ -137,13 +137,14 @@ ServerEvents.recipes(event => {
    *  Mekanism, four à alliage / lieur d'âmes Ender IO, solidificateur
    *  Cyclic) sont supprimées. Même liste que tools/pixelgo-quests/berries.mjs.
    * -------------------------------------------------------------------- */
-  const ALL_BERRIES = `cheri chesto pecha rawst aspear leppa oran persim lum sitrus figy wiki
+  const BERRY_NAMES = `cheri chesto pecha rawst aspear leppa oran persim lum sitrus figy wiki
     mago aguav iapapa razz bluk nanab wepear pinap pomeg kelpsy qualot hondew grepa tamato
     cornn magost rabuta nomel spelon pamtre watmel durin belue occa passho wacan rindo yache
     chople kebia shuca coba payapa tanga charti kasib haban colbur babiri chilan roseli liechi
     ganlon salac petaya apicot lansat starf pumkin drash eggant strib nutpea ginema kuo yago
     touga niniku topo enigma micle custap jaboca rowap kee maranga`
-    .trim().split(/\s+/).map(b => ({ item: `pixelmon:${b}_berry` }))
+    .trim().split(/\s+/)
+  const ALL_BERRIES = BERRY_NAMES.map(b => ({ item: `pixelmon:${b}_berry` }))
   ;[
     ['random_ev', { item: 'pixelmon:sapphire' }],
     ['random_iv', { item: 'pixelmon:ruby' }],
@@ -156,6 +157,24 @@ ServerEvents.recipes(event => {
       ingredients: ALL_BERRIES.concat([extra]),
       result: { count: 1, id: `pixelgoitems:${name}` }
     }).id(`kubejs:berries/${name}`)
+  })
+
+  /* --- Baies en pot (Botany Pots / Power Pots) ----------------------------
+   *  Mêmes valeurs que les noigrumes de
+   *  kubejs/data/botanypots/recipe/pixelmon/crop : terre, 2 min, 1 baie.
+   * -------------------------------------------------------------------- */
+  BERRY_NAMES.forEach(b => {
+    event.custom({
+      type: 'botanypots:block_derived_crop',
+      block: `pixelmon:berry_plant_${b}`,
+      input: { item: `pixelmon:${b}_berry` },
+      soil: { tag: 'botanypots:soil/dirt' },
+      grow_time: 2400,
+      drops: [{
+        type: 'botanypots:items',
+        items: [{ result: { id: `pixelmon:${b}_berry`, count: 1 } }]
+      }]
+    }).id(`kubejs:botanypots/${b}_berry`)
   })
 
   /* --- Broyeur (Cyclic) -------------------------------------------------

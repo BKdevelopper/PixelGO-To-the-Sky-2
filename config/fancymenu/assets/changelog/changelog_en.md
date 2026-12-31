@@ -3,6 +3,7 @@
 - Black and purple advancement and quest notifications
 - New sound for completed quests, chapters and goals
 - Flux Dust recipe (Flux Networks)
+- All 78 Pixelmon berries grow in Botany Pots and Power Pots
 
 ## Fixes
 

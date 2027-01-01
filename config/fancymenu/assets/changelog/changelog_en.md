@@ -87,6 +87,7 @@
 
 ## Fixes
 
+- Quest texts replaced by an error
 - Origin skill trees gain XP again
 - Vanilla XP already earned is given back to the origin tree
 - Wild trainers no longer disappear mid-battle when several players are fighting

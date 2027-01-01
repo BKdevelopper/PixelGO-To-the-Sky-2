@@ -35,7 +35,7 @@ const id = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10)
 const GRAD = /&#[0-9A-Fa-f]{6}/g;
 const isGradient = (s) => (s.match(GRAD) || []).length > 2;
 const plainOfGradient = (s) => s.replace(GRAD, '');
-const translatable = (s) => s.trim() && !/^\{[\w.]+\}$/.test(s) && /[A-Za-z]/.test(s.replace(/&#?[0-9A-Fa-f]{1,6}|&[0-9a-fk-or]/gi, ''));
+const translatable = (s) => s.trim() && !/^(?:&r)?\{[\w.]+\}$/.test(s) && /[A-Za-z]/.test(s.replace(/&#?[0-9A-Fa-f]{1,6}|&[0-9a-fk-or]/gi, ''));
 
 // ---------------------------------------------------------------- sources
 function snbtStrings() {

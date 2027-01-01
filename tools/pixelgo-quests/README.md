@@ -57,7 +57,11 @@ The book reads from **two** files, which is easy to miss:
 | File | What is in it |
 |---|---|
 | `config/ftbquests/quests/lang/en_us.snbt` | descriptions written inline, plus every title and subtitle |
-| `kubejs/assets/kubejs/lang/en_us.json` | descriptions the snbt only *references*, as `{quest.<chapter>.description.N}` |
+| `kubejs/assets/kubejs/lang/en_us.json` | descriptions the snbt only *references*, as `&r{quest.<chapter>.description.N}` |
+
+**Keep the `&r` in front of the reference.** Since FTB Quests 2101.1.42 a line that starts with `{` and
+ends with `}` is read as JSON, and a bare `{quest.…}` shows `<Error>`. In the referenced text, a `&`
+followed by a space must be written `\\&`, or the whole line turns into "Invalid formatting!".
 
 252 of the 585 descriptions are references into the second file. A pass that only edits the
 snbt touches less than half the book.

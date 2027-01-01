@@ -98,7 +98,7 @@ const RENAME = {
 }
 const plainName = id => {
   let s = current[id] || ''
-  const sub = s.match(/^\{(.+)\}$/)
+  const sub = s.match(/^(?:&r)?\{(.+)\}$/)
   if (sub) s = kj[sub[1]] !== undefined ? kj[sub[1]] : sub[1]
   s = s.replace(/&#[0-9A-Fa-f]{6}/g, '').replace(/&[0-9a-fk-orz]/gi, '')
     .replace(/^\s*-\s*/, '').trim()   // idempotent : on retire un tiret déjà posé

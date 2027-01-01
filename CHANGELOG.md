@@ -2,6 +2,7 @@
 
 ## v3.3 — 2026-12-06
 
+- Quêtes en `<Error>` : FTB Quests 2101.1.42 lit comme du JSON toute ligne du type `{clé}`. Les 315 références `{quest.…}` de `en_us.snbt` et `fr_fr.snbt` sont préfixées par `&r` ; `lang.mjs`, `style.mjs` et `quest-gradient.js` reconnaissent cette forme. `&` suivis d'une espace échappés dans 3 textes du chapitre Minions (`kubejs/assets/kubejs/lang/en_us.json`).
 - Fancy Toasts : texture noir et violet « PixelGO » (`config/fancytoasts/textures/pixelgo.png` + `.json`), dessinée par `tools/pixelgo-toasts/texture.py` et activée dans `config/fancytoasts/toast.json` (`fancytoasts:config/textures/pixelgo.png`).
 - Fancy Toasts : son `goal_complete.ogg` (`minecraft:pixelgo.goal_complete`, déclaré dans `kubejs/assets/minecraft/sounds.json`) pour les progrès Goal, les quêtes et les chapitres ; tâches, défis et livre terminé inchangés.
 - Arbres d'origine bloqués à 0 XP (`59_skill_xp_vanilla.js`) : un `const` dans une boucle garde, sous Rhino, la valeur du premier tour, donc seul `pixelgo` était relu et `origin_*` jamais crédité. Rattrapage unique par joueur (`pixelgo_skill_xp_origine_rattrapage`) : l'arbre débloqué, s'il est à 0, reçoit l'XP vanilla au compteur. Même piège corrigé dans `61_origines_pixelmon.js` (migration des anciennes origines), `58_pnj_sauvages.js` (seul le premier combattant était protégé) et `04_pg_lib.js` (`PG.dire` répétait le premier morceau).

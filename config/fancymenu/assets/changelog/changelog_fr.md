@@ -87,6 +87,7 @@
 
 ## Corrections
 
+- Textes des quêtes remplacés par une erreur
 - Les arbres de compétences d'origine gagnent de nouveau de l'XP
 - L'XP vanilla déjà gagnée est rendue à l'arbre d'origine
 - Les dresseurs sauvages ne disparaissent plus pendant un combat à plusieurs joueurs

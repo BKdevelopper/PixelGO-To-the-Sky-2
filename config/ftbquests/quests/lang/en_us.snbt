@@ -44,86 +44,86 @@
 	image.29B5A50C77238E9E.title: "Opt for BisectHosting with code pixelgo for a 25% discount on your first month! Enjoy 20 server locations and an automated modpack installer for an exceptional gaming experience."
 	image.40BE1840FC8DAE64.title: "Donate to help me work on the project"
 	image.676444EBAF6AF56B.title: "Join our discord for the best help and information"
-	quest.0000000000000132.quest_desc: ["{quest.mystical_agriculture.description.2}"]
-	quest.0000000000000132.title: "{quest.mystical_agriculture.title.3}"
-	quest.0000000000000134.quest_desc: ["{quest.mystical_agriculture.description.3}"]
-	quest.0000000000000134.title: "{quest.mystical_agriculture.title.4}"
-	quest.0000000000000136.quest_desc: ["{quest.mystical_agriculture.description.4}"]
-	quest.0000000000000136.title: "{quest.mystical_agriculture.title.5}"
-	quest.0000000000000138.quest_desc: ["{quest.mystical_agriculture.description.5}"]
-	quest.0000000000000138.title: "{quest.mystical_agriculture.title.6}"
-	quest.000000000000013A.quest_desc: ["{quest.mystical_agriculture.description.6}"]
-	quest.000000000000013A.title: "{quest.mystical_agriculture.title.7}"
-	quest.000000000000013C.quest_desc: ["{quest.mystical_agriculture.description.7}"]
-	quest.000000000000013C.title: "{quest.mystical_agriculture.title.8}"
-	quest.000000000000013E.quest_desc: ["{quest.mystical_agriculture.description.8}"]
+	quest.0000000000000132.quest_desc: ["&r{quest.mystical_agriculture.description.2}"]
+	quest.0000000000000132.title: "&r{quest.mystical_agriculture.title.3}"
+	quest.0000000000000134.quest_desc: ["&r{quest.mystical_agriculture.description.3}"]
+	quest.0000000000000134.title: "&r{quest.mystical_agriculture.title.4}"
+	quest.0000000000000136.quest_desc: ["&r{quest.mystical_agriculture.description.4}"]
+	quest.0000000000000136.title: "&r{quest.mystical_agriculture.title.5}"
+	quest.0000000000000138.quest_desc: ["&r{quest.mystical_agriculture.description.5}"]
+	quest.0000000000000138.title: "&r{quest.mystical_agriculture.title.6}"
+	quest.000000000000013A.quest_desc: ["&r{quest.mystical_agriculture.description.6}"]
+	quest.000000000000013A.title: "&r{quest.mystical_agriculture.title.7}"
+	quest.000000000000013C.quest_desc: ["&r{quest.mystical_agriculture.description.7}"]
+	quest.000000000000013C.title: "&r{quest.mystical_agriculture.title.8}"
+	quest.000000000000013E.quest_desc: ["&r{quest.mystical_agriculture.description.8}"]
 	quest.000000000000013E.title: "Insanium Essence"
-	quest.0000000000000140.quest_desc: ["{quest.mystical_agriculture.description.9}"]
-	quest.000000000000014E.quest_desc: ["{quest.mystical_agriculture.description.10}"]
-	quest.0000000000000150.quest_desc: ["{quest.mystical_agriculture.description.11}"]
-	quest.0000000000000152.quest_desc: ["{quest.mystical_agriculture.description.12}"]
-	quest.0000000000000154.quest_desc: ["{quest.mystical_agriculture.description.13}"]
-	quest.0000000000000156.quest_desc: ["{quest.mystical_agriculture.description.14}"]
-	quest.0000000000000158.quest_desc: ["{quest.mystical_agriculture.description.15}"]
-	quest.000000000000015A.quest_desc: ["{quest.mystical_agriculture.description.16}"]
-	quest.000000000000015C.quest_desc: ["{quest.mystical_agriculture.description.17}"]
-	quest.000000000000015E.quest_desc: ["{quest.mystical_agriculture.description.18}"]
-	quest.0000000000000160.quest_desc: ["{quest.mystical_agriculture.description.19}"]
-	quest.0000000000000162.quest_desc: ["{quest.mystical_agriculture.description.20}"]
-	quest.0000000000000164.quest_desc: ["{quest.mystical_agriculture.description.21}"]
-	quest.0000000000000166.quest_desc: ["{quest.mystical_agriculture.description.22}"]
-	quest.0000000000000168.quest_desc: ["{quest.mystical_agriculture.description.23}"]
-	quest.000000000000016A.quest_desc: ["{quest.mystical_agriculture.description.24}"]
-	quest.000000000000016C.quest_desc: ["{quest.mystical_agriculture.description.25}"]
-	quest.000000000000016E.quest_desc: ["{quest.mystical_agriculture.description.26}"]
-	quest.0000000000000170.quest_desc: ["{quest.mystical_agriculture.description.27}"]
-	quest.0000000000000172.quest_desc: ["{quest.mystical_agriculture.description.28}"]
-	quest.0000000000000174.quest_desc: ["{quest.mystical_agriculture.description.29}"]
-	quest.0000000000000182.quest_desc: ["{quest.mystical_agriculture.description.30}"]
-	quest.0000000000000184.quest_desc: ["{quest.mystical_agriculture.description.31}"]
-	quest.0000000000000186.quest_desc: ["{quest.mystical_agriculture.description.32}"]
-	quest.0000000000000188.quest_desc: ["{quest.mystical_agriculture.description.33}"]
-	quest.000000000000018A.quest_desc: ["{quest.mystical_agriculture.description.34}"]
-	quest.000000000000018C.quest_desc: ["{quest.mystical_agriculture.description.35}"]
-	quest.000000000000018E.quest_desc: ["{quest.mystical_agriculture.description.36}"]
-	quest.000000000000019A.quest_desc: ["{quest.mystical_agriculture.description.41}"]
-	quest.000000000000019E.quest_desc: ["{quest.mystical_agriculture.description.42}"]
-	quest.00000000000001A2.quest_desc: ["{quest.mystical_agriculture.description.43}"]
-	quest.00000000000001A4.quest_desc: ["{quest.mystical_agriculture.description.44}"]
-	quest.00000000000001A4.title: "{quest.mystical_agriculture.title.9}"
-	quest.00000000000001A8.quest_desc: ["{quest.mystical_agriculture.description.45}"]
-	quest.00000000000001A8.title: "{quest.mystical_agriculture.title.10}"
-	quest.00000000000001AA.quest_desc: ["{quest.mystical_agriculture.description.46}"]
-	quest.00000000000001AA.title: "{quest.mystical_agriculture.title.11}"
-	quest.00000000000001AC.quest_desc: ["{quest.mystical_agriculture.description.47}"]
-	quest.00000000000001AC.title: "{quest.mystical_agriculture.title.12}"
-	quest.00000000000001AE.quest_desc: ["{quest.mystical_agriculture.description.48}"]
-	quest.00000000000001AE.title: "{quest.mystical_agriculture.title.13}"
+	quest.0000000000000140.quest_desc: ["&r{quest.mystical_agriculture.description.9}"]
+	quest.000000000000014E.quest_desc: ["&r{quest.mystical_agriculture.description.10}"]
+	quest.0000000000000150.quest_desc: ["&r{quest.mystical_agriculture.description.11}"]
+	quest.0000000000000152.quest_desc: ["&r{quest.mystical_agriculture.description.12}"]
+	quest.0000000000000154.quest_desc: ["&r{quest.mystical_agriculture.description.13}"]
+	quest.0000000000000156.quest_desc: ["&r{quest.mystical_agriculture.description.14}"]
+	quest.0000000000000158.quest_desc: ["&r{quest.mystical_agriculture.description.15}"]
+	quest.000000000000015A.quest_desc: ["&r{quest.mystical_agriculture.description.16}"]
+	quest.000000000000015C.quest_desc: ["&r{quest.mystical_agriculture.description.17}"]
+	quest.000000000000015E.quest_desc: ["&r{quest.mystical_agriculture.description.18}"]
+	quest.0000000000000160.quest_desc: ["&r{quest.mystical_agriculture.description.19}"]
+	quest.0000000000000162.quest_desc: ["&r{quest.mystical_agriculture.description.20}"]
+	quest.0000000000000164.quest_desc: ["&r{quest.mystical_agriculture.description.21}"]
+	quest.0000000000000166.quest_desc: ["&r{quest.mystical_agriculture.description.22}"]
+	quest.0000000000000168.quest_desc: ["&r{quest.mystical_agriculture.description.23}"]
+	quest.000000000000016A.quest_desc: ["&r{quest.mystical_agriculture.description.24}"]
+	quest.000000000000016C.quest_desc: ["&r{quest.mystical_agriculture.description.25}"]
+	quest.000000000000016E.quest_desc: ["&r{quest.mystical_agriculture.description.26}"]
+	quest.0000000000000170.quest_desc: ["&r{quest.mystical_agriculture.description.27}"]
+	quest.0000000000000172.quest_desc: ["&r{quest.mystical_agriculture.description.28}"]
+	quest.0000000000000174.quest_desc: ["&r{quest.mystical_agriculture.description.29}"]
+	quest.0000000000000182.quest_desc: ["&r{quest.mystical_agriculture.description.30}"]
+	quest.0000000000000184.quest_desc: ["&r{quest.mystical_agriculture.description.31}"]
+	quest.0000000000000186.quest_desc: ["&r{quest.mystical_agriculture.description.32}"]
+	quest.0000000000000188.quest_desc: ["&r{quest.mystical_agriculture.description.33}"]
+	quest.000000000000018A.quest_desc: ["&r{quest.mystical_agriculture.description.34}"]
+	quest.000000000000018C.quest_desc: ["&r{quest.mystical_agriculture.description.35}"]
+	quest.000000000000018E.quest_desc: ["&r{quest.mystical_agriculture.description.36}"]
+	quest.000000000000019A.quest_desc: ["&r{quest.mystical_agriculture.description.41}"]
+	quest.000000000000019E.quest_desc: ["&r{quest.mystical_agriculture.description.42}"]
+	quest.00000000000001A2.quest_desc: ["&r{quest.mystical_agriculture.description.43}"]
+	quest.00000000000001A4.quest_desc: ["&r{quest.mystical_agriculture.description.44}"]
+	quest.00000000000001A4.title: "&r{quest.mystical_agriculture.title.9}"
+	quest.00000000000001A8.quest_desc: ["&r{quest.mystical_agriculture.description.45}"]
+	quest.00000000000001A8.title: "&r{quest.mystical_agriculture.title.10}"
+	quest.00000000000001AA.quest_desc: ["&r{quest.mystical_agriculture.description.46}"]
+	quest.00000000000001AA.title: "&r{quest.mystical_agriculture.title.11}"
+	quest.00000000000001AC.quest_desc: ["&r{quest.mystical_agriculture.description.47}"]
+	quest.00000000000001AC.title: "&r{quest.mystical_agriculture.title.12}"
+	quest.00000000000001AE.quest_desc: ["&r{quest.mystical_agriculture.description.48}"]
+	quest.00000000000001AE.title: "&r{quest.mystical_agriculture.title.13}"
 	quest.00000000000001B0.quest_desc: ["&7Craft a &a&lSupremium Armor&r&7."]
 	quest.00000000000001B0.title: "Supremium Armor"
-	quest.0000000000000890.title: "{quest.mekanism.title.2}"
-	quest.0000000000000892.title: "{quest.mekanism.title.3}"
+	quest.0000000000000890.title: "&r{quest.mekanism.title.2}"
+	quest.0000000000000892.title: "&r{quest.mekanism.title.3}"
 	quest.00000000000008B5.title: "Radiation Gear"
-	quest.0000000000000ACA.quest_desc: ["{quest.rftools.description.2}"]
-	quest.0000000000000ACC.quest_desc: ["{quest.rftools.description.3}"]
-	quest.0000000000000AD0.quest_desc: ["{quest.rftools.description.4}"]
+	quest.0000000000000ACA.quest_desc: ["&r{quest.rftools.description.2}"]
+	quest.0000000000000ACC.quest_desc: ["&r{quest.rftools.description.3}"]
+	quest.0000000000000AD0.quest_desc: ["&r{quest.rftools.description.4}"]
 	quest.0000000000000AD2.quest_desc: [
-		"{quest.rftools.description.5}"
-		"{quest.rftools.description.6}"
-		"{quest.rftools.description.7}"
-		"{quest.rftools.description.8}"
+		"&r{quest.rftools.description.5}"
+		"&r{quest.rftools.description.6}"
+		"&r{quest.rftools.description.7}"
+		"&r{quest.rftools.description.8}"
 		""
-		"{quest.rftools.description.9}"
+		"&r{quest.rftools.description.9}"
 	]
-	quest.0000000000000B07.quest_desc: ["{quest.rftools.description.10}"]
+	quest.0000000000000B07.quest_desc: ["&r{quest.rftools.description.10}"]
 	quest.0000000000000B09.quest_desc: [
-		"{quest.rftools.description.11}"
-		"{quest.rftools.description.12}"
-		"{quest.rftools.description.13}"
-		"{quest.rftools.description.14}"
-		"{quest.rftools.description.15}"
+		"&r{quest.rftools.description.11}"
+		"&r{quest.rftools.description.12}"
+		"&r{quest.rftools.description.13}"
+		"&r{quest.rftools.description.14}"
+		"&r{quest.rftools.description.15}"
 	]
-	quest.0000000000000B0B.quest_desc: ["{quest.rftools.description.14}"]
+	quest.0000000000000B0B.quest_desc: ["&r{quest.rftools.description.14}"]
 	quest.0013F6A93BD4F277.quest_desc: [
 		"&7Complete an expedition on &c&lBeast Ball&r&7 difficulty."
 		""
@@ -156,7 +156,7 @@
 		"&7Beating them also pays &6&l900&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.004C17A18C6065EC.quest_subtitle: "&5Umbral Spire &8- &7Floor 4"
-	quest.007DD92E13F1C882.quest_desc: ["{quest.unconventional_evolution.description.17}"]
+	quest.007DD92E13F1C882.quest_desc: ["&r{quest.unconventional_evolution.description.17}"]
 	quest.008952FC09773BC7.quest_desc: ["&7Complete &f&l5&r&7 legendary trades with the Legend Broker."]
 	quest.008952FC09773BC7.quest_subtitle: "&7Five legendary trades"
 	quest.008952FC09773BC7.title: "&6&lKeeper of Legends"
@@ -194,8 +194,8 @@
 	quest.015F0613BCA90EE1.quest_desc: ["&7The heaviest ball of the Hisuian line: barely any range, the best catch of the three."]
 	quest.015F0613BCA90EE1.quest_subtitle: "&7Hisui — the heaviest"
 	quest.015F0613BCA90EE1.title: "&4&lGigaton Ball"
-	quest.017F1446594DC6D5.quest_desc: ["{quest.sinnoh.description.12}"]
-	quest.017F1446594DC6D5.title: "{quest.sinnoh.title.2}"
+	quest.017F1446594DC6D5.quest_desc: ["&r{quest.sinnoh.description.12}"]
+	quest.017F1446594DC6D5.title: "&r{quest.sinnoh.title.2}"
 	quest.0189CBC78DF2C220.quest_desc: [
 		"&7Awarded by &f&lInosuke Hashibira&r&7, &oBeast Breather&r&7."
 		"&7Found in the &b&lTidal Spire&r&7, on &f&lfloor 4&r&7 of 7."
@@ -222,9 +222,9 @@
 	]
 	quest.01B2D66B6A5A9550.quest_subtitle: "&7A fluid disk of about a million buckets"
 	quest.01B2D66B6A5A9550.title: "&3&l1 048 576B Fluid Storage Part"
-	quest.01BF02A8CFEAC7F8.quest_desc: ["{quest.fossils.description.5}"]
-	quest.01C8FA75F762C18F.quest_desc: ["{quest.minions.description.12}"]
-	quest.01C8FA75F762C18F.title: "{quest.minions.title.13}"
+	quest.01BF02A8CFEAC7F8.quest_desc: ["&r{quest.fossils.description.5}"]
+	quest.01C8FA75F762C18F.quest_desc: ["&r{quest.minions.description.12}"]
+	quest.01C8FA75F762C18F.title: "&r{quest.minions.title.13}"
 	quest.01EB60F586597B2B.quest_desc: [
 		"&7Make an &e&lExpedition Station&r&7. The recipe is in &6JEI&7, nothing on it is rare."
 		""
@@ -275,8 +275,8 @@
 	]
 	quest.02A4E72E42980050.quest_subtitle: "&7The longer you work, the faster you go"
 	quest.02A4E72E42980050.title: "&b&lFlowstate III"
-	quest.02C34F504DEE8B80.quest_desc: ["{quest.minions.description.27}"]
-	quest.02C34F504DEE8B80.title: "{quest.minions.title.28}"
+	quest.02C34F504DEE8B80.quest_desc: ["&r{quest.minions.description.27}"]
+	quest.02C34F504DEE8B80.title: "&r{quest.minions.title.28}"
 	quest.02CFD414E92C0D4C.quest_desc: ["&7Same path as the basic one, with gold. Smelt the raw processor."]
 	quest.02CFD414E92C0D4C.quest_subtitle: "&7The gold one"
 	quest.02CFD414E92C0D4C.title: "&6&lImproved Processor"
@@ -330,8 +330,8 @@
 	quest.03E14667E61A9637.title: "&b&lThe Enchanter"
 	quest.03E7513C193BF54E.quest_subtitle: "&7Catch &f&l50&r&7 Ground-type Pokémon"
 	quest.03E7513C193BF54E.title: "&e&lGround Collector"
-	quest.04598CC602252D1B.quest_desc: ["{quest.extended_crafting.description.4}"]
-	quest.047FBCC9F103D6EF.title: "{quest.unconventional_evolution.title.7}"
+	quest.04598CC602252D1B.quest_desc: ["&r{quest.extended_crafting.description.4}"]
+	quest.047FBCC9F103D6EF.title: "&r{quest.unconventional_evolution.title.7}"
 	quest.048630BFE22AB759.quest_desc: [
 		"&7&lDark Steel&r &7plus &fFlint&7."
 		""
@@ -339,8 +339,8 @@
 	]
 	quest.048630BFE22AB759.quest_subtitle: "&7Fire that does not burn"
 	quest.048630BFE22AB759.title: "&b&lCold Fire Igniter"
-	quest.050BE9337FAA1A56.quest_desc: ["{quest.kalos.description.8}"]
-	quest.050BE9337FAA1A56.title: "{quest.kalos.title.2}"
+	quest.050BE9337FAA1A56.quest_desc: ["&r{quest.kalos.description.8}"]
+	quest.050BE9337FAA1A56.title: "&r{quest.kalos.title.2}"
 	quest.050C0B0E10B74477.quest_desc: [
 		"&7A harvesting tool made for &fsunflowers and flowers&7 and nothing else."
 		""
@@ -403,8 +403,8 @@
 	quest.05E3DD39E664887D.quest_subtitle: "&7Night and caves"
 	quest.05E3DD39E664887D.title: "&8&lDusk Ball"
 	quest.05E9DFA17BF59324.quest_subtitle: "&6Legendary"
-	quest.061ECDB374C2F54A.quest_desc: ["{quest.minions.description.1}"]
-	quest.061ECDB374C2F54A.title: "{quest.minions.title.2}"
+	quest.061ECDB374C2F54A.quest_desc: ["&r{quest.minions.description.1}"]
+	quest.061ECDB374C2F54A.title: "&r{quest.minions.title.2}"
 	quest.0638450876CABA93.quest_subtitle: "&aUncommon"
 	quest.067E82E60FF6332D.quest_desc: [
 		"&7Awarded by &f&lSentinel Auri&r&7, &oTower Sentinel&r&7."
@@ -443,8 +443,8 @@
 	]
 	quest.070EE251B84525C4.quest_subtitle: "&7Tier 12 &8- &6Orange Ticket"
 	quest.070EE251B84525C4.title: "&5&lDark Matter Pedestal"
-	quest.0717AC19BA58D836.quest_desc: ["{quest.sinnoh.description.14}"]
-	quest.0717AC19BA58D836.title: "{quest.sinnoh.title.2}"
+	quest.0717AC19BA58D836.quest_desc: ["&r{quest.sinnoh.description.14}"]
+	quest.0717AC19BA58D836.title: "&r{quest.sinnoh.title.2}"
 	quest.07190C6FEF25B5E5.quest_subtitle: "&7Common"
 	quest.072967D19FE833BC.quest_subtitle: "&7Catch &f&l50&r&7 Fairy-type Pokémon"
 	quest.072967D19FE833BC.title: "&5&lFairy Collector"
@@ -466,8 +466,8 @@
 	]
 	quest.077230AF1BABDBFA.quest_subtitle: "&7For the thousandth Rattata"
 	quest.077230AF1BABDBFA.title: "&a&lAutoBattle"
-	quest.0777B51EC73EE2D5.quest_desc: ["{quest.minions.description.20}"]
-	quest.0777B51EC73EE2D5.title: "{quest.minions.title.21}"
+	quest.0777B51EC73EE2D5.quest_desc: ["&r{quest.minions.description.20}"]
+	quest.0777B51EC73EE2D5.title: "&r{quest.minions.title.21}"
 	quest.077C0CD3C6767A94.quest_desc: ["&7sneak right click on blackstone"]
 	quest.077C0CD3C6767A94.quest_subtitle: "&7Same trick, on blackstone"
 	quest.077C0CD3C6767A94.title: "&8&lBlackstone Pebbles"
@@ -511,10 +511,10 @@
 	quest.07BDB78BC053D025.quest_subtitle: "&7Read this before anything else on this page"
 	quest.07BDB78BC053D025.title: "&6&lHow a Ball Is Made"
 	quest.07CA1C4EB1E3DB56.quest_desc: [
-		"{quest.extended_crafting.description.23}"
-		"{quest.extended_crafting.description.24}"
+		"&r{quest.extended_crafting.description.23}"
+		"&r{quest.extended_crafting.description.24}"
 	]
-	quest.0811F7EEF6D2B64C.quest_desc: ["{quest.extended_crafting.description.9}"]
+	quest.0811F7EEF6D2B64C.quest_desc: ["&r{quest.extended_crafting.description.9}"]
 	quest.081B951F87D49F0B.quest_subtitle: "&7Catch &f&l50&r&7 Pokémon"
 	quest.081B951F87D49F0B.title: "&c&lFirst Catches"
 	quest.084083E0D73501DF.quest_desc: [
@@ -556,8 +556,8 @@
 	quest.08C62F2AC4A3EFA1.quest_subtitle: "&5Umbral Spire &8- &7Floor 3"
 	quest.08D7A48009BA26DA.quest_desc: ["&7&d&lGrovyle&r&7 evolves at level &f&l36&r&7"]
 	quest.08D7A48009BA26DA.title: "Evolve or Catch"
-	quest.08EE5D64B8F6CBBB.quest_desc: ["{quest.sinnoh.description.10}"]
-	quest.08EE5D64B8F6CBBB.title: "{quest.sinnoh.title.2}"
+	quest.08EE5D64B8F6CBBB.quest_desc: ["&r{quest.sinnoh.description.10}"]
+	quest.08EE5D64B8F6CBBB.title: "&r{quest.sinnoh.title.2}"
 	quest.08F6225E68092B21.quest_desc: ["&7&d&lMarshtomp&r&7 evolves at level &f&l36&r&7"]
 	quest.08F6225E68092B21.title: "Evolve or Catch"
 	quest.0908167BE7DED6AF.quest_desc: [
@@ -617,8 +617,8 @@
 	quest.09B3CC5C9409E4C2.quest_subtitle: "&7Only the right type may go"
 	quest.09B3CC5C9409E4C2.title: "&6&lType Jobs"
 	quest.09D989422105033C.quest_subtitle: "&7Common"
-	quest.0A04B9EE7850F8A5.quest_desc: ["{quest.minions.description.19}"]
-	quest.0A04B9EE7850F8A5.title: "{quest.minions.title.20}"
+	quest.0A04B9EE7850F8A5.quest_desc: ["&r{quest.minions.description.19}"]
+	quest.0A04B9EE7850F8A5.title: "&r{quest.minions.title.20}"
 	quest.0A3B525402F68070.title: "Acquire Huntail"
 	quest.0AC7F39EF9DF822B.quest_desc: [
 		"&7A Refined Storage disk with no size limit: put it in a &fDisk Drive&7 and it holds any amount of items."
@@ -707,7 +707,7 @@
 		"&e&lEvolutions&r"
 		"&f- Clamperl &7→ &aHuntail"
 	]
-	quest.0D5039418CF33F36.title: "{quest.unconventional_evolution.title.13}"
+	quest.0D5039418CF33F36.title: "&r{quest.unconventional_evolution.title.13}"
 	quest.0D7D36DDBD8DE87C.quest_desc: [
 		"&7Awarded by &f&lSentinel Vermil&r&7, &oTower Guardian&r&7."
 		"&7Found in the &5&lUmbral Spire&r&7, on &f&lfloor 2&r&7 of 7."
@@ -746,8 +746,8 @@
 	]
 	quest.0DA4B6C86A8AEA48.quest_subtitle: "&7Yellow. The evolution stone run."
 	quest.0DA4B6C86A8AEA48.title: "&e&lRank C"
-	quest.0DA52074FB9E3D28.quest_desc: ["{quest.sinnoh.description.9}"]
-	quest.0DA52074FB9E3D28.title: "{quest.sinnoh.title.2}"
+	quest.0DA52074FB9E3D28.quest_desc: ["&r{quest.sinnoh.description.9}"]
+	quest.0DA52074FB9E3D28.title: "&r{quest.sinnoh.title.2}"
 	quest.0DBFCFF553957C4D.quest_subtitle: "&5Epic"
 	quest.0DC1D2E1EF86C0B9.quest_desc: ["&7The same tricks as the Dark Matter Pickaxe - no durability, charge, three-block modes, vein mining - with a higher top speed and more charge levels."]
 	quest.0DC1D2E1EF86C0B9.quest_subtitle: "&7Faster, with more charge"
@@ -885,8 +885,8 @@
 		"&7Beating them also pays &6&l1350&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.106AF59DF5AAFF9A.quest_subtitle: "&5Umbral Spire &8- &7Floor 7"
-	quest.1084199D9B4A5D84.quest_desc: ["{quest.johto.description.4}"]
-	quest.1084199D9B4A5D84.title: "{quest.johto.title.2}"
+	quest.1084199D9B4A5D84.quest_desc: ["&r{quest.johto.description.4}"]
+	quest.1084199D9B4A5D84.title: "&r{quest.johto.title.2}"
 	quest.10B050EAC504C33F.quest_desc: [
 		"&7Awarded by &f&lSentinel Nivea&r&7, &oTower Warden&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 3&r&7 of 7."
@@ -919,12 +919,12 @@
 	quest.1141C742DFB45E83.quest_desc: ["&7The Hisuian craft of the &9Great Ball&7 — &bx1.5&7 catch rate."]
 	quest.1141C742DFB45E83.quest_subtitle: "&7Hisui — the reliable one"
 	quest.1141C742DFB45E83.title: "&9&lAncient Great Ball"
-	quest.11535C5D96099177.quest_desc: ["{quest.extended_crafting.description.20}"]
+	quest.11535C5D96099177.quest_desc: ["&r{quest.extended_crafting.description.20}"]
 	quest.116261AA75D57166.quest_subtitle: "&9Rare"
 	quest.118D1F35B035711A.quest_desc: [""]
-	quest.119C473E18B5053A.quest_desc: ["{quest.minions.description.22}"]
-	quest.119C473E18B5053A.title: "{quest.minions.title.23}"
-	quest.11DF351C74FE1C7F.quest_desc: ["{quest.unconventional_evolution.description.3}"]
+	quest.119C473E18B5053A.quest_desc: ["&r{quest.minions.description.22}"]
+	quest.119C473E18B5053A.title: "&r{quest.minions.title.23}"
+	quest.11DF351C74FE1C7F.quest_desc: ["&r{quest.unconventional_evolution.description.3}"]
 	quest.124DD3C1AEA303E4.quest_desc: [
 		"&7Nine Alchemical Coals in one block: easy storage, and a fuel that lasts nine times as long."
 		""
@@ -947,8 +947,8 @@
 	quest.12BE887D52761FFE.title: "&a&lRandom IV"
 	quest.12C7448D2114B3B2.quest_desc: ["&7&d&lMonferno&r&7 evolves at level &f&l36&r&7"]
 	quest.12C7448D2114B3B2.title: "Evolve or Catch"
-	quest.12C846AB6866EC8F.quest_desc: ["{quest.storage.description.9}"]
-	quest.12FB7D4F819CC21A.quest_desc: ["{quest.extended_crafting.description.21}"]
+	quest.12C846AB6866EC8F.quest_desc: ["&r{quest.storage.description.9}"]
+	quest.12FB7D4F819CC21A.quest_desc: ["&r{quest.extended_crafting.description.21}"]
 	quest.1316C82B000AB3BF.quest_desc: [
 		"&7Three new travelling NPCs walk the world with Kyusama. Right-click one to see its offer."
 		""
@@ -991,8 +991,8 @@
 	]
 	quest.134AC96469A84B4B.quest_subtitle: "&7Unova Champion &8- &7Black 2 / White 2"
 	quest.134AC96469A84B4B.title: "&e&lIris"
-	quest.13A7D16BDD306E9C.quest_desc: ["{quest.minions.description.28}"]
-	quest.13A7D16BDD306E9C.title: "{quest.minions.title.29}"
+	quest.13A7D16BDD306E9C.quest_desc: ["&r{quest.minions.description.28}"]
+	quest.13A7D16BDD306E9C.title: "&r{quest.minions.title.29}"
 	quest.13F651A436B4E8FC.quest_desc: [
 		"&7Awarded by &f&lSentinel Alba&r&7, &oTower Sentinel&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 1&r&7 of 7."
@@ -1003,8 +1003,8 @@
 		"&7Beating them also pays &6&l250&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.13F651A436B4E8FC.quest_subtitle: "&6Solaris Spire &8- &7Floor 1"
-	quest.13F651A436B4E8FC.title: "{quest.arena.title.2}"
-	quest.147FBB4E220480C7.title: "{quest.unconventional_evolution.title.17}"
+	quest.13F651A436B4E8FC.title: "&r{quest.arena.title.2}"
+	quest.147FBB4E220480C7.title: "&r{quest.unconventional_evolution.title.17}"
 	quest.148B77B29EE3325E.quest_desc: [
 		"&7Fill it once with a fluid and it gives that fluid out forever, as fast as you pull it."
 		""
@@ -1078,7 +1078,7 @@
 	]
 	quest.165A3EBD152717EE.quest_subtitle: "&7Eighteen types, random TMs"
 	quest.165A3EBD152717EE.title: "&b&lTM Crates"
-	quest.165B628164E5A352.quest_desc: ["{quest.fossils.description.14}"]
+	quest.165B628164E5A352.quest_desc: ["&r{quest.fossils.description.14}"]
 	quest.16607E930E8A84F9.quest_desc: [
 		"&7The diamond mesh keeps the ore chunks but &adrops far less junk&7: the same block sieved gives noticeably more."
 		""
@@ -1087,7 +1087,7 @@
 	quest.16607E930E8A84F9.quest_subtitle: "&7Tier 5 — the best rates"
 	quest.16607E930E8A84F9.title: "&e&lDiamond Mesh"
 	quest.1691E235A14C40D4.quest_subtitle: "&7Common"
-	quest.16A4C02A819DE53A.quest_desc: ["{quest.unconventional_evolution.description.12}"]
+	quest.16A4C02A819DE53A.quest_desc: ["&r{quest.unconventional_evolution.description.12}"]
 	quest.16A4C02A819DE53A.title: "Acquire Politoed"
 	quest.16ACFDEF81C7E3F7.quest_desc: [
 		"&7The core of a &f1 024k&7 item disk: &f&labout 1 million&r&7 items."
@@ -1133,8 +1133,8 @@
 	]
 	quest.1762D348EC838870.quest_subtitle: "&7MK 12 &8- &7min IV &f72%&7, shiny &f12%"
 	quest.1762D348EC838870.title: "&6&lOrange Ticket"
-	quest.1767A27B66BCCC02.quest_desc: ["{quest.alola.description.12}"]
-	quest.1767A27B66BCCC02.title: "{quest.alola.title.2}"
+	quest.1767A27B66BCCC02.quest_desc: ["&r{quest.alola.description.12}"]
+	quest.1767A27B66BCCC02.title: "&r{quest.alola.title.2}"
 	quest.17760B5A37D26878.quest_desc: [
 		"&7Right-click the ground to raise a &a&lMax Raid&r&7 den, then right-click the den to join."
 		""
@@ -1240,8 +1240,8 @@
 	]
 	quest.1A19CA31B432589A.quest_subtitle: "&7The fastest furnace of Iron Furnaces"
 	quest.1A19CA31B432589A.title: "&c&lRainbow Furnace"
-	quest.1A5EB3B654FC5C6A.quest_desc: ["{quest.minions.description.14}"]
-	quest.1A5EB3B654FC5C6A.title: "{quest.minions.title.15}"
+	quest.1A5EB3B654FC5C6A.quest_desc: ["&r{quest.minions.description.14}"]
+	quest.1A5EB3B654FC5C6A.title: "&r{quest.minions.title.15}"
 	quest.1A7C769D3638224F.quest_desc: ["&7A Grid with its own disk slot. It needs no network at all: put a disk in and carry it, or place it down."]
 	quest.1A7C769D3638224F.quest_subtitle: "&7A disk you carry"
 	quest.1A7C769D3638224F.title: "&d&lPortable Grid"
@@ -1520,7 +1520,7 @@
 	quest.1AC5B3A4889A600B.quest_subtitle: "&7\"Out for a Stroll\""
 	quest.1AC5B3A4889A600B.title: "&a&lPoké Ball Difficulty"
 	quest.1B23FD99C6587CF8.quest_desc: ["&7All of these evolve with Happiness"]
-	quest.1B23FD99C6587CF8.title: "{quest.unconventional_evolution.title.35}"
+	quest.1B23FD99C6587CF8.title: "&r{quest.unconventional_evolution.title.35}"
 	quest.1B46C52FAB71A197.quest_desc: ["&7Is the inventory of minecraft vanilla too small? Use the backpack"]
 	quest.1B7E2411B74855B8.quest_desc: [
 		"&7Set a recipe once, feed the ingredients with &9Item Conduits&7 and the &b&lCrafter&r &7keeps building forever."
@@ -1564,10 +1564,10 @@
 	]
 	quest.1C35359B8CCB8A84.quest_subtitle: "&7Hoenn Champion &8- &7Ruby / Sapphire"
 	quest.1C35359B8CCB8A84.title: "&e&lSteven Stone"
-	quest.1C492F6B07CFFC93.quest_desc: ["{quest.kanto.description.15}"]
-	quest.1C492F6B07CFFC93.title: "{quest.kanto.title.19}"
-	quest.1C5E00B6C2B1FE8A.quest_desc: ["{quest.unova.description.2}"]
-	quest.1C5E00B6C2B1FE8A.title: "{quest.unova.title.3}"
+	quest.1C492F6B07CFFC93.quest_desc: ["&r{quest.kanto.description.15}"]
+	quest.1C492F6B07CFFC93.title: "&r{quest.kanto.title.19}"
+	quest.1C5E00B6C2B1FE8A.quest_desc: ["&r{quest.unova.description.2}"]
+	quest.1C5E00B6C2B1FE8A.title: "&r{quest.unova.title.3}"
 	quest.1C6BA97A10322DDD.quest_desc: [
 		"&7The core of a &f4 096k&7 item disk: &f&labout 4 million&r&7 items."
 		"&7An &fExtra Disks&7 part, built on the part of the tier below."
@@ -1576,7 +1576,7 @@
 	]
 	quest.1C6BA97A10322DDD.quest_subtitle: "&7A disk of about 4 million items"
 	quest.1C6BA97A10322DDD.title: "&b&l4 096k Item Storage Part"
-	quest.1CB72C324F6C9715.quest_desc: ["{quest.storage.description.6}"]
+	quest.1CB72C324F6C9715.quest_desc: ["&r{quest.storage.description.6}"]
 	quest.1CC9FD9875159917.quest_desc: [
 		"&7Place it on a wall and right-click it to read which rival prowls nearby, and how far."
 		""
@@ -1600,8 +1600,8 @@
 	quest.1CD8FF924D361877.quest_subtitle: "&7The tier 2 gear"
 	quest.1CD8FF924D361877.title: "&b&lEnergized Gear"
 	quest.1D0B07D5A177B5ED.quest_desc: [
-		"{quest.extended_crafting.description.17}"
-		"{quest.extended_crafting.description.3}"
+		"&r{quest.extended_crafting.description.17}"
+		"&r{quest.extended_crafting.description.3}"
 	]
 	quest.1D2BAE4EB8A46658.quest_desc: ["&7The tier above the &fFeather Ball&7: even more range and speed on the throw."]
 	quest.1D2BAE4EB8A46658.quest_subtitle: "&7Hisui — flies further"
@@ -1694,7 +1694,7 @@
 	quest.1EB589064173C9A6.quest_subtitle: "&7Every minion craft happens here"
 	quest.1EB589064173C9A6.title: "&a&lMinion Crafting Table"
 	quest.1EBD456ACF7990E6.quest_subtitle: "&aUncommon"
-	quest.1ECDA6495A0381B4.quest_desc: ["{quest.fossils.description.16}"]
+	quest.1ECDA6495A0381B4.quest_desc: ["&r{quest.fossils.description.16}"]
 	quest.1EEBF142EAB37295.quest_subtitle: "&7Catch &f&l50&r&7 Dark-type Pokémon"
 	quest.1EEBF142EAB37295.title: "&5&lDark Collector"
 	quest.1EF3A330F44620D8.quest_desc: [
@@ -1749,8 +1749,8 @@
 	]
 	quest.1FE53DFBA527FDCB.quest_subtitle: "&7It mines while you are away"
 	quest.1FE53DFBA527FDCB.title: "&7&lCobblestone Minion I"
-	quest.1FEF95F1948FCB54.quest_desc: ["{quest.unova.description.4}"]
-	quest.1FEF95F1948FCB54.title: "{quest.unova.title.3}"
+	quest.1FEF95F1948FCB54.quest_desc: ["&r{quest.unova.description.4}"]
+	quest.1FEF95F1948FCB54.title: "&r{quest.unova.title.3}"
 	quest.2000A4DB4BB42450.quest_desc: [
 		"&7The &f&lAlola&r&7 Champion, from &fSun / Moon&7."
 		""
@@ -1792,8 +1792,8 @@
 	quest.205861383D2207C4.title: "&c&lRank A"
 	quest.20EAFAC1129AC001.quest_subtitle: "&7Catch &f&l50&r&7 Flying-type Pokémon"
 	quest.20EAFAC1129AC001.title: "&9&lFlying Collector"
-	quest.2106EF4EBB56D87D.quest_desc: ["{quest.kalos.description.6}"]
-	quest.2106EF4EBB56D87D.title: "{quest.kalos.title.2}"
+	quest.2106EF4EBB56D87D.quest_desc: ["&r{quest.kalos.description.6}"]
+	quest.2106EF4EBB56D87D.title: "&r{quest.kalos.title.2}"
 	quest.210A69BA8493D45E.quest_desc: [
 		"&7Awarded by &f&lKillua Zoldyck&r&7, &oAssassin Prodigy&r&7."
 		"&7Found in the &5&lUmbral Spire&r&7, on &f&lfloor 6&r&7 of 7."
@@ -1824,8 +1824,8 @@
 	]
 	quest.210D0D36A3C1FA37.quest_subtitle: "&7Grey. Where everyone starts."
 	quest.210D0D36A3C1FA37.title: "&8&lRank E"
-	quest.211C47F2C232EDE6.quest_desc: ["{quest.extended_crafting.description.19}"]
-	quest.212FF7E214489680.quest_desc: ["{quest.fossils.description.15}"]
+	quest.211C47F2C232EDE6.quest_desc: ["&r{quest.extended_crafting.description.19}"]
+	quest.212FF7E214489680.quest_desc: ["&r{quest.fossils.description.15}"]
 	quest.217406789143114E.quest_desc: [
 		"&7Right click the Gate. That is the whole of it."
 		""
@@ -1848,8 +1848,8 @@
 	]
 	quest.218E227A6F9B2D76.quest_subtitle: "&7Where is the nearest gym?"
 	quest.218E227A6F9B2D76.title: "&a&lGym Finder"
-	quest.2194E0BA63DDBF78.quest_subtitle: "{quest.unconventional_evolution.subtitle.4}"
-	quest.2194E0BA63DDBF78.title: "{quest.unconventional_evolution.title.9}"
+	quest.2194E0BA63DDBF78.quest_subtitle: "&r{quest.unconventional_evolution.subtitle.4}"
+	quest.2194E0BA63DDBF78.title: "&r{quest.unconventional_evolution.title.9}"
 	quest.21BAE99E257DEAD3.quest_desc: [
 		"&7Beat &f&levery one&r&7 of the &f&l28&r&7 Trainers of a &6&lSolaris Spire&r&7, all seven floors, and the tower hands you its &d&lTrophy&r&7 on the spot."
 		""
@@ -1900,7 +1900,7 @@
 	]
 	quest.224E1DB4584BD8F6.quest_subtitle: "&7Red Matter Gem Armor"
 	quest.224E1DB4584BD8F6.title: "&c&lGem Boots"
-	quest.225E1007F1A1FA27.quest_desc: ["{quest.storage.description.13}"]
+	quest.225E1007F1A1FA27.quest_desc: ["&r{quest.storage.description.13}"]
 	quest.22741A6002E09A63.quest_desc: [
 		"&7Right-click one of your Pokémon to reroll &nall&r&7 of its IVs at random."
 		""
@@ -1925,7 +1925,7 @@
 	quest.22AB36A3FFC04036.quest_desc: ["&7An upgrade of &a&lStorage Inventory&r&7 with a crafting table."]
 	quest.22DD990FB7B9BC55.quest_subtitle: "&7Catch &f&l50&r&7 Psychic-type Pokémon"
 	quest.22DD990FB7B9BC55.title: "&e&lPsychic Collector"
-	quest.232C031785FEFFE5.quest_desc: ["{quest.storage.description.3}"]
+	quest.232C031785FEFFE5.quest_desc: ["&r{quest.storage.description.3}"]
 	quest.23356B23B978A410.quest_subtitle: "&7Common"
 	quest.234D90AD87C2DC34.quest_desc: [
 		"&7Awarded by &f&lWarden Umbra&r&7, &oElite Warden&r&7."
@@ -1947,9 +1947,9 @@
 	quest.2351C0965DC70246.quest_subtitle: "&7All 28 Trainers of the Umbral Spire"
 	quest.2351C0965DC70246.title: "&5&lUmbral Spire Trophy"
 	quest.2352062941A44620.quest_subtitle: "&9Rare"
-	quest.2370DE523C574D72.quest_desc: ["{quest.mystical_agriculture.description.49}"]
-	quest.2370DE523C574D72.title: "{quest.mystical_agriculture.title.14}"
-	quest.23E17071A04A32C4.quest_desc: ["{quest.fossils.description.13}"]
+	quest.2370DE523C574D72.quest_desc: ["&r{quest.mystical_agriculture.description.49}"]
+	quest.2370DE523C574D72.title: "&r{quest.mystical_agriculture.title.14}"
+	quest.23E17071A04A32C4.quest_desc: ["&r{quest.fossils.description.13}"]
 	quest.23E9F9FB552B4443.quest_subtitle: "&9Rare"
 	quest.240A361066EB4261.quest_desc: ["&7Create a portal on your island"]
 	quest.240A361066EB4261.title: "Nether"
@@ -2023,8 +2023,8 @@
 	quest.24B0222791BF1813.quest_desc: ["&7sneak right click on the dirt"]
 	quest.24B0222791BF1813.quest_subtitle: "&7Crouch and right-click the dirt"
 	quest.24B0222791BF1813.title: "&f&lPebbles"
-	quest.24E11B669A3328E4.quest_desc: ["{quest.sinnoh.description.13}"]
-	quest.24E11B669A3328E4.title: "{quest.sinnoh.title.2}"
+	quest.24E11B669A3328E4.quest_desc: ["&r{quest.sinnoh.description.13}"]
+	quest.24E11B669A3328E4.title: "&r{quest.sinnoh.title.2}"
 	quest.2503BAF335DE448A.quest_desc: [
 		"&7A harvesting tool made for &fcactus&7 and nothing else."
 		""
@@ -2229,7 +2229,7 @@
 	]
 	quest.2746683AF7A5FE7A.quest_subtitle: "&7Send your Pokémon out into the world"
 	quest.2746683AF7A5FE7A.title: "&e&lExpeditions"
-	quest.276818BDBF4C2E30.title: "{quest.unconventional_evolution.title.18}"
+	quest.276818BDBF4C2E30.title: "&r{quest.unconventional_evolution.title.18}"
 	quest.276BA27C656BBE7A.quest_desc: [
 		"&7A &b&lKlein Star&r&7 - a portable EMC battery - of size &fSphere&7: it holds &f12 800 000&7 EMC."
 		"&7ProjectE tools, rings and amulets draw their EMC from the stars in your inventory. A star is filled from your own EMC in the Transmutation Table: with generation disabled, it only ever holds what you burned."
@@ -2256,8 +2256,8 @@
 	]
 	quest.27C784527865CB64.quest_subtitle: "&7Glass that lets light through"
 	quest.27C784527865CB64.title: "&6&lFused Quartz"
-	quest.27D455ADA8C8EF04.quest_desc: ["{quest.hoenn.description.3}"]
-	quest.27D455ADA8C8EF04.title: "{quest.hoenn.title.3}"
+	quest.27D455ADA8C8EF04.quest_desc: ["&r{quest.hoenn.description.3}"]
+	quest.27D455ADA8C8EF04.title: "&r{quest.hoenn.title.3}"
 	quest.284B85335F9A206C.quest_subtitle: "&5Epic"
 	quest.28D0BA891CF81C69.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l48%&r&7 IVs and a &f&l8%&r&7 shiny chance. One ticket every &f60 s&7."
@@ -2283,7 +2283,7 @@
 	quest.28F25690C18658A3.quest_subtitle: "&7Caught at +8 levels"
 	quest.28F25690C18658A3.title: "&a&lEXP S Ball"
 	quest.291AFEE6D52CE0EB.quest_desc: ["&7Give this to a clamperl and when you trade it, it will evolve"]
-	quest.291AFEE6D52CE0EB.title: "{quest.unconventional_evolution.title.37}"
+	quest.291AFEE6D52CE0EB.title: "&r{quest.unconventional_evolution.title.37}"
 	quest.292BED81EFE0223D.quest_desc: [
 		"&7Whatever you catch arrives with a &nmaxed&r&7 Speed EV spread: &f252&7 points, the per-stat cap."
 		""
@@ -2321,8 +2321,8 @@
 	]
 	quest.2966F8F6D477C582.quest_subtitle: "&7Beat the boss of a Rank D Gate"
 	quest.2966F8F6D477C582.title: "&7&lClear a Rank D Gate"
-	quest.29A8494555E53416.quest_desc: ["{quest.extended_crafting.description.16}"]
-	quest.29CCD886B1076A9A.quest_desc: ["{quest.storage.description.7}"]
+	quest.29A8494555E53416.quest_desc: ["&r{quest.extended_crafting.description.16}"]
+	quest.29CCD886B1076A9A.quest_desc: ["&r{quest.storage.description.7}"]
 	quest.2A3BFB470A52BD1C.title: "Acquire Scizor"
 	quest.2A42B64E769410D3.quest_desc: [
 		"&7The same &a&lWheat Minion&r&7, one tier up."
@@ -2338,11 +2338,11 @@
 	quest.2A42D4116E66D63E.quest_desc: ["&7Catch rate &bx3.5&7 when the target is &9underwater&7."]
 	quest.2A42D4116E66D63E.quest_subtitle: "&7Underwater only"
 	quest.2A42D4116E66D63E.title: "&3&lDive Ball"
-	quest.2A4B496451E1606F.quest_desc: ["{quest.extended_crafting.description.25}"]
-	quest.2A4B496451E1606F.title: "{quest.extended_crafting.title.3}"
-	quest.2A549ADD73A0D36F.quest_desc: ["{quest.kanto.description.12}"]
-	quest.2A549ADD73A0D36F.quest_subtitle: "{quest.kanto.subtitle.5}"
-	quest.2A549ADD73A0D36F.title: "{quest.kanto.title.15}"
+	quest.2A4B496451E1606F.quest_desc: ["&r{quest.extended_crafting.description.25}"]
+	quest.2A4B496451E1606F.title: "&r{quest.extended_crafting.title.3}"
+	quest.2A549ADD73A0D36F.quest_desc: ["&r{quest.kanto.description.12}"]
+	quest.2A549ADD73A0D36F.quest_subtitle: "&r{quest.kanto.subtitle.5}"
+	quest.2A549ADD73A0D36F.title: "&r{quest.kanto.title.15}"
 	quest.2A7388CCA52419C7.quest_desc: [
 		"&7Right-click to open your &a&lPC&r&7 from anywhere. No more walking home to swap your team."
 		""
@@ -2434,8 +2434,8 @@
 	quest.2BFF3376EE5F1F6C.quest_subtitle: "&7Every pattern in one place"
 	quest.2BFF3376EE5F1F6C.title: "&e&lAutocrafter Manager"
 	quest.2C1C54C220633AD3.quest_desc: [
-		"{quest.storage.description.10}"
-		"{quest.storage.description.11}"
+		"&r{quest.storage.description.10}"
+		"&r{quest.storage.description.11}"
 	]
 	quest.2C220243571595FB.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l36%&r&7 IVs and a &f&l6%&r&7 shiny chance. One ticket every &f60 s&7."
@@ -2443,7 +2443,7 @@
 	]
 	quest.2C220243571595FB.quest_subtitle: "&7MK 6 &8- &7min IV &f36%&7, shiny &f6%"
 	quest.2C220243571595FB.title: "&9&lBlue Ticket"
-	quest.2C32C7782C9E7C2E.quest_desc: ["{quest.extended_crafting.description.5}"]
+	quest.2C32C7782C9E7C2E.quest_desc: ["&r{quest.extended_crafting.description.5}"]
 	quest.2C40882CB4A99BA7.quest_desc: ["&7&d&lThwackey&r&7 evolves at level &f&l35&r&7"]
 	quest.2C40882CB4A99BA7.title: "Evolve or Catch"
 	quest.2C5D8E1F7A30A108.quest_desc: [
@@ -2569,7 +2569,7 @@
 	]
 	quest.2CDB77427D78C55E.quest_subtitle: "&7From the sieve, through the furnace"
 	quest.2CDB77427D78C55E.title: "&7&lSilicon"
-	quest.2CE4199287C93A9C.quest_desc: ["{quest.extended_crafting.description.22}"]
+	quest.2CE4199287C93A9C.quest_desc: ["&r{quest.extended_crafting.description.22}"]
 	quest.2CE9449856CBFF1B.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l90%&r&7 IVs and a &f&l15%&r&7 shiny chance. One ticket every &f60 s&7."
 		"&7Its tier is unlocked by the ProjectE quest just below. The reward, the &fBlack Egg [MK 15]&7, has the same odds and hatches by walking."
@@ -2588,7 +2588,7 @@
 		"&e&lEvolutions&r"
 		"&f- Porygon &7→ &aPorygon2"
 	]
-	quest.2D2EF9F734B8E8D5.title: "{quest.unconventional_evolution.title.24}"
+	quest.2D2EF9F734B8E8D5.title: "&r{quest.unconventional_evolution.title.24}"
 	quest.2D32C9F4B763B82C.quest_desc: [
 		"&7&oA box packed with magma energy.&r"
 		""
@@ -2599,7 +2599,7 @@
 		"&e&lEvolutions&r"
 		"&f- Magmar &7→ &aMagmortar"
 	]
-	quest.2D32C9F4B763B82C.title: "{quest.unconventional_evolution.title.21}"
+	quest.2D32C9F4B763B82C.title: "&r{quest.unconventional_evolution.title.21}"
 	quest.2D3F6FB9EE10DD83.quest_desc: ["&7Shows every item on the network, with a search bar. Click to take, shift-click to put away."]
 	quest.2D3F6FB9EE10DD83.quest_subtitle: "&7See everything, take anything"
 	quest.2D3F6FB9EE10DD83.title: "&a&lGrid"
@@ -2628,8 +2628,8 @@
 	]
 	quest.2E13A5380C59512F.title: "Acquire Aromatisse"
 	quest.2E21FA0F39559B6E.quest_subtitle: "&6Legendary"
-	quest.2E258A80A0C9BACF.quest_desc: ["{quest.alola.description.8}"]
-	quest.2E258A80A0C9BACF.title: "{quest.alola.title.2}"
+	quest.2E258A80A0C9BACF.quest_desc: ["&r{quest.alola.description.8}"]
+	quest.2E258A80A0C9BACF.title: "&r{quest.alola.title.2}"
 	quest.2E636ADA8850686B.quest_desc: [
 		"&7Sucks every item in a wide radius straight into its inventory."
 		""
@@ -2637,10 +2637,10 @@
 	]
 	quest.2E636ADA8850686B.quest_subtitle: "&7Picks up your drops for you"
 	quest.2E636ADA8850686B.title: "&b&lVacuum Chest"
-	quest.2E8B24FDF51306F9.quest_desc: ["{quest.minions.description.15}"]
-	quest.2E8B24FDF51306F9.title: "{quest.minions.title.16}"
-	quest.2E9ACC14D6AA5763.quest_desc: ["{quest.minions.description.8}"]
-	quest.2E9ACC14D6AA5763.title: "{quest.minions.title.9}"
+	quest.2E8B24FDF51306F9.quest_desc: ["&r{quest.minions.description.15}"]
+	quest.2E8B24FDF51306F9.title: "&r{quest.minions.title.16}"
+	quest.2E9ACC14D6AA5763.quest_desc: ["&r{quest.minions.description.8}"]
+	quest.2E9ACC14D6AA5763.title: "&r{quest.minions.title.9}"
 	quest.2EB1030B97BAA8A9.quest_desc: [
 		"&7Same job as the stone hammer, &amuch&7 more durable."
 		""
@@ -2743,9 +2743,9 @@
 		"&e&lEvolutions&r"
 		"&f- Feebas &7→ &aMilotic"
 	]
-	quest.30E509D0E21E39C3.title: "{quest.unconventional_evolution.title.16}"
-	quest.30EC1C7DB3A3C023.quest_desc: ["{quest.minions.description.21}"]
-	quest.30EC1C7DB3A3C023.title: "{quest.minions.title.22}"
+	quest.30E509D0E21E39C3.title: "&r{quest.unconventional_evolution.title.16}"
+	quest.30EC1C7DB3A3C023.quest_desc: ["&r{quest.minions.description.21}"]
+	quest.30EC1C7DB3A3C023.title: "&r{quest.minions.title.22}"
 	quest.310A023CBE72CC3A.quest_subtitle: "&5Epic"
 	quest.3119B1CC7C77CB8E.quest_subtitle: "&aUncommon"
 	quest.311E258049AEE98D.quest_desc: [
@@ -2763,19 +2763,19 @@
 	]
 	quest.31370C8D5515054B.quest_subtitle: "&7Craft what is missing"
 	quest.31370C8D5515054B.title: "&b&lAutocrafting Upgrade"
-	quest.316DE98130880E14.quest_desc: ["{quest.kalos.description.10}"]
-	quest.316DE98130880E14.title: "{quest.kalos.title.2}"
+	quest.316DE98130880E14.quest_desc: ["&r{quest.kalos.description.10}"]
+	quest.316DE98130880E14.title: "&r{quest.kalos.title.2}"
 	quest.3170DEA2AC232488.quest_desc: ["&7&d&lScorbunny&r&7 evolves at level &f&l16&r&7"]
 	quest.3170DEA2AC232488.title: "Evolve or Catch"
 	quest.319E172AF62F3CC1.quest_desc: ["&7The Hisuian craft of the &fPoké Ball&7: same &fx1&7 catch rate, thrown by hand."]
 	quest.319E172AF62F3CC1.quest_subtitle: "&7Hisui — the plain one"
 	quest.319E172AF62F3CC1.title: "&f&lAncient Poké Ball"
 	quest.31B7B5AF0687F18B.quest_desc: [
-		"{quest.minions.description.2}"
+		"&r{quest.minions.description.2}"
 		""
 		"&e&lTip:&r &7Putting more than needed is fine: only the required amount is used. Press &fR&7 on a minion in JEI to see the exact counts."
 	]
-	quest.31B7B5AF0687F18B.title: "{quest.minions.title.3}"
+	quest.31B7B5AF0687F18B.title: "&r{quest.minions.title.3}"
 	quest.31F1B9D035726B48.quest_subtitle: "&7Catch &f&l25&r&7 Dragon-type Pokémon"
 	quest.31F1B9D035726B48.title: "&5&lDragon Collector"
 	quest.32268051ABA54B7A.quest_desc: [
@@ -2786,9 +2786,9 @@
 	quest.32268051ABA54B7A.quest_subtitle: "&7The whole field at once"
 	quest.32268051ABA54B7A.title: "&d&lCrop Fever V"
 	quest.323A82587C28D70A.quest_subtitle: "&7Common"
-	quest.327563A32D346B06.quest_desc: ["{quest.storage.description.12}"]
-	quest.32774808C5AD3499.quest_desc: ["{quest.kalos.description.5}"]
-	quest.32774808C5AD3499.title: "{quest.kalos.title.2}"
+	quest.327563A32D346B06.quest_desc: ["&r{quest.storage.description.12}"]
+	quest.32774808C5AD3499.quest_desc: ["&r{quest.kalos.description.5}"]
+	quest.32774808C5AD3499.title: "&r{quest.kalos.title.2}"
 	quest.32AE95993107F9AE.quest_desc: [
 		"&7Whatever you catch arrives with a &nmaxed&r&7 HP EV spread: &f252&7 points, the per-stat cap."
 		""
@@ -2804,7 +2804,7 @@
 	quest.32BA28B9DEBB9A01.quest_subtitle: "&7Wires that hide inside your walls"
 	quest.32BA28B9DEBB9A01.title: "&9&lEnergy Conduits"
 	quest.32D8FEB9F5BB520F.quest_subtitle: "&5Epic"
-	quest.3340939D9F115EF8.quest_desc: ["{quest.storage.description.8}"]
+	quest.3340939D9F115EF8.quest_desc: ["&r{quest.storage.description.8}"]
 	quest.3364D0D1BA957B0A.quest_desc: [
 		"&7A Pixelmon Pokéstop: &fright-click&7 it for a handful of items, then wait for it to recharge."
 		"&7What comes out: Poké Ball lids, potions, revives, status heals, lure casings, &fXS&7 and &fS Exp. Candies&7."
@@ -2863,8 +2863,8 @@
 	]
 	quest.34937318A4279675.quest_subtitle: "&7Part of the Orange Hair outfit"
 	quest.34937318A4279675.title: "&a&lOrange Hair Jacket"
-	quest.34E101D44E029E66.quest_desc: ["{quest.minions.description.13}"]
-	quest.34E101D44E029E66.title: "{quest.minions.title.14}"
+	quest.34E101D44E029E66.quest_desc: ["&r{quest.minions.description.13}"]
+	quest.34E101D44E029E66.title: "&r{quest.minions.title.14}"
 	quest.34EC1E43FD5645AA.quest_desc: [
 		"&7&oA citadel of grey stone on the highest peaks, where every Champion waits."
 		""
@@ -2920,11 +2920,11 @@
 	quest.360D5DE82359532A.quest_subtitle: "&7Tier 6 &8- &9Blue Ticket"
 	quest.360D5DE82359532A.title: "&6&lAeternalis Fuel Block"
 	quest.361F2484977B7C2F.quest_desc: ["&7&a&lPixelGO Items&r&7 raise a single IV by one point, up to &f&l31&r&7. They come out of the &a&lMetallurgic Infuser&r&7 (Mekanism) and from the &e&lbadges&r&7 of the Battle Towers - see the &6&lItems&r&7 chapter."]
-	quest.361F2484977B7C2F.title: "{quest.minions.title.24}"
+	quest.361F2484977B7C2F.title: "&r{quest.minions.title.24}"
 	quest.36A44692E315D8A4.quest_desc: ["&e&lTip:&r &7Cobblestone is the entry point of the whole hammer chain: &fcobble&7 → &fgravel&7 → &fsand&7 → &f&lDust&r&7, and every one of those goes back into the sieve."]
 	quest.36A44692E315D8A4.quest_subtitle: "&7Four pebbles, one block"
 	quest.36A44692E315D8A4.title: "&f&lFirst Cobblestone"
-	quest.36AA0E67B2C0D265.quest_desc: ["{quest.fossils.description.11}"]
+	quest.36AA0E67B2C0D265.quest_desc: ["&r{quest.fossils.description.11}"]
 	quest.36BE6F8B175EA649.quest_desc: [
 		"&7&oThe part of the pack that actually pays.&r"
 		""
@@ -2998,7 +2998,7 @@
 	]
 	quest.37D08FBECE65D2D0.quest_subtitle: "&7Recipe in JEI"
 	quest.37D08FBECE65D2D0.title: "&e&lRival Beacon"
-	quest.37DF41027ECBBE0B.quest_desc: ["{quest.storage.description.2}"]
+	quest.37DF41027ECBBE0B.quest_desc: ["&r{quest.storage.description.2}"]
 	quest.37FF8CC68EFE473D.quest_subtitle: "&7Catch &f&l25&r&7 Grass-type Pokémon"
 	quest.37FF8CC68EFE473D.title: "&c&lGrass Collector"
 	quest.38487EE5A04A89A1.quest_subtitle: "&7Common"
@@ -3052,9 +3052,9 @@
 	]
 	quest.389DAF738B2A17FB.quest_subtitle: "&5Umbral Spire &8- &7Floor 2"
 	quest.38C1F069FDC47ACF.quest_desc: [
-		"{quest.unconventional_evolution.description.14}"
+		"&r{quest.unconventional_evolution.description.14}"
 		"&7Sweet"
-		"{quest.unconventional_evolution.description.15}"
+		"&r{quest.unconventional_evolution.description.15}"
 	]
 	quest.38DCE3EAAD27601E.quest_desc: [
 		"&7Keeps every powered item in your inventory topped up inside a large radius."
@@ -3140,8 +3140,8 @@
 	]
 	quest.39F0F74FC60EF4CD.quest_subtitle: "&7Halfway up the ladder"
 	quest.39F0F74FC60EF4CD.title: "&d&lCatch Rate III"
-	quest.39F847FDA152635C.quest_desc: ["{quest.alola.description.10}"]
-	quest.39F847FDA152635C.title: "{quest.alola.title.2}"
+	quest.39F847FDA152635C.quest_desc: ["&r{quest.alola.description.10}"]
+	quest.39F847FDA152635C.title: "&r{quest.alola.title.2}"
 	quest.3A096578AAB672EA.quest_subtitle: "&7Common"
 	quest.3A3A6DFA24D77E09.quest_desc: [
 		"&5Level V&7 is the cap declared by the mod. There is nothing above it."
@@ -3168,8 +3168,8 @@
 	quest.3A481C17C7F6FE9E.quest_subtitle: "&7An enchantment that only fits a Poké Ball"
 	quest.3A481C17C7F6FE9E.title: "&d&lCatch Rate I"
 	quest.3A546DDCCE4B3461.quest_desc: ["&7&d&lSquirtle&r&7 evolves at level &f&l16&r&7"]
-	quest.3A546DDCCE4B3461.quest_subtitle: "{quest.kanto.subtitle.5}"
-	quest.3A546DDCCE4B3461.title: "{quest.kanto.title.16}"
+	quest.3A546DDCCE4B3461.quest_subtitle: "&r{quest.kanto.subtitle.5}"
+	quest.3A546DDCCE4B3461.title: "&r{quest.kanto.title.16}"
 	quest.3A6B2F5F32758063.quest_desc: [
 		"&7Awarded by &f&lSentinel Vesper&r&7, &oTower Sentinel&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 1&r&7 of 7."
@@ -3182,7 +3182,7 @@
 	quest.3A6B2F5F32758063.quest_subtitle: "&6Solaris Spire &8- &7Floor 1"
 	quest.3A82D518FDBD0097.quest_subtitle: "&7Catch &f&l50&r&7 Steel-type Pokémon"
 	quest.3A82D518FDBD0097.title: "&5&lSteel Collector"
-	quest.3AC1D6224F363C59.title: "{quest.unconventional_evolution.title.22}"
+	quest.3AC1D6224F363C59.title: "&r{quest.unconventional_evolution.title.22}"
 	quest.3AD1713C5EFB9564.quest_desc: [
 		"&7The caught Pokémon has &f31 Sp. Attack IV&7 — the maximum. IVs cannot be trained away or improved without Hyper Training, so this is permanent perfection on one stat."
 		""
@@ -3190,8 +3190,8 @@
 	]
 	quest.3AD1713C5EFB9564.quest_subtitle: "&7A perfect 31, guaranteed"
 	quest.3AD1713C5EFB9564.title: "&d&lIV Sp. Attack Ball"
-	quest.3B02FBE7DF7D72FC.quest_desc: ["{quest.johto.description.7}"]
-	quest.3B02FBE7DF7D72FC.title: "{quest.johto.title.2}"
+	quest.3B02FBE7DF7D72FC.quest_desc: ["&r{quest.johto.description.7}"]
+	quest.3B02FBE7DF7D72FC.title: "&r{quest.johto.title.2}"
 	quest.3B427C891134E9E2.quest_desc: [
 		"&7&oA curved claw, sharp enough to raise critical hits.&r"
 		""
@@ -3202,7 +3202,7 @@
 		"&f- Sneasel &7→ &aWeavile"
 		"&f- Sneasel &7→ &aSneasler"
 	]
-	quest.3B427C891134E9E2.title: "{quest.unconventional_evolution.title.39}"
+	quest.3B427C891134E9E2.title: "&r{quest.unconventional_evolution.title.39}"
 	quest.3B4CFACEBCF0D146.quest_desc: [
 		"&7&fRight-click&7 to pick a structure - dungeons, villages, Pixelmon structures... - and the compass points to the closest one."
 		""
@@ -3211,8 +3211,8 @@
 	]
 	quest.3B4CFACEBCF0D146.quest_subtitle: "&7Points to any structure"
 	quest.3B4CFACEBCF0D146.title: "&6&lExplorer's Compass"
-	quest.3B5016BDED57B783.quest_desc: ["{quest.hoenn.description.4}"]
-	quest.3B5016BDED57B783.title: "{quest.hoenn.title.3}"
+	quest.3B5016BDED57B783.quest_desc: ["&r{quest.hoenn.description.4}"]
+	quest.3B5016BDED57B783.title: "&r{quest.hoenn.title.3}"
 	quest.3B88EA5D95250631.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon next to you. The ticket is used up, and you can use one every &f60 s&7."
 		"&7MK 0 adds no bonus: any IVs, normal shiny odds."
@@ -3249,8 +3249,8 @@
 	]
 	quest.3B9B5E1DB7B9E151.quest_subtitle: "&7Nine become one, automatically"
 	quest.3B9B5E1DB7B9E151.title: "&d&lCompact X"
-	quest.3B9F05184F51CB72.quest_desc: ["{quest.hoenn.description.5}"]
-	quest.3B9F05184F51CB72.title: "{quest.hoenn.title.3}"
+	quest.3B9F05184F51CB72.quest_desc: ["&r{quest.hoenn.description.5}"]
+	quest.3B9F05184F51CB72.title: "&r{quest.hoenn.title.3}"
 	quest.3BA2E5EC90D7CCDB.quest_desc: ["&7&d&lCharizard&r&7 evolves at level &f&l36&r&7"]
 	quest.3BA2E5EC90D7CCDB.quest_subtitle: "Level Up"
 	quest.3BA2E5EC90D7CCDB.title: "Evolve or Catch Charizard"
@@ -3278,7 +3278,7 @@
 	]
 	quest.3BCEAD2FA7D45AB1.quest_subtitle: "&7Any Pokémon, out of a fossil"
 	quest.3BCEAD2FA7D45AB1.title: "&a&lRandom Fossil"
-	quest.3BE7017B2E5B246D.quest_desc: ["{quest.unconventional_evolution.description.11}"]
+	quest.3BE7017B2E5B246D.quest_desc: ["&r{quest.unconventional_evolution.description.11}"]
 	quest.3BE7017B2E5B246D.title: "Acquire Milotic"
 	quest.3BF86CCCC77E2BBD.quest_subtitle: "&7Common"
 	quest.3C419F429CA62F79.title: "Acquire Rhyperior"
@@ -3293,8 +3293,8 @@
 	]
 	quest.3C497AD1168140B2.quest_subtitle: "&5Umbral Spire &8- &7Floor 4"
 	quest.3CBE7D42A8786664.quest_desc: ["&7This covered fossil can be found below Y33 in mountainous biomes"]
-	quest.3CD787206CAB3875.quest_desc: ["{quest.hoenn.description.2}"]
-	quest.3CD787206CAB3875.title: "{quest.hoenn.title.3}"
+	quest.3CD787206CAB3875.quest_desc: ["&r{quest.hoenn.description.2}"]
+	quest.3CD787206CAB3875.title: "&r{quest.hoenn.title.3}"
 	quest.3CE958E4C67FE2FA.quest_desc: [
 		"&7The core of a &f256B&7 fluid disk: &f&l256 buckets&r&7."
 		"&7Fluid disks hold &flava, water, essences...&7 and show them in the Grid, beside your items."
@@ -3355,7 +3355,7 @@
 	]
 	quest.3D9FFDC8AECA5C38.quest_subtitle: "&7+1 Speed IV"
 	quest.3D9FFDC8AECA5C38.title: "&a&lAdd IV SPD"
-	quest.3DA28FA71D456870.quest_desc: ["{quest.fossils.description.5}"]
+	quest.3DA28FA71D456870.quest_desc: ["&r{quest.fossils.description.5}"]
 	quest.3DC42BB024A1F00C.quest_desc: [
 		"&9&lRedstone Conduits&r &7carry up to &a16 coloured channels&7 in a single line."
 		""
@@ -3364,8 +3364,8 @@
 	quest.3DC42BB024A1F00C.quest_subtitle: "&7Signals and logic in one block"
 	quest.3DC42BB024A1F00C.title: "&9&lRedstone Conduits"
 	quest.3DC668CBC53DA73C.quest_desc: [
-		"{quest.unconventional_evolution.description.19}"
-		"{quest.unconventional_evolution.description.20}"
+		"&r{quest.unconventional_evolution.description.19}"
+		"&r{quest.unconventional_evolution.description.20}"
 	]
 	quest.3DCC93742DAB1733.quest_desc: [
 		"&7&lThere is only one balance.&r&7 What you win in a Pixelmon battle and what you make from selling items all go to the same place."
@@ -3406,8 +3406,8 @@
 		"&7Beating them also pays &6&l450&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.3E20E71D88593E9C.quest_subtitle: "&5Umbral Spire &8- &7Floor 1"
-	quest.3E2DF9D0242AEB64.quest_desc: ["{quest.sinnoh.description.11}"]
-	quest.3E2DF9D0242AEB64.title: "{quest.sinnoh.title.2}"
+	quest.3E2DF9D0242AEB64.quest_desc: ["&r{quest.sinnoh.description.11}"]
+	quest.3E2DF9D0242AEB64.title: "&r{quest.sinnoh.title.2}"
 	quest.3E63835ECCAEDAE9.quest_desc: [
 		"&7&oThe sieve has nothing left to teach you.&r"
 		""
@@ -3420,10 +3420,10 @@
 	quest.3ED2F25288DE4A52.title: "&d&lNetwork Card"
 	quest.3F05ACD35D9351B3.quest_desc: ["&7&d&lCombusken&r&7 evolves at level &f&l36&r&7"]
 	quest.3F05ACD35D9351B3.title: "Evolve or Catch"
-	quest.3F28AC4A47C4F112.quest_desc: ["{quest.kanto.description.16}"]
-	quest.3F28AC4A47C4F112.quest_subtitle: "{quest.kanto.subtitle.5}"
+	quest.3F28AC4A47C4F112.quest_desc: ["&r{quest.kanto.description.16}"]
+	quest.3F28AC4A47C4F112.quest_subtitle: "&r{quest.kanto.subtitle.5}"
 	quest.3F28AC4A47C4F112.title: "Evolve or Catch Ivysaur"
-	quest.3F4C2EC234F74D74.quest_desc: ["{quest.extended_crafting.description.26}"]
+	quest.3F4C2EC234F74D74.quest_desc: ["&r{quest.extended_crafting.description.26}"]
 	quest.3F4C2EC234F74D74.title: "Combination Crafting"
 	quest.3F5B4010DCB3F07B.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l42%&r&7 IVs and a &f&l7%&r&7 shiny chance. One ticket every &f60 s&7."
@@ -3456,7 +3456,7 @@
 		"&e&lEvolutions&r"
 		"&f- Gligar &7→ &aGliscor"
 	]
-	quest.3FC17F0A0353CCB3.title: "{quest.unconventional_evolution.title.38}"
+	quest.3FC17F0A0353CCB3.title: "&r{quest.unconventional_evolution.title.38}"
 	quest.400D5EB6320A8DE5.quest_desc: [
 		"&7Awarded by &f&lKakashi Hatake&r&7, &oCopy Trainer&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 4&r&7 of 7."
@@ -3537,7 +3537,7 @@
 	quest.419ED3BB05A3FD24.quest_subtitle: "&9Rare"
 	quest.41B3F14E98F182C7.quest_subtitle: "&7Catch &f&l5&r&7 shiny Pokémon"
 	quest.41B3F14E98F182C7.title: "&e&lA Different Colour"
-	quest.41C3FBBB8F92F75C.quest_desc: ["{quest.unconventional_evolution.description.10}"]
+	quest.41C3FBBB8F92F75C.quest_desc: ["&r{quest.unconventional_evolution.description.10}"]
 	quest.41C3FBBB8F92F75C.quest_subtitle: "Soothe bell makes you feel good"
 	quest.41D2BFCCD39712DE.quest_subtitle: "&7Common"
 	quest.41E19D1CE0626229.quest_desc: [
@@ -3600,7 +3600,7 @@
 	]
 	quest.4396422A26620827.quest_subtitle: "&8The heart of every skyblock"
 	quest.4396422A26620827.title: "&e&lThe Sieve"
-	quest.43AA0D1348317DAC.title: "{quest.unconventional_evolution.title.26}"
+	quest.43AA0D1348317DAC.title: "&r{quest.unconventional_evolution.title.26}"
 	quest.43B0C82AF4ED024C.quest_desc: [
 		"&7A &b&lKlein Star&r&7 - a portable EMC battery - of size &fZwei&7: it holds &f200 000&7 EMC."
 		"&7ProjectE tools, rings and amulets draw their EMC from the stars in your inventory. A star is filled from your own EMC in the Transmutation Table: with generation disabled, it only ever holds what you burned."
@@ -3621,8 +3621,8 @@
 		"&7Beating them also pays &6&l500&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.442F0A2ADC54A59D.quest_subtitle: "&bTidal Spire &8- &7Floor 2"
-	quest.44839D8CBDD4C200.quest_desc: ["{quest.johto.description.8}"]
-	quest.44839D8CBDD4C200.title: "{quest.johto.title.2}"
+	quest.44839D8CBDD4C200.quest_desc: ["&r{quest.johto.description.8}"]
+	quest.44839D8CBDD4C200.title: "&r{quest.johto.title.2}"
 	quest.44A70F4E8EFD6469.title: "Acquire Gliscor"
 	quest.44AA7561A6CA6C9E.quest_subtitle: "&6Legendary"
 	quest.44B8371FB3BC6353.quest_desc: [
@@ -3635,8 +3635,8 @@
 		"&7Beating them also pays &6&l250&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.44B8371FB3BC6353.quest_subtitle: "&6Solaris Spire &8- &7Floor 1"
-	quest.44C562055CB47CCE.quest_desc: ["{quest.unconventional_evolution.description.2}"]
-	quest.44C562055CB47CCE.title: "{quest.unconventional_evolution.title.3}"
+	quest.44C562055CB47CCE.quest_desc: ["&r{quest.unconventional_evolution.description.2}"]
+	quest.44C562055CB47CCE.title: "&r{quest.unconventional_evolution.title.3}"
 	quest.44F7641378F72219.quest_desc: [
 		"&7&l- &fCave Dig&7 - ores. &fRock&7, &fGround&7 and &fSteel&7 types find extra gems"
 		"&7&l- &fDeep Mining&7 - deepslate, gold and the odd gem, Great Ball and up"
@@ -3667,7 +3667,7 @@
 	]
 	quest.45211AB7698853B0.quest_subtitle: "&7+20 HP EVs"
 	quest.45211AB7698853B0.title: "&a&lAdd EV HP"
-	quest.452E5F5B5FF2D3B6.title: "{quest.unconventional_evolution.title.15}"
+	quest.452E5F5B5FF2D3B6.title: "&r{quest.unconventional_evolution.title.15}"
 	quest.453F2499106C2245.quest_desc: [
 		"&7The &f&lHoenn&r&7 Champion, from &fEmerald&7."
 		""
@@ -3677,8 +3677,8 @@
 	]
 	quest.453F2499106C2245.quest_subtitle: "&7Hoenn Champion &8- &7Emerald"
 	quest.453F2499106C2245.title: "&e&lWallace"
-	quest.45416B8B9C10C627.quest_desc: ["{quest.kalos.description.9}"]
-	quest.45416B8B9C10C627.title: "{quest.kalos.title.2}"
+	quest.45416B8B9C10C627.quest_desc: ["&r{quest.kalos.description.9}"]
+	quest.45416B8B9C10C627.title: "&r{quest.kalos.title.2}"
 	quest.4553FE7A4CAA7618.quest_subtitle: "&7Catch &f&l50&r&7 Fire-type Pokémon"
 	quest.4553FE7A4CAA7618.title: "&9&lFire Collector"
 	quest.4557ADB7ABD86690.quest_desc: [
@@ -3742,7 +3742,7 @@
 	]
 	quest.463206DFA7D7D6CA.quest_subtitle: "&7Endless cobblestone, at full speed"
 	quest.463206DFA7D7D6CA.title: "&7&lCreative Cobblestone Generator"
-	quest.464307822ED73DF3.quest_desc: ["{quest.fossils.description.5}"]
+	quest.464307822ED73DF3.quest_desc: ["&r{quest.fossils.description.5}"]
 	quest.464CF0B81BC62C08.quest_desc: ["&7There's nothing wrong with showing off your discoveries!"]
 	quest.466152E3A665F0DF.quest_desc: [
 		"&7&oFifteen hours of wheat, for four squares of woven iron.&r"
@@ -3825,8 +3825,8 @@
 	quest.473D3678B8871016.quest_subtitle: "&7They see you at seven blocks"
 	quest.473D3678B8871016.title: "&c&lAmbushes"
 	quest.474281C4E572602E.quest_desc: [
-		"{quest.extended_crafting.description.7}"
-		"{quest.extended_crafting.description.3}"
+		"&r{quest.extended_crafting.description.7}"
+		"&r{quest.extended_crafting.description.3}"
 	]
 	quest.476797A0B13A1E12.quest_desc: [
 		"&7&oA mound of sweet, fluffy cream.&r"
@@ -3838,7 +3838,7 @@
 		"&e&lEvolutions&r"
 		"&f- Swirlix &7→ &aSlurpuff"
 	]
-	quest.476797A0B13A1E12.title: "{quest.unconventional_evolution.title.32}"
+	quest.476797A0B13A1E12.title: "&r{quest.unconventional_evolution.title.32}"
 	quest.477CFDD747709E71.quest_desc: [
 		"&7Awarded by &f&lSentinel Mauve&r&7, &oTower Warden&r&7."
 		"&7Found in the &b&lTidal Spire&r&7, on &f&lfloor 3&r&7 of 7."
@@ -3849,7 +3849,7 @@
 		"&7Beating them also pays &6&l650&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.477CFDD747709E71.quest_subtitle: "&bTidal Spire &8- &7Floor 3"
-	quest.477FE0F32A5BF414.title: "{quest.unconventional_evolution.title.23}"
+	quest.477FE0F32A5BF414.title: "&r{quest.unconventional_evolution.title.23}"
 	quest.479C35CE16CE1A35.quest_desc: ["&7Catch rate &bx1.5&7 on everything."]
 	quest.479C35CE16CE1A35.quest_subtitle: "&7The reliable upgrade"
 	quest.479C35CE16CE1A35.title: "&9&lGreat Ball"
@@ -3891,8 +3891,8 @@
 	quest.48410732BE8F3E32.quest_subtitle: "&7It replants behind you"
 	quest.48410732BE8F3E32.title: "&b&lReplenish I"
 	quest.48540AD0AD7D6498.quest_subtitle: "&6Legendary"
-	quest.488A43C67D4A79EF.quest_desc: ["{quest.alola.description.9}"]
-	quest.488A43C67D4A79EF.title: "{quest.alola.title.2}"
+	quest.488A43C67D4A79EF.quest_desc: ["&r{quest.alola.description.9}"]
+	quest.488A43C67D4A79EF.title: "&r{quest.alola.title.2}"
 	quest.488D082BFE116A32.quest_desc: [
 		"&7This pack adds &d&l13 enchantments&r&7 that do nothing for fighting mobs and everything for training Pokemon. They all come out of an ordinary &a&lenchanting table&r&7."
 		""
@@ -3951,7 +3951,7 @@
 		"&7Beating them also pays &6&l500&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.48AB76C9A1A83DCF.quest_subtitle: "&bTidal Spire &8- &7Floor 2"
-	quest.48B6DB7F6EEC433C.quest_desc: ["{quest.fossils.description.5}"]
+	quest.48B6DB7F6EEC433C.quest_desc: ["&r{quest.fossils.description.5}"]
 	quest.48BD7125BB932999.quest_desc: [
 		"&7&oNine hammers, welded into something unreasonable.&r"
 		""
@@ -4106,7 +4106,7 @@
 	]
 	quest.4B886217219948D1.quest_subtitle: "&7One or two per dungeon"
 	quest.4B886217219948D1.title: "&6&lThe Chests"
-	quest.4BA09A9D3281C627.title: "{quest.unconventional_evolution.title.5}"
+	quest.4BA09A9D3281C627.title: "&r{quest.unconventional_evolution.title.5}"
 	quest.4BDCC282A13C0657.quest_desc: [
 		"&7Makes the block work faster. Several stack up."
 		""
@@ -4143,8 +4143,8 @@
 	quest.4C1290476E35646A.quest_subtitle: "&7Open the rank you want"
 	quest.4C1290476E35646A.title: "&b&lGate Beacons"
 	quest.4C22C424514A4BEF.quest_subtitle: "&7Common"
-	quest.4C37C66CB2F889B6.quest_desc: ["{quest.minions.description.5}"]
-	quest.4C37C66CB2F889B6.title: "{quest.minions.title.6}"
+	quest.4C37C66CB2F889B6.quest_desc: ["&r{quest.minions.description.5}"]
+	quest.4C37C66CB2F889B6.title: "&r{quest.minions.title.6}"
 	quest.4C68A177E6EF7E17.quest_desc: [
 		"&7The &e&lYeta Wrench&r&7 is the Ender IO multi tool:"
 		"&7- &fRight click&7 a machine to rotate it."
@@ -4155,8 +4155,8 @@
 	]
 	quest.4C68A177E6EF7E17.quest_subtitle: "&7Rotate, dismantle, configure"
 	quest.4C68A177E6EF7E17.title: "&a&lThe Yeta Wrench"
-	quest.4C7DB06A6E741D58.quest_desc: ["{quest.minions.description.10}"]
-	quest.4C7DB06A6E741D58.title: "{quest.minions.title.11}"
+	quest.4C7DB06A6E741D58.quest_desc: ["&r{quest.minions.description.10}"]
+	quest.4C7DB06A6E741D58.title: "&r{quest.minions.title.11}"
 	quest.4CF558B65915256C.quest_desc: [
 		"&7&oA special metallic film that hardens the body.&r"
 		""
@@ -4168,7 +4168,7 @@
 		"&f- Onix &7→ &aSteelix"
 		"&f- Scyther &7→ &aScizor"
 	]
-	quest.4CF558B65915256C.title: "{quest.unconventional_evolution.title.20}"
+	quest.4CF558B65915256C.title: "&r{quest.unconventional_evolution.title.20}"
 	quest.4D2F05A0603BFBD4.quest_subtitle: "&7Catch &f&l50&r&7 Ghost-type Pokémon"
 	quest.4D2F05A0603BFBD4.title: "&5&lGhost Collector"
 	quest.4D9363575263E08F.quest_subtitle: "&6Legendary"
@@ -4192,7 +4192,7 @@
 		"&e&lEvolutions&r"
 		"&f- Seadra &7→ &aKingdra"
 	]
-	quest.4E63D06DFD6C3F4B.title: "{quest.unconventional_evolution.title.29}"
+	quest.4E63D06DFD6C3F4B.title: "&r{quest.unconventional_evolution.title.29}"
 	quest.4EA5FF32CC46D761.quest_subtitle: "&7Common"
 	quest.4EBEAD129C55D15E.quest_desc: [
 		"&7The strongest armor of ProjectE. With the full set, almost no damage gets through."
@@ -4215,14 +4215,14 @@
 	]
 	quest.4EDBE13AC71F2F7C.quest_subtitle: "&7Johto Champion &8- &7Gold / Silver / Crystal"
 	quest.4EDBE13AC71F2F7C.title: "&e&lLance"
-	quest.4EE7DFC0F606D355.title: "{quest.unconventional_evolution.title.19}"
+	quest.4EE7DFC0F606D355.title: "&r{quest.unconventional_evolution.title.19}"
 	quest.4EF2B0A11E151F67.quest_desc: ["&7With a bound &fNetwork Card&7, it carries the network to the matching &fNetwork Receiver&7, at any distance and in any dimension."]
 	quest.4EF2B0A11E151F67.quest_subtitle: "&7Send the network far away"
 	quest.4EF2B0A11E151F67.title: "&d&lNetwork Transmitter"
-	quest.4F376C7EADD0619C.quest_desc: ["{quest.extended_crafting.description.1}"]
+	quest.4F376C7EADD0619C.quest_desc: ["&r{quest.extended_crafting.description.1}"]
 	quest.4F376C7EADD0619C.title: "Black Iron"
-	quest.4F43791216C42DE6.quest_desc: ["{quest.johto.description.5}"]
-	quest.4F43791216C42DE6.title: "{quest.johto.title.2}"
+	quest.4F43791216C42DE6.quest_desc: ["&r{quest.johto.description.5}"]
+	quest.4F43791216C42DE6.title: "&r{quest.johto.title.2}"
 	quest.4F46D0007FEFE8E1.quest_subtitle: "&7Catch &f&l25&r&7 Water-type Pokémon"
 	quest.4F46D0007FEFE8E1.title: "&c&lWater Collector"
 	quest.4F5EC96A88FF5954.quest_desc: [
@@ -4275,8 +4275,8 @@
 	quest.4FD58EDF5F60F316.title: "&b&lLapidary V"
 	quest.501F67F5E0196C32.quest_desc: ["&7&d&lDrizzile&r&7 evolves at level &f&l35&r&7"]
 	quest.501F67F5E0196C32.title: "Evolve or Catch"
-	quest.507090C5175D6976.quest_desc: ["{quest.minions.description.11}"]
-	quest.507090C5175D6976.title: "{quest.minions.title.12}"
+	quest.507090C5175D6976.quest_desc: ["&r{quest.minions.description.11}"]
+	quest.507090C5175D6976.title: "&r{quest.minions.title.12}"
 	quest.50715E80C77A06E4.quest_desc: [
 		"&7The &f&lKanto&r&7 Champion, from &fRed / Blue&7."
 		""
@@ -4363,8 +4363,8 @@
 	]
 	quest.5186CA03AE8B5D04.quest_subtitle: "&7Tiny, huge, or in between"
 	quest.5186CA03AE8B5D04.title: "&a&lRandom Size"
-	quest.51AE16C369C6E3E4.quest_desc: ["{quest.hoenn.description.6}"]
-	quest.51AE16C369C6E3E4.title: "{quest.hoenn.title.3}"
+	quest.51AE16C369C6E3E4.quest_desc: ["&r{quest.hoenn.description.6}"]
+	quest.51AE16C369C6E3E4.title: "&r{quest.hoenn.title.3}"
 	quest.51E5A1BF6480BD27.quest_desc: [
 		"&7Awarded by &f&lSentinel Marin&r&7, &oTower Warden&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 3&r&7 of 7."
@@ -4376,7 +4376,7 @@
 	]
 	quest.51E5A1BF6480BD27.quest_subtitle: "&6Solaris Spire &8- &7Floor 3"
 	quest.51FB853C4542D275.title: "Acquire Kingdra"
-	quest.520DC4800966F859.quest_desc: ["{quest.rftools.description.15}"]
+	quest.520DC4800966F859.quest_desc: ["&r{quest.rftools.description.15}"]
 	quest.527A356C261A26C6.quest_desc: [
 		"&7&oThe first thing on this island that feels like a material.&r"
 		""
@@ -4423,8 +4423,8 @@
 	]
 	quest.541405403409682A.quest_subtitle: "&7A fluid disk of 64 buckets"
 	quest.541405403409682A.title: "&9&l64B Fluid Storage Part"
-	quest.54264467FA2B320E.quest_desc: ["{quest.minions.description.26}"]
-	quest.54264467FA2B320E.title: "{quest.minions.title.27}"
+	quest.54264467FA2B320E.quest_desc: ["&r{quest.minions.description.26}"]
+	quest.54264467FA2B320E.title: "&r{quest.minions.title.27}"
 	quest.543BD026DEA382F4.quest_desc: [
 		"&7&oBreak it down far enough and anything becomes useful.&r"
 		""
@@ -4436,8 +4436,8 @@
 	]
 	quest.543BD026DEA382F4.quest_subtitle: "&8Cobble to gravel to sand to dust"
 	quest.543BD026DEA382F4.title: "&b&lStone Hammer"
-	quest.5511DA2DB4440828.quest_desc: ["{quest.alola.description.11}"]
-	quest.5511DA2DB4440828.title: "{quest.alola.title.2}"
+	quest.5511DA2DB4440828.quest_desc: ["&r{quest.alola.description.11}"]
+	quest.5511DA2DB4440828.title: "&r{quest.alola.title.2}"
 	quest.55182CA4C7B07FC8.quest_subtitle: "&aUncommon"
 	quest.5535AEE797301233.quest_subtitle: "&aUncommon"
 	quest.5542F8CDEF75286B.quest_desc: [""]
@@ -4455,8 +4455,8 @@
 	quest.5573A6C63F542C9E.quest_subtitle: "&8Tier 1 — the sieve does nothing without it"
 	quest.5573A6C63F542C9E.title: "&e&lString Mesh"
 	quest.558BF0466035CD5A.quest_desc: ["&7Evolves at level &f&l40&r&7"]
-	quest.55C2DFC0477B0B59.quest_desc: ["{quest.minions.description.18}"]
-	quest.55C2DFC0477B0B59.title: "{quest.minions.title.19}"
+	quest.55C2DFC0477B0B59.quest_desc: ["&r{quest.minions.description.18}"]
+	quest.55C2DFC0477B0B59.title: "&r{quest.minions.title.19}"
 	quest.55C486FE0A3CBF97.quest_desc: [
 		"&7&oA bucket of rot is worth more than a diamond up here.&r"
 		""
@@ -4479,7 +4479,7 @@
 	]
 	quest.55D12C2C483BB698.quest_subtitle: "&7252 EVs, the instant it is caught"
 	quest.55D12C2C483BB698.title: "&d&lEV Sp. Attack Ball"
-	quest.55F6E8D31C5C40A1.quest_desc: ["{quest.fossils.description.9}"]
+	quest.55F6E8D31C5C40A1.quest_desc: ["&r{quest.fossils.description.9}"]
 	quest.55FD97852DFF8A03.quest_desc: [
 		"&7One of the four pieces of the &a&lOrange Hair&r&7 outfit. Purely for looks."
 		""
@@ -4518,7 +4518,7 @@
 	]
 	quest.5656F804A1E924B4.quest_subtitle: "&7Beat the boss of a Rank A Gate"
 	quest.5656F804A1E924B4.title: "&c&lClear a Rank A Gate"
-	quest.56A0FC0873E168F8.quest_desc: ["{quest.fossils.description.11}"]
+	quest.56A0FC0873E168F8.quest_desc: ["&r{quest.fossils.description.11}"]
 	quest.56ED2AED915C41D1.quest_desc: [
 		"&7The lid is made from &ccooked apricorns&7 on a plain &fcrafting table&7 — Pixelmon's own recipe, untouched."
 		""
@@ -4554,8 +4554,8 @@
 	]
 	quest.575A4C5A802E6062.quest_subtitle: "&bTidal Spire &8- &7Floor 7"
 	quest.57840F3D5576F3D2.quest_subtitle: "&aUncommon"
-	quest.5799199EF482045B.quest_desc: ["{quest.minions.description.9}"]
-	quest.5799199EF482045B.title: "{quest.minions.title.10}"
+	quest.5799199EF482045B.quest_desc: ["&r{quest.minions.description.9}"]
+	quest.5799199EF482045B.title: "&r{quest.minions.title.10}"
 	quest.57C0F3B1BB5F44EB.quest_desc: [
 		"&7Catch rate &bx4&7 on a &fsleeping&7 Pokémon."
 		""
@@ -4565,7 +4565,7 @@
 	quest.57C0F3B1BB5F44EB.title: "&d&lDream Ball"
 	quest.57C36737C12DDFF7.quest_subtitle: "&7Beat &f&l150&r&7 trainers"
 	quest.57C36737C12DDFF7.title: "&e&lVeteran Trainer"
-	quest.57F3367A8CFAF22A.quest_desc: ["{quest.extended_crafting.description.6}"]
+	quest.57F3367A8CFAF22A.quest_desc: ["&r{quest.extended_crafting.description.6}"]
 	quest.583163C904E6A06F.quest_desc: ["&7&d&lServine&r&7 evolves at level &f&l36&r&7"]
 	quest.583163C904E6A06F.title: "Evolve or Catch"
 	quest.584862F348D76528.quest_desc: [
@@ -4589,8 +4589,8 @@
 	]
 	quest.584862F348D76528.quest_subtitle: "&7Ten brackets, one rivalry"
 	quest.584862F348D76528.title: "&c&lRival Kyusama"
-	quest.5859F79E322B8CF4.quest_desc: ["{quest.unova.description.5}"]
-	quest.5859F79E322B8CF4.title: "{quest.unova.title.3}"
+	quest.5859F79E322B8CF4.quest_desc: ["&r{quest.unova.description.5}"]
+	quest.5859F79E322B8CF4.title: "&r{quest.unova.title.3}"
 	quest.58912420E0F309D2.quest_subtitle: "&7Catch &f&l5&r&7 Legendary Pokémon"
 	quest.58912420E0F309D2.title: "&5&lLiving Legend"
 	quest.58F99C4C400A3D87.quest_desc: [
@@ -4624,8 +4624,8 @@
 	quest.5912C4D6FA5D36FC.title: "&e&lYellow Trophy"
 	quest.598D24569AB5465F.quest_subtitle: "&5Epic"
 	quest.59B2F59D0C14B884.quest_desc: [
-		"{quest.extended_crafting.description.12}"
-		"{quest.extended_crafting.description.3}"
+		"&r{quest.extended_crafting.description.12}"
+		"&r{quest.extended_crafting.description.3}"
 	]
 	quest.59D16FCB900F73D3.quest_desc: [
 		"&b&lPixelGO Radar&r&7 shows you what is spawning around you before you walk into it."
@@ -4719,14 +4719,14 @@
 	]
 	quest.5C89D7A569086E8E.quest_subtitle: "&6Solaris Spire &8- &7Floor 2"
 	quest.5C965464AA01EDC2.quest_desc: [
-		"{quest.extended_crafting.description.2}"
-		"{quest.extended_crafting.description.3}"
+		"&r{quest.extended_crafting.description.2}"
+		"&r{quest.extended_crafting.description.3}"
 	]
-	quest.5CB0CDB213C1ED2A.quest_desc: ["{quest.kanto.description.14}"]
-	quest.5CB0CDB213C1ED2A.quest_subtitle: "{quest.kanto.subtitle.5}"
-	quest.5CB0CDB213C1ED2A.title: "{quest.kanto.title.18}"
-	quest.5CBE28FF80139FB3.quest_desc: ["{quest.unova.description.1}"]
-	quest.5CBE28FF80139FB3.title: "{quest.unova.title.3}"
+	quest.5CB0CDB213C1ED2A.quest_desc: ["&r{quest.kanto.description.14}"]
+	quest.5CB0CDB213C1ED2A.quest_subtitle: "&r{quest.kanto.subtitle.5}"
+	quest.5CB0CDB213C1ED2A.title: "&r{quest.kanto.title.18}"
+	quest.5CBE28FF80139FB3.quest_desc: ["&r{quest.unova.description.1}"]
+	quest.5CBE28FF80139FB3.title: "&r{quest.unova.title.3}"
 	quest.5CDA230F48BE16FC.quest_desc: [
 		"&7The tier after the &a&lGold Cobblestone Generator&r&7: faster, and it holds more."
 		""
@@ -4740,7 +4740,7 @@
 	]
 	quest.5CDA230F48BE16FC.quest_subtitle: "&7A cobblestone every 1 s"
 	quest.5CDA230F48BE16FC.title: "&b&lDiamond Cobblestone Generator"
-	quest.5CE3ACAFBE790C28.quest_desc: ["{quest.extended_crafting.description.15}"]
+	quest.5CE3ACAFBE790C28.quest_desc: ["&r{quest.extended_crafting.description.15}"]
 	quest.5D3A7EC8C92AF9BB.quest_desc: [
 		"&7Your first source of energy. It burns any furnace fuel and pushes power directly into adjacent machines."
 		""
@@ -4814,7 +4814,7 @@
 	quest.5E32DC815B3B9A7B.quest_desc: ["&7A very light Hisuian ball: it &fflies further and faster&7 than a normal one, which makes distant or flying targets reachable."]
 	quest.5E32DC815B3B9A7B.quest_subtitle: "&7Hisui — flies far"
 	quest.5E32DC815B3B9A7B.title: "&f&lFeather Ball"
-	quest.5E415552A08C42DF.title: "{quest.unconventional_evolution.title.8}"
+	quest.5E415552A08C42DF.title: "&r{quest.unconventional_evolution.title.8}"
 	quest.5EB38E5D98369D72.quest_desc: [
 		"&7The Pokémon lands in your party already &f4 levels&7 higher than it spawned."
 		""
@@ -4935,9 +4935,9 @@
 	quest.601A0297D198E97D.quest_subtitle: "&7Complete 100 expeditions"
 	quest.601A0297D198E97D.title: "&6&lLegend of the Trail"
 	quest.60542DE7B1C71E7A.quest_desc: ["&7The rarest of them all: it is crafted (see &bJEI&7) or earned - the &e&lPokédex&r&7 at 100% and the &8&lSoul Sand Trophy&r&7 each give one. No chest or bag holds it any more."]
-	quest.60542DE7B1C71E7A.title: "{quest.minions.title.25}"
-	quest.606F03FBFD2502C5.quest_desc: ["{quest.minions.description.7}"]
-	quest.606F03FBFD2502C5.title: "{quest.minions.title.8}"
+	quest.60542DE7B1C71E7A.title: "&r{quest.minions.title.25}"
+	quest.606F03FBFD2502C5.quest_desc: ["&r{quest.minions.description.7}"]
+	quest.606F03FBFD2502C5.title: "&r{quest.minions.title.8}"
 	quest.6096808D07872933.quest_desc: [
 		"&7&o\"...That is it, then. Every tower, every Champion, and now me. Take the trophy. It was always going to have your name on it.\""
 		""
@@ -5013,8 +5013,8 @@
 	]
 	quest.6154BB10414AA1A1.quest_subtitle: "&7A fluid disk of 1 024 buckets"
 	quest.6154BB10414AA1A1.title: "&9&l1 024B Fluid Storage Part"
-	quest.61A2E44786F71B33.quest_desc: ["{quest.minions.description.4}"]
-	quest.61A2E44786F71B33.title: "{quest.minions.title.5}"
+	quest.61A2E44786F71B33.quest_desc: ["&r{quest.minions.description.4}"]
+	quest.61A2E44786F71B33.title: "&r{quest.minions.title.5}"
 	quest.61C9BC202F4ABBA4.quest_desc: [
 		"&7&lD&r&7 is where elite guards start appearing and the chests start paying."
 		""
@@ -5039,8 +5039,8 @@
 	quest.61E6FBC17CE652B9.quest_desc: ["&7Catch rate &fx1&7, but the Pokémon is &afully healed&7 the moment it is caught — HP, PP and status."]
 	quest.61E6FBC17CE652B9.quest_subtitle: "&7Caught and patched up"
 	quest.61E6FBC17CE652B9.title: "&d&lHeal Ball"
-	quest.623BC4E03797741F.quest_desc: ["{quest.kalos.description.7}"]
-	quest.623BC4E03797741F.title: "{quest.kalos.title.2}"
+	quest.623BC4E03797741F.quest_desc: ["&r{quest.kalos.description.7}"]
+	quest.623BC4E03797741F.title: "&r{quest.kalos.title.2}"
 	quest.625004EB4ECD5C83.quest_desc: [
 		"&7&l- &fWild Encounter&7 - a wild Pokémon takes a liking to yours and joins your team. Higher difficulties find rarer ones. 1h to 4h"
 		"&7&l- &fHatchling Search&7 - finds a newborn Pokémon, Great and Ultra Ball, 1h to 2h"
@@ -5074,8 +5074,8 @@
 	]
 	quest.62683632D69222D1.quest_subtitle: "&7Soularium held together by quartz"
 	quest.62683632D69222D1.title: "&5&lSoul Chain"
-	quest.628AD12BCDE55F0C.quest_desc: ["{quest.johto.description.6}"]
-	quest.628AD12BCDE55F0C.title: "{quest.johto.title.2}"
+	quest.628AD12BCDE55F0C.quest_desc: ["&r{quest.johto.description.6}"]
+	quest.628AD12BCDE55F0C.title: "&r{quest.johto.title.2}"
 	quest.6295A213F651A6C2.quest_desc: [
 		"&e&lCHECK FIRST"
 		"&b/pixelvalue &8- &7what is the stack in my hand worth? Free, and it tells you &obefore&r&7 you commit."
@@ -5107,8 +5107,8 @@
 	]
 	quest.6365E38FDC55CF7C.quest_subtitle: "&7Break it whole, or not at all"
 	quest.6365E38FDC55CF7C.title: "&a&lDelicate I"
-	quest.639101CF4F2F4223.quest_desc: ["{quest.hoenn.description.1}"]
-	quest.639101CF4F2F4223.title: "{quest.hoenn.title.3}"
+	quest.639101CF4F2F4223.quest_desc: ["&r{quest.hoenn.description.1}"]
+	quest.639101CF4F2F4223.title: "&r{quest.hoenn.title.3}"
 	quest.63A006E2E72596C4.quest_desc: [
 		"&7In an Exporter: keeps the amount you set in the target inventory, never more."
 		""
@@ -5221,8 +5221,8 @@
 	quest.65435AE512528199.title: "&f&lDust"
 	quest.654FFB4959178109.quest_subtitle: "&6Legendary"
 	quest.65633318191A811E.quest_desc: [
-		"{quest.fossils.description.3}"
-		"{quest.fossils.description.4}"
+		"&r{quest.fossils.description.3}"
+		"&r{quest.fossils.description.4}"
 	]
 	quest.6578888B2A0ACB34.quest_desc: [
 		"&7Made in the &bSlice and Splice&7 from a &2Zombie Head&7, &6Soularium&7, &6Silicon&7 and &cRedstone&7."
@@ -5244,7 +5244,7 @@
 	quest.661E7BF908892CF8.quest_desc: ["&7Collect &f&l5&r&7 different Pokémon patterns."]
 	quest.661E7BF908892CF8.quest_subtitle: "&7Five different patterns"
 	quest.661E7BF908892CF8.title: "&e&lPattern Collector"
-	quest.663F24AECB749138.quest_desc: ["{quest.storage.description.15}"]
+	quest.663F24AECB749138.quest_desc: ["&r{quest.storage.description.15}"]
 	quest.6646C6301B7A2D00.quest_desc: [
 		"&7Nine Red Matter in one block. It goes into the Red Matter Furnace and the Energy Condenser MK2, and in this pack into the &fPixelmonGo Pokéstop&7 and the &fEMC Singularity&7."
 		""
@@ -5262,7 +5262,7 @@
 	]
 	quest.667556C5246F44A7.quest_subtitle: "&7Beat the Lv. 80 bracket"
 	quest.667556C5246F44A7.title: "&e&lLv. 80 - Champion Circuit"
-	quest.669DBF633D5565DE.quest_desc: ["{quest.unconventional_evolution.description.4}"]
+	quest.669DBF633D5565DE.quest_desc: ["&r{quest.unconventional_evolution.description.4}"]
 	quest.66A94AD87222304D.quest_desc: [
 		"&7A machine that slices mob heads and components into the parts the mod needs."
 		""
@@ -5277,7 +5277,7 @@
 	]
 	quest.66C54191973A9B47.quest_subtitle: "&7The best capacitor in the mod"
 	quest.66C54191973A9B47.title: "&d&lOctadic Capacitor"
-	quest.66EA51C9925F7818.quest_desc: ["{quest.extended_crafting.description.14}"]
+	quest.66EA51C9925F7818.quest_desc: ["&r{quest.extended_crafting.description.14}"]
 	quest.6702C816405C3D49.quest_desc: [
 		"&7The same &5&lDark Matter&r&7 as on the main line. Here it is the step to the next ticket tier."
 		""
@@ -5326,7 +5326,7 @@
 	]
 	quest.685E2E1D495AF6DF.quest_subtitle: "&7Move disks around"
 	quest.685E2E1D495AF6DF.title: "&a&lDisk Interface"
-	quest.687BC0B48F450FFA.title: "{quest.unconventional_evolution.title.12}"
+	quest.687BC0B48F450FFA.title: "&r{quest.unconventional_evolution.title.12}"
 	quest.6894E2BCF0972781.quest_desc: [
 		"&7No durability: it never wears out."
 		"&7- the &fCharge&7 key makes it dig faster."
@@ -5348,7 +5348,7 @@
 	quest.68D08DC6D577C33A.title: "&8&lHeavy Ball"
 	quest.694D19EE2B941FDD.quest_subtitle: "&9Rare"
 	quest.695AE05132759D8E.quest_desc: [""]
-	quest.695AE05132759D8E.title: "{quest.unconventional_evolution.title.31}"
+	quest.695AE05132759D8E.title: "&r{quest.unconventional_evolution.title.31}"
 	quest.696B3F38BD4096E1.quest_desc: ["&7A chest to start the adventure"]
 	quest.69829E41FC5AAC08.quest_subtitle: "&7Catch &f&l50&r&7 Electric-type Pokémon"
 	quest.69829E41FC5AAC08.title: "&9&lElectric Collector"
@@ -5409,7 +5409,7 @@
 		"&e&lEvolutions&r"
 		"&f- Dusclops &7→ &aDusknoir"
 	]
-	quest.6A62A9E0D1974674.title: "{quest.unconventional_evolution.title.14}"
+	quest.6A62A9E0D1974674.title: "&r{quest.unconventional_evolution.title.14}"
 	quest.6A7FB2A8716615FC.quest_desc: [
 		"&7Awarded by &f&lHisoka&r&7, &oMagician&r&7."
 		"&7Found in the &5&lUmbral Spire&r&7, on &f&lfloor 5&r&7 of 7."
@@ -5465,7 +5465,7 @@
 	quest.6B65DF5DA353CA24.title: "&b&lKlein Star Drei"
 	quest.6B88380801B65F51.quest_desc: ["&7&d&lPignite&r&7 evolves at level &f&l36&r&7"]
 	quest.6B88380801B65F51.title: "Evolve or Catch"
-	quest.6B964E3924813B44.title: "{quest.unconventional_evolution.title.2}"
+	quest.6B964E3924813B44.title: "&r{quest.unconventional_evolution.title.2}"
 	quest.6BA7398C5E8A4CA3.quest_desc: ["&7&d&lFrogadier&r&7 evolves at level &f&l36&r&7"]
 	quest.6BA7398C5E8A4CA3.title: "Evolve or Catch"
 	quest.6BE712AD2FE79666.quest_desc: [
@@ -5575,13 +5575,13 @@
 		"&7Beating them also pays &6&l950&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.6D602DAEBE1D1F8F.quest_subtitle: "&bTidal Spire &8- &7Floor 5"
-	quest.6D89307819B71F16.quest_desc: ["{quest.kanto.description.13}"]
-	quest.6D89307819B71F16.quest_subtitle: "{quest.kanto.subtitle.5}"
-	quest.6D89307819B71F16.title: "{quest.kanto.title.17}"
-	quest.6DCF163E86710D54.quest_desc: ["{quest.minions.description.6}"]
-	quest.6DCF163E86710D54.title: "{quest.minions.title.7}"
-	quest.6DDC3830A06D0B8F.quest_desc: ["{quest.storage.description.4}"]
-	quest.6DF6AF043BB23CA8.quest_desc: ["{quest.extended_crafting.description.11}"]
+	quest.6D89307819B71F16.quest_desc: ["&r{quest.kanto.description.13}"]
+	quest.6D89307819B71F16.quest_subtitle: "&r{quest.kanto.subtitle.5}"
+	quest.6D89307819B71F16.title: "&r{quest.kanto.title.17}"
+	quest.6DCF163E86710D54.quest_desc: ["&r{quest.minions.description.6}"]
+	quest.6DCF163E86710D54.title: "&r{quest.minions.title.7}"
+	quest.6DDC3830A06D0B8F.quest_desc: ["&r{quest.storage.description.4}"]
+	quest.6DF6AF043BB23CA8.quest_desc: ["&r{quest.extended_crafting.description.11}"]
 	quest.6DFB952588AB8D81.quest_desc: [
 		"&7Awarded by &f&lSakura Haruno&r&7, &oMedical Ninja&r&7."
 		"&7Found in the &6&lSolaris Spire&r&7, on &f&lfloor 4&r&7 of 7."
@@ -5604,7 +5604,7 @@
 		"&e&lEvolutions&r"
 		"&f- Porygon2 &7→ &aPorygon-Z"
 	]
-	quest.6E1723835D3D3C45.title: "{quest.unconventional_evolution.title.25}"
+	quest.6E1723835D3D3C45.title: "&r{quest.unconventional_evolution.title.25}"
 	quest.6E8A1FA1C6EA2AE6.quest_desc: [
 		"&7Silver is one of the metals a Poké Ball &fbase&7 can be made of."
 		""
@@ -5621,11 +5621,11 @@
 	]
 	quest.6E8A1FA1C6EA2AE6.quest_subtitle: "&7The metal half of a Poké Ball"
 	quest.6E8A1FA1C6EA2AE6.title: "&7&lSilver Ingot"
-	quest.6F103481AC48B618.quest_desc: ["{quest.for_the_beginning.description.11}"]
+	quest.6F103481AC48B618.quest_desc: ["&r{quest.for_the_beginning.description.11}"]
 	quest.6F103481AC48B618.quest_subtitle: "&7Melts wood into water"
 	quest.6F103481AC48B618.title: "&6&lThe Crucible"
-	quest.6F1F18398EA4162F.quest_desc: ["{quest.unova.description.3}"]
-	quest.6F1F18398EA4162F.title: "{quest.unova.title.3}"
+	quest.6F1F18398EA4162F.quest_desc: ["&r{quest.unova.description.3}"]
+	quest.6F1F18398EA4162F.title: "&r{quest.unova.title.3}"
 	quest.6F29A3A99235C34A.quest_desc: ["&a&lVibrant Alloy&r &7is the tier 3 material of Ender IO. It unlocks the &dVibrant Crystal&7, the &dOctadic Capacitor&7 and the &5Ender Resonator&7."]
 	quest.6F29A3A99235C34A.quest_subtitle: "&7The tier 3 material of Ender IO"
 	quest.6F29A3A99235C34A.title: "&6&lVibrant Alloy"
@@ -5666,8 +5666,8 @@
 	]
 	quest.6F811DD50F788E8E.quest_subtitle: "&7Carries the network"
 	quest.6F811DD50F788E8E.title: "&f&lCable"
-	quest.6F82CC48284DE6FF.quest_desc: ["{quest.unova.description.11}"]
-	quest.6F82CC48284DE6FF.title: "{quest.unova.title.3}"
+	quest.6F82CC48284DE6FF.quest_desc: ["&r{quest.unova.description.11}"]
+	quest.6F82CC48284DE6FF.title: "&r{quest.unova.title.3}"
 	quest.6FB104A5D9DDB9DE.quest_desc: [
 		"&7Level this up while holding a"
 		"&7Sweet"
@@ -5753,8 +5753,8 @@
 	]
 	quest.71D01C957F8702B2.quest_subtitle: "&7A disk of about a billion items"
 	quest.71D01C957F8702B2.title: "&d&l1 048 576k Item Storage Part"
-	quest.71D7790E92D711A0.quest_desc: ["{quest.extended_crafting.description.10}"]
-	quest.71DE77621ED40814.title: "{quest.unconventional_evolution.title.28}"
+	quest.71D7790E92D711A0.quest_desc: ["&r{quest.extended_crafting.description.10}"]
+	quest.71DE77621ED40814.title: "&r{quest.unconventional_evolution.title.28}"
 	quest.72168AC826AC861C.quest_desc: ["&7&d&lBraixen&r&7 evolves at level &f&l36&r&7"]
 	quest.72168AC826AC861C.title: "Evolve or Catch"
 	quest.7219AC96AF94F023.quest_subtitle: "&6Legendary"
@@ -5790,7 +5790,7 @@
 		"&7Beating them also pays &6&l350&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.7251E341F2C7A624.quest_subtitle: "&bTidal Spire &8- &7Floor 1"
-	quest.7251E341F2C7A624.title: "{quest.arena.title.3}"
+	quest.7251E341F2C7A624.title: "&r{quest.arena.title.3}"
 	quest.72AFBBC74975A10E.quest_subtitle: "&aUncommon"
 	quest.72B3CA275E0A96BA.quest_desc: [
 		"&7Right-click one of your Pokémon to reroll &nall&r&7 of its EVs at random."
@@ -5834,11 +5834,11 @@
 		"&7Beating them also pays &6&l1150&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.7306C14DF4ED77A3.quest_subtitle: "&6Solaris Spire &8- &7Floor 7"
-	quest.73590886F83CF5D1.title: "{quest.unconventional_evolution.title.6}"
-	quest.7385E22B0B87C8D8.quest_desc: ["{quest.minions.description.25}"]
-	quest.7385E22B0B87C8D8.title: "{quest.minions.title.26}"
-	quest.73BACED2EEF1D717.quest_desc: ["{quest.alola.description.13}"]
-	quest.73BACED2EEF1D717.title: "{quest.alola.title.2}"
+	quest.73590886F83CF5D1.title: "&r{quest.unconventional_evolution.title.6}"
+	quest.7385E22B0B87C8D8.quest_desc: ["&r{quest.minions.description.25}"]
+	quest.7385E22B0B87C8D8.title: "&r{quest.minions.title.26}"
+	quest.73BACED2EEF1D717.quest_desc: ["&r{quest.alola.description.13}"]
+	quest.73BACED2EEF1D717.title: "&r{quest.alola.title.2}"
 	quest.73F29298D1519153.quest_desc: [
 		"&7Four &8Blackstone Pebbles&7 make a &8&lBlackstone&r &7block."
 		""
@@ -5855,7 +5855,7 @@
 	]
 	quest.74B19D531A776607.quest_subtitle: "&7A chest becomes part of the network"
 	quest.74B19D531A776607.title: "&a&lExternal Storage"
-	quest.74BCE9E73DCDF3E0.title: "{quest.mekanism.title.4}"
+	quest.74BCE9E73DCDF3E0.title: "&r{quest.mekanism.title.4}"
 	quest.74EB0BD57D853B93.quest_desc: [
 		"&7Put an item in the target slot and feed the condenser anything else: it burns what you give it into EMC and builds copies of the target. The MK2 keeps input and output apart, so hoppers or pipes can fill one side and empty the other."
 		"&c&lNo free EMC: &r&7with collectors and relays gone, a condenser only spends the value of the items you give it - it never creates any."
@@ -5971,8 +5971,8 @@
 	]
 	quest.780986C2E04FA219.quest_subtitle: "&7Tier 10 &8- &aLime Ticket"
 	quest.780986C2E04FA219.title: "&b&lKlein Star Vier"
-	quest.781B1B9C4BE3BE55.quest_desc: ["{quest.minions.description.16}"]
-	quest.781B1B9C4BE3BE55.title: "{quest.minions.title.17}"
+	quest.781B1B9C4BE3BE55.quest_desc: ["&r{quest.minions.description.16}"]
+	quest.781B1B9C4BE3BE55.title: "&r{quest.minions.title.17}"
 	quest.7872AAD460DDE3A0.quest_desc: [
 		"&7Right-click one of your Pokémon to raise its Attack IV by &f&l1&r&7, up to &f&l31&r&7."
 		""
@@ -6030,8 +6030,8 @@
 	]
 	quest.7912927FF29427F1.quest_subtitle: "&7A perfect 31, guaranteed"
 	quest.7912927FF29427F1.title: "&e&lIV Speed Ball"
-	quest.7931C133B2FED77A.quest_desc: ["{quest.minions.description.3}"]
-	quest.7931C133B2FED77A.title: "{quest.minions.title.4}"
+	quest.7931C133B2FED77A.quest_desc: ["&r{quest.minions.description.3}"]
+	quest.7931C133B2FED77A.title: "&r{quest.minions.title.4}"
 	quest.7957CFD388B13419.quest_desc: [
 		"&7The first time you join you pick an &a&lOrigin&r&7: one of &f&l9&r&7 trainer types, each tied to a Pokemon type, with its own strengths and one weakness."
 		""
@@ -6074,7 +6074,7 @@
 		"&7Beating them also pays &6&l400&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.79BA729480668E79.quest_subtitle: "&6Solaris Spire &8- &7Floor 2"
-	quest.79BEE04A0824B884.quest_desc: ["{quest.fossils.description.9}"]
+	quest.79BEE04A0824B884.quest_desc: ["&r{quest.fossils.description.9}"]
 	quest.79C590DE41A97942.quest_desc: [
 		"&7&oA crown-shaped stone that may make foes flinch.&r"
 		""
@@ -6086,7 +6086,7 @@
 		"&f- Poliwhirl &7→ &aPolitoed"
 		"&f- Slowpoke &7→ &aSlowking"
 	]
-	quest.79C590DE41A97942.title: "{quest.unconventional_evolution.title.30}"
+	quest.79C590DE41A97942.title: "&r{quest.unconventional_evolution.title.30}"
 	quest.79FC8744B4BC4052.quest_desc: [
 		"&7Catch rate &ax5&7 on the &lfirst turn&r&7 of the battle, &fx1&7 afterwards."
 		""
@@ -6152,7 +6152,7 @@
 		"&e&lEvolutions&r"
 		"&f- Rhydon &7→ &aRhyperior"
 	]
-	quest.7B64756642677F8D.title: "{quest.unconventional_evolution.title.27}"
+	quest.7B64756642677F8D.title: "&r{quest.unconventional_evolution.title.27}"
 	quest.7B6DA5B7277FF69F.quest_desc: ["&7The signal carrying alloy. Used by &9Redstone Conduits&7, the &bVat&7 and the &bPainting Machine&7."]
 	quest.7B6DA5B7277FF69F.quest_subtitle: "&7The signal carrying alloy"
 	quest.7B6DA5B7277FF69F.title: "&6&lRedstone Alloy"
@@ -6167,8 +6167,8 @@
 		"&7Beating them also pays &6&l1350&r&7 PokéDollars. They won't battle you again for &f&l20 hours&r&7."
 	]
 	quest.7BB169A006343E30.quest_subtitle: "&5Umbral Spire &8- &7Floor 7"
-	quest.7BE4211417AD32C5.quest_desc: ["{quest.minions.description.17}"]
-	quest.7BE4211417AD32C5.title: "{quest.minions.title.18}"
+	quest.7BE4211417AD32C5.quest_desc: ["&r{quest.minions.description.17}"]
+	quest.7BE4211417AD32C5.title: "&r{quest.minions.title.18}"
 	quest.7C27262CCA6542F8.quest_desc: [
 		"&5&lThe Soul Binder&r &7is the end game machine of Ender IO. Feed it a &5filled Soul Vial&7 plus an item and it binds the soul into it."
 		""
@@ -6252,8 +6252,8 @@
 	]
 	quest.7D542331B5402D6C.quest_subtitle: "&7Sinnoh Champion &8- &7Diamond / Pearl"
 	quest.7D542331B5402D6C.title: "&e&lCynthia"
-	quest.7D79EBB46C7405B0.quest_desc: ["{quest.johto.description.9}"]
-	quest.7D79EBB46C7405B0.title: "{quest.johto.title.2}"
+	quest.7D79EBB46C7405B0.quest_desc: ["&r{quest.johto.description.9}"]
+	quest.7D79EBB46C7405B0.title: "&r{quest.johto.title.2}"
 	quest.7DB167FB8ECCA4FF.quest_desc: [
 		"&7The strongest armor of ProjectE. With the full set, almost no damage gets through."
 		"&7This piece: it carries the powers of the &fEvertide Amulet&7 and the &fSoul Stone&7, and its offensive ability calls down &flightning&7. Read its tooltip in game for the keys."

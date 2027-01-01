@@ -101,7 +101,7 @@ const STOP = new Set((
 /* ------------------------------------------------------------- the styler */
 const ALREADY = /&[0-9a-fk-orA-FK-OR]/;
 /** things that are not prose and must come out untouched */
-const NOT_PROSE = /^\s*$|^\{.*\}$/;
+const NOT_PROSE = /^\s*$|^(?:&r)?\{.*\}$/;
 
 const spans = (text, re, colour) => {
   const out = [];

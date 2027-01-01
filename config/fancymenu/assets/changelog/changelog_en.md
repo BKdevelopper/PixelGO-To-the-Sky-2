@@ -5,6 +5,7 @@
 - Flux Dust recipe (Flux Networks)
 - All 78 Pixelmon berries grow in Botany Pots and Power Pots
 - Selling Upgrade and Merchant's Talisman quests
+- Buy price x100: The Ultimate Component, Berry Singularity, Ultimate Singularity, Infinite Battery
 
 ## Added mods
 

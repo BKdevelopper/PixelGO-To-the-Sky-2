@@ -30,10 +30,18 @@
                   "items": [
                     {
                       "item": {
+                        "id": "mysticalagradditions:creative_essence",
+                        "count": 1
+                      },
+                      "buyPrice": 157847.33,
+                      "sellPrice": 47354.2
+                    },
+                    {
+                      "item": {
                         "id": "extendedcrafting:the_ultimate_component",
                         "count": 1
                       },
-                      "buyPrice": 5400,
+                      "buyPrice": 540000,
                       "sellPrice": 1620
                     },
                     {
@@ -44,7 +52,7 @@
                           "extendedcrafting:singularity_id": "extendedcrafting:berry"
                         }
                       },
-                      "buyPrice": 9000,
+                      "buyPrice": 900000,
                       "sellPrice": 2700
                     },
                     {
@@ -52,7 +60,7 @@
                         "id": "extendedcrafting:ultimate_singularity",
                         "count": 1
                       },
-                      "buyPrice": 12600,
+                      "buyPrice": 1260000,
                       "sellPrice": 3780
                     },
                     {
@@ -60,16 +68,8 @@
                         "id": "cyclic:battery_infinite",
                         "count": 1
                       },
-                      "buyPrice": 36000,
+                      "buyPrice": 3600000,
                       "sellPrice": 10800
-                    },
-                    {
-                      "item": {
-                        "id": "mysticalagradditions:creative_essence",
-                        "count": 1
-                      },
-                      "buyPrice": 157847.33,
-                      "sellPrice": 47354.2
                     }
                   ],
                   "sellable": true,

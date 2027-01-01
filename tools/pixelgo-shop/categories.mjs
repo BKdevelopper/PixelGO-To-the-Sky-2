@@ -175,7 +175,14 @@ const REMOVED = new Set([...['silver_bottle_cap', 'gold_bottle_cap', 'hp_up', 'p
   'minecraft:elytra']); // élytres retirées du shop Transport le 2026-12-06
 /* Prix d'achat fixés à la main, à la place de celui d'orphans.mjs (la revente ne bouge pas :
  * elle suit le coût de fabrication). 2026-12-06 : Time Capsule à 100 000. */
-const PRICE = { 'pixelgo_dimension:time_capsule': { buy: 100000, sell: 0 } }; // jamais revendue (page Welcome)
+const PRICE = {
+  'pixelgo_dimension:time_capsule': { buy: 100000, sell: 0 }, // jamais revendue (page Welcome)
+  // 2027-01-01 : achat ×100 à la demande, revente inchangée
+  'extendedcrafting:the_ultimate_component': { buy: 540000 },
+  'extendedcrafting:singularity': { buy: 900000 }, // la Berry Singularity, seule vendue
+  'extendedcrafting:ultimate_singularity': { buy: 1260000 },
+  'cyclic:battery_infinite': { buy: 3600000 },
+};
 const placeOf = (o) => {
   if (/^pixelgoitems:/.test(o.id) || REMOVED.has(o.id) || o.id === 'pixelmon:poke_ball') return null;
   const [ns, p] = o.id.split(':');

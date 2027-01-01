@@ -5,6 +5,7 @@
 - Recette de la Flux Dust (Flux Networks)
 - Les 78 baies Pixelmon poussent dans les Botany Pots et les Power Pots
 - Quêtes Amélioration de vente et Talisman du Marchand
+- Prix d'achat x100 : The Ultimate Component, Berry Singularity, Ultimate Singularity, Infinite Battery
 
 ## Mods ajoutés
 

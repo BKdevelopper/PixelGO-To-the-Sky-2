@@ -954,5 +954,56 @@
 			x: -5.5d
 			y: -5.0d
 		}
+		{
+			dependencies: ["1619C83695CEE705"]
+			id: "3DF6622C5571BEE3"
+			rewards: [
+				{
+					id: "172996E7FFE096C3"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "396288F603E5E8FE"
+					item: {
+						count: 1
+						id: "pokeblocks:poke_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "764ECDA7C73840B3"
+				item: { count: 1, id: "pixelgosell:sell_upgrade" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3DF6622C5571BEE3"]
+			id: "2C1EC7858A308DBE"
+			rewards: [
+				{
+					count: 5
+					id: "600EBC97390578D5"
+					item: {
+						count: 1
+						id: "pokeblocks:poke_coin"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "005EC75376E09EE3"
+				item: { count: 1, id: "pixelgosell:merchant_talisman" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -7.5d
+		}
 	]
 }

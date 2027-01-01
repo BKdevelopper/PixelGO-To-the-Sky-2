@@ -4,6 +4,7 @@
 - Nouveau son de quête, de chapitre et d'objectif terminés
 - Recette de la Flux Dust (Flux Networks)
 - Les 78 baies Pixelmon poussent dans les Botany Pots et les Power Pots
+- Quêtes Amélioration de vente et Talisman du Marchand
 
 ## Mods ajoutés
 

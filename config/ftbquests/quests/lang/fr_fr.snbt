@@ -5,7 +5,7 @@
 	chapter.0000000000000AC7.title: "&#A0EEE4-&#98E6E4 &#90DEE4R&#88D5E4F&#80CDE4T&#77C5E3o&#6FBDE3o&#67B4E3l&#5FACE3s"
 	chapter.0489D0980952F28C.title: "&#D7A0EE-&#D89AE9 &#D994E5P&#DA8EE0o&#DB88DBk&#DC82D7é&#DE7DD2 &#DF77CEB&#E071C9a&#E16BC4l&#E265C0l&#E35FBBs"
 	chapter.08889B12E7DB92DC.title: "&#EEDBA0-&#EDD59C &#EDCF98O&#ECC994b&#EBC390j&#EBBC8Ce&#EAB688t&#E9B084s&#E9AA80 &#E8A47Bc&#E79E77r&#E69873é&#E6926Fa&#E58B6Bt&#E48567i&#E47F63f&#E3795Fs"
-	chapter.0B3E7A52C19D4F60.title: "&#D7A0EE-&#DB95EC &#E18AEAB&#E87FE8a&#E774DBi&#E569CCe&#E35FBBs"
+	chapter.0B3E7A52C19D4F60.title: "&#D7A0EE-&#D995E6 &#DB8ADDB&#DD80D5a&#DF75CCi&#E16AC4e&#E35FBBs"
 	chapter.13EF531361FE8E30.title: "&#A0B3EE-&#A0ABED &#9FA2ECO&#9F9AEBv&#9E91EAe&#9E89E9r&#9E81E7w&#9D78E6o&#9D70E5r&#9C67E4l&#9C5FE3d"
 	chapter.282137B878CC8258.title: "&#D7A0EE-&#D998E8 &#DA90E1S&#DC88DBt&#DD80D5a&#DF77CEr&#E06FC8t&#E267C1e&#E35FBBr"
 	chapter.285C2DC85783D9B8.title: "&#D7A0EE-&#D89BEA &#D995E6L&#DA90E1é&#DB8ADDg&#DC85D9e&#DD80D5n&#DE7AD0d&#DF75CCa&#E06FC8i&#E16AC4r&#E264BFe&#E35FBBs"
@@ -2437,6 +2437,18 @@
 		"&r{quest.storage.description.10}"
 		"&r{quest.storage.description.11}"
 	]
+	quest.2C1EC7858A308DBE.quest_desc: [
+		"&7Porté en &fcollier&7, il vend ce qu'un marchand achèterait &a&ldirectement dans ton inventaire&r&7."
+		""
+		"&7&l- &7Clic droit : le porter"
+		"&7&l- &7Accroupi + clic droit : choisir la &fcatégorie&7 à vendre"
+		""
+		"&7Il épargne les objets verrouillés (touche &f&lL&r&7), renommés ou enchantés."
+		""
+		"&c&lSes ventes ne peuvent pas être annulées."
+	]
+	quest.2C1EC7858A308DBE.quest_subtitle: "&7Un marchand autour du cou"
+	quest.2C1EC7858A308DBE.title: "&6&lTalisman du Marchand"
 	quest.2C220243571595FB.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l36%&r&7 IVs and a &f&l6%&r&7 shiny chance. One ticket every &f60 s&7."
 		"&7Its tier is unlocked by the ProjectE quest just below. The reward, the &fBlue Egg [MK 6]&7, has the same odds and hatches by walking."
@@ -2529,7 +2541,7 @@
 	quest.2C5D8E1F7A30D114.title: "&5&lEpic Collection"
 	quest.2C5D8E1F7A30D115.quest_desc: ["&7Every &6&lLegendary&r&7 Pokédoll on this row. Collect them all, then come back here."]
 	quest.2C5D8E1F7A30D115.quest_subtitle: "&7All 14 Legendary Pokédolls"
-	quest.2C5D8E1F7A30D115.title: "&6&lLegendary Collection"
+	quest.2C5D8E1F7A30D115.title: "&6&lCollection légendaire"
 	quest.2C5D8E1F7A30D120.quest_desc: [
 		"&7Every Pokédoll in the pack, from the first Common to the last Legendary."
 		""
@@ -3395,6 +3407,15 @@
 	]
 	quest.3DD05F31CD9769EF.quest_subtitle: "&8Operators only"
 	quest.3DD05F31CD9769EF.title: "&8&lThe Command"
+	quest.3DF6622C5571BEE3.quest_desc: [
+		"&7Pose-la dans un sac à dos, un coffre ou un tonneau : tout ce qu'un marchand achèterait à l'intérieur est &a&lvendu tout seul&r&7."
+		""
+		"&7L'argent va au joueur qui a &fposé l'amélioration&7, tant qu'il est connecté."
+		""
+		"&c&lRègle d'abord son filtre.&r &7Sans filtre, elle vend tout ce qui a un prix."
+	]
+	quest.3DF6622C5571BEE3.quest_subtitle: "&7Un stockage qui se vide dans ton porte-monnaie"
+	quest.3DF6622C5571BEE3.title: "&6&lAmélioration de vente"
 	quest.3DFCB9B21A2ADDB4.quest_subtitle: "&9Rare"
 	quest.3E20E71D88593E9C.quest_desc: [
 		"&7Awarded by &f&lSentinel Lumen&r&7, &oTower Sentinel&r&7."

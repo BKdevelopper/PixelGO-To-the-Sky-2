@@ -2359,3 +2359,51 @@ Object.assign(LANG, Object.fromEntries(RV_TRADES.flatMap((t) => [
   [`quest.${t.id}.quest_subtitle`, `&7${t.sub}`],
   [`quest.${t.id}.quest_desc`, L(...t.text)],
 ])));
+
+/* --------------------------------------- 2027-01-01 — Sell Your Inventory 3.0
+ * Two items of pixelgosell, in the Storage chapter: the Selling Upgrade ends the
+ * row of backpack upgrades (y = -7.5), the Merchant's Talisman comes after it. */
+const SELL_UPGRADE = hid('pixelgosell:sell_upgrade');
+const TALISMAN = hid('pixelgosell:merchant_talisman');
+QUESTS['storage.snbt'] = [
+  {
+    id: SELL_UPGRADE,
+    dependencies: ['1619C83695CEE705'], // Upgrade Base
+    x: -10.5, y: -7.5,
+    rewards: [
+      { id: hid('pixelgosell:sell_upgrade:r1'), item: 'sophisticatedbackpacks:upgrade_base' },
+      { id: hid('pixelgosell:sell_upgrade:r2'), money: 120 },
+    ],
+    task: { id: hid('pixelgosell:sell_upgrade:t'), type: 'item', item: 'pixelgosell:sell_upgrade' },
+  },
+  {
+    id: TALISMAN,
+    dependencies: [SELL_UPGRADE],
+    x: -9.5, y: -7.5,
+    rewards: [{ id: hid('pixelgosell:merchant_talisman:r1'), money: 600 }],
+    task: { id: hid('pixelgosell:merchant_talisman:t'), type: 'item', item: 'pixelgosell:merchant_talisman' },
+  },
+];
+Object.assign(LANG, {
+  [`quest.${SELL_UPGRADE}.title`]: '&6&lSelling Upgrade',
+  [`quest.${SELL_UPGRADE}.quest_subtitle`]: '&7Storage that empties itself into your wallet',
+  [`quest.${SELL_UPGRADE}.quest_desc`]: L(
+    '&7Put it in a backpack, a chest or a barrel: everything inside that a shopkeeper would buy is &a&lsold on its own&r&7.',
+    '',
+    '&7The money goes to the player who &fplaced the upgrade&7, as long as they are online.',
+    '',
+    '&c&lSet its filter first.&r &7Without one, it sells everything that has a price.',
+  ),
+  [`quest.${TALISMAN}.title`]: "&6&lMerchant's Talisman",
+  [`quest.${TALISMAN}.quest_subtitle`]: '&7A shopkeeper around your neck',
+  [`quest.${TALISMAN}.quest_desc`]: L(
+    '&7Worn as a &fnecklace&7, it sells what a shopkeeper would buy &a&lstraight from your inventory&r&7.',
+    '',
+    '&7&l- &7Right click: wear it',
+    '&7&l- &7Sneak + right click: choose the &fcategory&7 it sells',
+    '',
+    '&7It spares locked items (&f&lL&r&7 key), and items that are named or enchanted.',
+    '',
+    '&c&lIts sales cannot be undone.',
+  ),
+});

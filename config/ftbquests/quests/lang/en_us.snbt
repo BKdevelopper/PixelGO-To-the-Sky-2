@@ -2437,6 +2437,18 @@
 		"&r{quest.storage.description.10}"
 		"&r{quest.storage.description.11}"
 	]
+	quest.2C1EC7858A308DBE.quest_desc: [
+		"&7Worn as a &fnecklace&7, it sells what a shopkeeper would buy &a&lstraight from your inventory&r&7."
+		""
+		"&7&l- &7Right click: wear it"
+		"&7&l- &7Sneak + right click: choose the &fcategory&7 it sells"
+		""
+		"&7It spares locked items (&f&lL&r&7 key), and items that are named or enchanted."
+		""
+		"&c&lIts sales cannot be undone."
+	]
+	quest.2C1EC7858A308DBE.quest_subtitle: "&7A shopkeeper around your neck"
+	quest.2C1EC7858A308DBE.title: "&6&lMerchant's Talisman"
 	quest.2C220243571595FB.quest_desc: [
 		"&7Right-click to summon a random &fnon-legendary&7 Pokémon with at least &f&l36%&r&7 IVs and a &f&l6%&r&7 shiny chance. One ticket every &f60 s&7."
 		"&7Its tier is unlocked by the ProjectE quest just below. The reward, the &fBlue Egg [MK 6]&7, has the same odds and hatches by walking."
@@ -3395,6 +3407,15 @@
 	]
 	quest.3DD05F31CD9769EF.quest_subtitle: "&8Operators only"
 	quest.3DD05F31CD9769EF.title: "&8&lThe Command"
+	quest.3DF6622C5571BEE3.quest_desc: [
+		"&7Put it in a backpack, a chest or a barrel: everything inside that a shopkeeper would buy is &a&lsold on its own&r&7."
+		""
+		"&7The money goes to the player who &fplaced the upgrade&7, as long as they are online."
+		""
+		"&c&lSet its filter first.&r &7Without one, it sells everything that has a price."
+	]
+	quest.3DF6622C5571BEE3.quest_subtitle: "&7Storage that empties itself into your wallet"
+	quest.3DF6622C5571BEE3.title: "&6&lSelling Upgrade"
 	quest.3DFCB9B21A2ADDB4.quest_subtitle: "&9Rare"
 	quest.3E20E71D88593E9C.quest_desc: [
 		"&7Awarded by &f&lSentinel Lumen&r&7, &oTower Sentinel&r&7."

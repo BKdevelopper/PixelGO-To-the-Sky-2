@@ -1,4 +1,5 @@
 {
+ "2052465468": "&6&lTalisman du Marchand",
  "f5d8939342": "- Refined Storage",
  "12b813abba": "- Mystical Agriculture",
  "7f92e9b1ca": "- Mekanism",
@@ -150,5 +151,19 @@
  "0ba70b7e5e": "&8Le compost est la seule terre que tu auras",
  "2d0f4fc462": "&6&lDe la terre à partir de rien",
  "f84b2071d1": "- Portes",
- "04ab3d7a93": "- Objets"
+ "04ab3d7a93": "- Objets",
+ "5e7589e64f": "&6&lAmélioration de vente",
+ "2373b6c69f": "&7Un stockage qui se vide dans ton porte-monnaie",
+ "e71e1fc479": "&7Pose-la dans un sac à dos, un coffre ou un tonneau : tout ce qu'un marchand achèterait à l'intérieur est &a&lvendu tout seul&r&7.",
+ "3c5c61f00f": "&7L'argent va au joueur qui a &fposé l'amélioration&7, tant qu'il est connecté.",
+ "8c7acd037f": "&c&lRègle d'abord son filtre.&r &7Sans filtre, elle vend tout ce qui a un prix.",
+ "20a6e04d2d": "&7Un marchand autour du cou",
+ "6d251594eb": "&7Porté en &fcollier&7, il vend ce qu'un marchand achèterait &a&ldirectement dans ton inventaire&r&7.",
+ "17e6b0d821": "&7&l- &7Clic droit : le porter",
+ "e134044eac": "&7&l- &7Accroupi + clic droit : choisir la &fcatégorie&7 à vendre",
+ "64e584a1dc": "&7Il épargne les objets verrouillés (touche &f&lL&r&7), renommés ou enchantés.",
+ "3b256dbebf": "&c&lSes ventes ne peuvent pas être annulées.",
+ "56f4e14636": "- Baies",
+ "827534ba9e": "&6&lCollection légendaire",
+ "62a30b1b5a": "&6&lCollection de baies"
 }

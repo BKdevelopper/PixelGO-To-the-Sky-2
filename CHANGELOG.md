@@ -2,6 +2,7 @@
 
 ## v3.3 — 2026-12-06
 
+- Écran de chargement animé : la chambre du menu, de nuit, hantée par Ectoplasma, identique dans la fenêtre Early (`config/drippyloadingscreen/options.txt`) et dans l'overlay Drippy (layout `drippy_loading_overlay`). Images `config/fancymenu/assets/loading/` dessinées par `tools/pixelgo-loading/scene.py`, réglages et layout écrits par `layout.py`. Les images animées doivent finir en `.apng` : FancyMenu lit un `.png` comme une image fixe. `config/fml.toml` : `earlyWindowProvider = "drippy_early_window"`.
 - Boutique Endgame (`PRICE` dans `categories.mjs`) : achat ×100 pour The Ultimate Component (540 000), Berry Singularity (900 000), Ultimate Singularity (1 260 000) et Infinite Battery (3 600 000) ; revente inchangée.
 - Quêtes Selling Upgrade et Merchant's Talisman (Sell Your Inventory 3.0) dans le chapitre Storage, au bout de la rangée des améliorations de sac (`content.mjs`), traduites en français ; 3 titres français manquants ajoutés à `tools/pixelgo-lang/fr/001.json`.
 - Quêtes en `<Error>` : FTB Quests 2101.1.42 lit comme du JSON toute ligne du type `{clé}`. Les 315 références `{quest.…}` de `en_us.snbt` et `fr_fr.snbt` sont préfixées par `&r` ; `lang.mjs`, `style.mjs` et `quest-gradient.js` reconnaissent cette forme. `&` suivis d'une espace échappés dans 3 textes du chapitre Minions (`kubejs/assets/kubejs/lang/en_us.json`).

@@ -1,5 +1,6 @@
 ## Contenu ajouté
 
+- Nouvel écran de chargement animé
 - Notifications de progrès et de quêtes noires et violettes
 - Nouveau son de quête, de chapitre et d'objectif terminés
 - Recette de la Flux Dust (Flux Networks)

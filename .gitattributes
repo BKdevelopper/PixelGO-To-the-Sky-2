@@ -1,6 +1,7 @@
 * text=auto
 *.zip binary
 *.png binary
+*.apng binary
 *.ogg binary
 *.nbt binary
 *.jar binary
